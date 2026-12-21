@@ -1,5 +1,28 @@
 [
   {
+    "slug": "cone-de-luz-visto-em-rondonia-e-no-acre-e-associado-a-foguete-chines",
+    "title": "Cone de luz visto em Rondônia e no Acre é associado a foguete chinês",
+    "description": "Cone de luz filmado em Rondônia e no Acre na noite de domingo é associado à pluma do foguete chinês Long March 8A, lançado cerca de uma hora antes.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/cone-luz-3-frames-1350.jpg",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/cone-luz-rondonia-acre-foguete-chines-long-march-8a/",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T20:22:56.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "a-revolution-in-exoplanet-direct-imaging",
+    "title": "A revolution in exoplanet direct imaging",
+    "description": "More than 6,000 exoplanets—distant worlds orbiting stars other than our sun—have been detected, yet fewer than 1% have actually been directly observed. Now, direct observation of exoplanets is entering a new era with the first on-sky observations with PLACID (",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-revolution-in-exopla.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T15:20:04.000Z"
+  },
+  {
     "slug": "sera-que-a-profecia-sobre-invasao-alienigena-em-2027-vai-se-concretizar",
     "title": "Será que a “profecia” sobre invasão alienígena em 2027 vai se concretizar?",
     "description": "Jeremy Corbell retoma o alerta sobre uma suposta falsa ameaça extraterrestre em 2027 e atribui os rumores a um documento secreto dos anos 1970. O Portal Vigília analisa as alegações e os precedentes da tese de uma invasão de bandeira falsa.",
@@ -80,7 +103,8 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/sinal-radio-incomum-sistema-planetario-gj-725a/",
     "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T20:41:17.000Z"
+    "publishedIso": "2026-12-18T20:41:17.000Z",
+    "langPt": true
   },
   {
     "slug": "o-que-aliens-veriam-se-flagrassem-a-terra-com-telescopio-nova-foto-da-na",
@@ -91,7 +115,8 @@
     "source": "Revista Galileu",
     "sourceUrl": "https://revistagalileu.globo.com/ciencia/espaco/noticia/2026/12/o-que-aliens-veriam-se-flagrassem-a-terra-com-telescopio-nova-foto-da-nasa-mostra.ghtml",
     "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T18:08:07.000Z"
+    "publishedIso": "2026-12-18T18:08:07.000Z",
+    "langPt": true
   },
   {
     "slug": "vida-em-marte-diz-a-viking-o-que-a-ci-ncia-diz-hoje",
@@ -102,18 +127,20 @@
     "source": "Inovação Tecnológica",
     "sourceUrl": "https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=vida-marte-ciencia&id=010130261218",
     "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T03:10:00.000Z"
+    "publishedIso": "2026-12-18T03:10:00.000Z",
+    "langPt": true
   },
   {
     "slug": "could-hungry-martian-microbes-be-breathing-in-the-red-planet-s-thin-air",
-    "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
-    "description": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But according to a new hypothesis in a",
+    "title": "Micróbios famintos em Marte poderiam estar respirando o ar rarefeito do Planeta Vermelho?",
+    "description": "Siga a água. Esse tem sido o mantra da busca da NASA por vida em Marte há décadas. Rovers percorreram leitos de lagos secos e deltas de rios em busca de sinais de vida. Até agora, eles efetivamente não encontraram nenhum. Mas, de acordo com uma nova hipótese em um",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-hungry-martian-m.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
     "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T01:40:04.000Z"
+    "publishedIso": "2026-12-18T01:40:04.000Z",
+    "langPt": true
   },
   {
     "slug": "exomoons-thought-to-orbit-planets-beyond-the-solar-system-could-be-place",

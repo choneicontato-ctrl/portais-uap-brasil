@@ -1,5 +1,76 @@
 [
   {
+    "slug": "on-this-day-in-space-dec-21-1968-nasa-launches-apollo-8-astronauts-to-th",
+    "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+    "description": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T19:59:48.000Z"
+  },
+  {
+    "slug": "nasa-s-mission-control-of-the-future",
+    "title": "O Controle de Missão do Futuro da NASA",
+    "description": "Por trás de cada marco nos voos espaciais tripulados estão equipes dedicadas aqui na Terra. Desde o primeiro pouso humano na Lua durante a Apollo até as conquistas da Artemis, o Controle de Missão no Centro Espacial Johnson da NASA ajudou a transformar metas ambiciosas de exploração em realidade.",
+    "category": "YouTube Ciência",
+    "image": "https://i2.ytimg.com/vi/qwL3u2PcwuA/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=qwL3u2PcwuA",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T17:58:53.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-connects-lunar-operations-at-the-moon-base",
+    "title": "NASA conecta operações lunares na base na Lua",
+    "description": "Estabelecer uma presença humana sustentada na Lua exigirá novas capacidades aqui na Terra. À medida que a NASA constrói a Base Lunar, uma rede cada vez mais complexa de missões tripuladas e robóticas, investigações científicas e infraestrutura de superfície exigirá um",
+    "category": "YouTube Ciência",
+    "image": "https://i4.ytimg.com/vi/wzi3DLxWALg/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=wzi3DLxWALg",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T17:58:42.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "what-s-the-real-story-behind-the-infamous-face-on-mars",
+    "title": "Qual é a história real por trás do famoso \"Rosto em Marte\"?",
+    "description": "Em 1976, a sonda Viking 1, da NASA, avistou o que parecia ser um rosto humano olhando de volta da superfície de Marte. Como a lenda popular ganhou tanta repercussão?",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T17:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "asteroid-bennu-delivered-the-missing-pieces-of-life-s-energy-molecule",
+    "title": "Asteroide Bennu entregou as peças que faltavam da molécula de energia da vida",
+    "description": "Ainda estamos recebendo novas notícias sobre Bennu. Após o retorno bem-sucedido de amostras do asteroide em setembro de 2023, temos relatado um fluxo constante de pesquisas relacionadas àqueles preciosos 121,6 gramas de material, com grande foco em ligações com a astrobiologia.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T16:47:34.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "astrobiologist-dale-andersen-s-antarctic-field-report-2026-december-14-1",
+    "title": "Relatório de Campo na Antártica 2026 do Astrobiólogo Dale Andersen: 14 a 15 de dezembro",
+    "description": "Acompanhe a expedição desde a chegada à Antártica em meio a condições meteorológicas severas, passando pelo estabelecimento de um acampamento de pesquisa remoto até mergulhos científicos sob a camada de gelo permanente do lago.",
+    "category": "SETI & Astrobiologia",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
+    "source": "SETI Institute",
+    "sourceUrl": "https://www.seti.org/news/antarctic-field-report-december-14-15-2026/",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T09:23:30.000Z",
+    "langPt": true
+  },
+  {
     "slug": "new-study-shows-that-3i-atlas-is-similar-to-objects-in-the-solar-system",
     "title": "Novo estudo mostra que o 3I/ATLAS é semelhante a objetos do Sistema Solar",
     "description": "Uma equipe do CSIC comparou a luz refletida pelo cometa — visível da Terra entre julho e novembro de 2025 — com a de um dos meteoritos primitivos da NASA.",
@@ -466,71 +537,5 @@
     "sourceUrl": "https://www.seti.org/news/a-new-crater-on-the-moon/",
     "publishedAt": "2026-12-11",
     "publishedIso": "2026-12-11T14:23:05.000Z"
-  },
-  {
-    "slug": "astrobiologist-dale-andersen-s-antarctic-field-report-2026-october-20-de",
-    "title": "Astrobiologist Dale Andersen’s Antarctic Field Report 2026 : October 20 -December 7",
-    "description": "Follow the expedition from its arrival in Antarctica through severe weather, the establishment of a remote research camp and scientific dives beneath the lake’s permanent ice cover.",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/astrobiologist-dale-andersens-antarctic-field-report-2026/",
-    "publishedAt": "2026-12-09",
-    "publishedIso": "2026-12-09T16:28:09.000Z"
-  },
-  {
-    "slug": "nancy-grace-roman-space-telescope-s-first-images-are-astounding",
-    "title": "Nancy Grace Roman Space Telescope’s First Images are Astounding!",
-    "description": "The first set of images from the Roman Space Telescope are in, and they are amazing!",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/Roman-First-Images-FI-155x87.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/nancy-grace-roman-space-telescopes-first-images-are-astounding/",
-    "publishedAt": "2026-12-08",
-    "publishedIso": "2026-12-08T19:15:27.000Z"
-  },
-  {
-    "slug": "planetary-picture-of-the-day-week-of-november-30-2026",
-    "title": "Planetary Picture of the Day - Week of November 30, 2026",
-    "description": "This week, we highlight the evolving exploration of our solar system, from Hera’s detailed observations of DART’s impact crater on Dimorphos and Juno’s colorful portrait of Jupiter’s turbulent atmosphere to an ice-filled Martian crater that could reveal change",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/ppod-november-30-2026/",
-    "publishedAt": "2026-12-08",
-    "publishedIso": "2026-12-08T10:04:49.000Z"
-  },
-  {
-    "slug": "from-the-backyard-life-transitions-developing-an-algorithm-and-begging-f",
-    "title": "From the Backyard: Life Transitions, Developing an Algorithm and Begging for Your Feedback – Not The Process I Thought It Would Be.",
-    "description": "I am officially on day one of no longer being Dean for my home Diocese of La Crosse. “Okay, Father James, what does that mean.” As I’ve...",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/IHeartNebulaVO-155x87.jpeg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/general/from-the-backyard-life-transitions-developing-an-algorithm-and-begging-for-your-feedback-not-the-process-i-thought-it-would-be/",
-    "publishedAt": "2026-12-08",
-    "publishedIso": "2026-12-08T02:25:54.000Z"
-  },
-  {
-    "slug": "first-images-from-nasa-s-nancy-grace-roman-space-telescope-official-nasa",
-    "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
-    "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space Telescope lifted off on Aug. 30, 2026, to capture deep, panoramic, never-before-seen views of the universe and explore the mysteries of dark ener",
-    "category": "YouTube Ciência",
-    "image": "https://i4.ytimg.com/vi/sdqmf-ZuWJ4/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
-    "publishedAt": "2026-12-07",
-    "publishedIso": "2026-12-07T21:20:28.000Z"
-  },
-  {
-    "slug": "live-high-definition-views-from-the-international-space-station-official",
-    "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
-    "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module. The camera is looking forward at an angle so that International Docking Adapter 2 is visible. If the Harmony module camera is not ava",
-    "category": "YouTube Ciência",
-    "image": "https://i2.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=1NnJYU17ulc",
-    "publishedAt": "2026-12-07",
-    "publishedIso": "2026-12-07T14:35:57.000Z"
   }
 ]

@@ -1,5 +1,17 @@
 [
   {
+    "slug": "nasa-looks-ahead-to-moon-base-mission-control",
+    "title": "NASA projeta futuro do Centro de Controle de Missão para a Base lunar",
+    "description": "Líderes da NASA e o diretor de voo da Apollo Gene Kranz se reuniram no Centro Espacial Johnson para compartilhar a visão da agência sobre o Centro de Controle de Missão da Base Lunar.",
+    "category": "Agências Oficiais",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+    "source": "NASA News Release",
+    "sourceUrl": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T21:05:16.000Z",
+    "langPt": true
+  },
+  {
     "slug": "osni-teria-passado-por-submarino-nuclear-a-velocidades-superiores-a-do-s",
     "title": "OSNI teria passado por submarino nuclear a velocidades superiores a do som",
     "description": "Bob McGwier, um cientista que estava a bordo do submarino nuclear USS Hampton, contou em uma entrevista sobre o incrível encontro que teve com um objeto submarino não identificado durante uma missão secreta, que superou a velocidade do som debaixo d'água.",
@@ -80,7 +92,8 @@
     "source": "Revista UFO Brasil",
     "sourceUrl": "https://ufo.com.br/chuva-de-meteoros-tauridas-atinge-pico-nesta-semana-saiba-como-diferenciar-bolidos-de-ovnis/",
     "publishedAt": "2026-11-11",
-    "publishedIso": "2026-11-11T14:16:21.000Z"
+    "publishedIso": "2026-11-11T14:16:21.000Z",
+    "langPt": true
   },
   {
     "slug": "arquivo-do-pentagono-revela-missao-americana-atras-dos-dados-da-operacao",
@@ -91,7 +104,8 @@
     "source": "Revista UFO Brasil",
     "sourceUrl": "https://ufo.com.br/arquivo-do-pentagono-revela-missao-americana-atras-dos-dados-da-operacao-prato/",
     "publishedAt": "2026-11-11",
-    "publishedIso": "2026-11-11T13:50:43.000Z"
+    "publishedIso": "2026-11-11T13:50:43.000Z",
+    "langPt": true
   },
   {
     "slug": "pentagono-revela-novo-caso-de-ovni-triangular-negro-observado-por-agente",
@@ -102,6 +116,7 @@
     "source": "Revista UFO Brasil",
     "sourceUrl": "https://ufo.com.br/pentagono-revela-novo-caso-de-ovni-triangular-negro-observado-por-agentes-federais-nos-eua/",
     "publishedAt": "2026-11-08",
-    "publishedIso": "2026-11-08T22:01:11.000Z"
+    "publishedIso": "2026-11-08T22:01:11.000Z",
+    "langPt": true
   }
 ]
