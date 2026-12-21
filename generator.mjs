@@ -259,7 +259,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 </head>
 <body>
   <div id="ux-read-bar" aria-hidden="true"></div>
-  <div class="utility-bar"><div class="container utility-inner"><div class="utility-links"><a href="https://o-contato-seres-nao-humanos.pages.dev/">rede.olho · contato</a><a href="https://o-primeiro-contato.pages.dev/">primeiro contato</a><a href="https://seres-nao-humanos.pages.dev/">seres não humanos</a></div><a href="/sobre" style="font-weight:700;color:var(--main);text-decoration:none;white-space:nowrap;">Critério Editorial</a></div></div>
+  <div class="utility-bar"><div class="container utility-inner"><div class="utility-links"><a href="/">Início</a><a href="/#dossies">Arquivos Oficiais</a><a href="/classificador">Classificador UAP</a><a href="/equipamentos">Equipamentos</a></div><a href="/sobre" style="font-weight:700;color:var(--main);text-decoration:none;white-space:nowrap;">Critério Editorial</a></div></div>
   <header class="main-header"><div class="container header-grid">
     <a href="/" class="brand-left" aria-label="${esc(site.name)}"><span class="m1-badge">${eyeSvg(44, 28)}</span><div><div class="brand-title">${esc(site.name)}</div><div class="brand-slogan">${esc(site.tagline)}</div></div></a>
     <form class="search-form" onsubmit="event.preventDefault();var q=this.querySelector('input').value.toLowerCase();document.querySelectorAll('[data-s]').forEach(el=>{el.style.display=!q||el.textContent.toLowerCase().includes(q)?'':'none';});"><input type="search" placeholder="Buscar caso, órgão ou notícia..."></form>
