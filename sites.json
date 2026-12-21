@@ -15,6 +15,7 @@
       { "label": "Início", "href": "/" },
       { "label": "Pentágono & AARO", "href": "/#dossies" },
       { "label": "Tempo Real", "href": "/#ultimas" },
+      { "label": "Classificador UAP", "href": "/classificador" },
       { "label": "YouTube & Redes", "href": "/#redes" },
       { "label": "Comunidade", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }
@@ -71,6 +72,32 @@
           "Os documentos revelam protocolos oficiais de resposta aérea e casos investigados em conjunto com controle de tráfego aéreo.",
           "Guias e lotes digitalizados estão disponíveis publicamente no portal nacional britânico."
         ]
+      },
+      {
+        "slug": "incidente-uss-nimitz-tic-tac-2004",
+        "country": "EUA · Marinha / Pentágono (2004)",
+        "title": "Incidente USS Nimitz (Tic Tac, 2004): Os Vídeos Confirmados pelo Pentágono",
+        "summary": "O encontro registrado por radares do grupo de ataque do porta-aviões USS Nimitz e caças F/A-18F ao largo da Califórnia, com vídeo infravermelho (FLIR1) desclassificado em 2020.",
+        "officialUrl": "https://www.defense.gov/News/Releases/",
+        "officialLabel": "Comunicados Oficiais DoD (Pentágono)",
+        "details": [
+          "O Pentágono autorizou formalmente em abril de 2020 a divulgação pública dos vídeos FLIR1, Gimbal e GoFast gravados por pilotos navais.",
+          "As descrições relatam um objeto branco de formato alongado ('Tic Tac') sem asas nem escape térmico visível.",
+          "O caso é frequentemente citado como marco da mudança de postura oficial norte-americana sobre segurança aérea."
+        ]
+      },
+      {
+        "slug": "caso-roswell-1947-relatorios-oficiais-usaf",
+        "country": "EUA · Novo México (1947 / Relatório USAF 1994)",
+        "title": "Roswell (1947): Da Nota de Imprensa Inicial ao Relatório Oficial da USAF",
+        "summary": "O que consta nos registros históricos da Força Aérea dos EUA (incluindo o relatório oficial 'The Roswell Report: Fact versus Fiction' de 1994/1997).",
+        "officialUrl": "https://www.archives.gov/research/topics/uaps",
+        "officialLabel": "Consultar Coleção NARA (EUA)",
+        "details": [
+          "Em julho de 1947, uma nota inicial do campo aéreo de Roswell mencionou a recuperação de um 'disco', sendo corrigida no dia seguinte para destroços de balão.",
+          "Nos anos 1990, a Força Aérea publicou dois relatórios técnicos oficiais atribuindo o material ao projeto secreto Mogul (balões de alta altitude).",
+          "O caso segue sendo o maior ícone cultural da pesquisa ufológica mundial e permanece em debate entre pesquisadores e autoridades."
+        ]
       }
     ],
     "channels": [
@@ -98,6 +125,7 @@
       { "label": "Início", "href": "/" },
       { "label": "NASA & Vaticano", "href": "/#dossies" },
       { "label": "Ciência Tempo Real", "href": "/#ultimas" },
+      { "label": "Classificador UAP", "href": "/classificador" },
       { "label": "YouTube & Canais", "href": "/#redes" },
       { "label": "Comunidade", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }
@@ -154,6 +182,32 @@
           "Cientistas buscam combinações de gases que possam indicar atividade biológica, sempre aplicando revisão por pares.",
           "Os dados brutos e comunicados oficiais ficam abertos à comunidade científica mundial."
         ]
+      },
+      {
+        "slug": "sinal-wow-1977-big-ear-ohio",
+        "country": "SETI · Ohio State (1977)",
+        "title": "O Sinal Wow! (1977): O Mais Famoso Registro de Rádio do Espaço Profundo",
+        "summary": "O pico intenso de rádio em banda estreita captado pelo telescópio Big Ear por 72 segundos na frequência da linha do hidrogênio (1420 MHz).",
+        "officialUrl": "https://www.seti.org/",
+        "officialLabel": "SETI Institute (Pesquisa de Sinais)",
+        "details": [
+          "Detectado em 15 de agosto de 1977 pelo astrônomo Jerry Ehman, que escreveu 'Wow!' ao lado do código impresso '6EQUJ5'.",
+          "Nunca voltou a ser registrado naquela região exata do céu, apesar de décadas de monitoramento adicional.",
+          "Hipóteses científicas atuais incluem origens astrofísicas raras (como nuvens de hidrogênio estimuladas), além do debate histórico de tecnossinal."
+        ]
+      },
+      {
+        "slug": "escala-de-rio-protocolo-contato-extraterrestre",
+        "country": "Ciência · Protocolo Internacional",
+        "title": "Escala de Rio: Como a Ciência Classificaria um Sinal Extraterrestre Real",
+        "summary": "Entenda a métrica internacional criada por pesquisadores do SETI para avaliar o impacto e a confiabilidade de possíveis anúncios de contato.",
+        "officialUrl": "https://www.seti.org/",
+        "officialLabel": "Referências Oficiais SETI",
+        "details": [
+          "Varia de 0 (sem significância) a 10 (evento extraordinário com impacto global confirmado).",
+          "Separa a força da evidência científica (verificação independente) do tipo de sinal detectado.",
+          "Serve como guia anti-sensacionalismo para jornalistas, cientistas e comunidades."
+        ]
       }
     ],
     "channels": [
@@ -181,6 +235,7 @@
       { "label": "Início", "href": "/" },
       { "label": "Arquivo Brasil", "href": "/#dossies" },
       { "label": "Casos & Notícias", "href": "/#ultimas" },
+      { "label": "Classificador UAP", "href": "/classificador" },
       { "label": "Comunidades & Relatos", "href": "/#redes" },
       { "label": "Enviar Relato", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }
@@ -236,6 +291,32 @@
           "Basta criar um cadastro gratuito no sistema SIAN do Arquivo Nacional do Brasil.",
           "Pesquise pelo fundo documental correspondente a Objetos Voadores Não Identificados (BR DFANBSB ARX).",
           "Todos os arquivos digitalizados podem ser baixados e conferidos diretamente na fonte governamental."
+        ]
+      },
+      {
+        "slug": "caso-varginha-1996-registros-publicos-debate",
+        "country": "Brasil · Minas Gerais (1996)",
+        "title": "Caso Varginha (1996): O Que Consta nos Registros Públicos e no Debate Histórico",
+        "summary": "Separação objetiva entre o que consta em inquérito militar oficial (IPM) e os relatos de testemunhas que tornaram o episódio mundialmente famoso.",
+        "officialUrl": "https://www.gov.br/arquivonacional/pt-br",
+        "officialLabel": "Arquivo Nacional do Brasil (Gov.br)",
+        "details": [
+          "O episódio de janeiro de 1996 em Varginha (MG) ganhou repercussão internacional por relatos de testemunhas e pesquisadores civis.",
+          "Na conclusão oficial do Inquérito Policial Militar (IPM) de 1997, o Exército atribuiu os fatos a ocorrências ordinárias na cidade (incluindo chuva forte e confusão visual).",
+          "Pesquisadores e documentaristas seguem cobrando maior abertura documental sobre os registros daquele período."
+        ]
+      },
+      {
+        "slug": "escala-hynek-classificacao-avistamentos",
+        "country": "Pesquisa · Metodologia Internacional",
+        "title": "Escala de Hynek: Como Pesquisadores Classificam Tipos de Avistamento",
+        "summary": "Guia prático das categorias criadas pelo astrofísico J. Allen Hynek (Luzes Noturnas, Discos Diurnos, Radar-Visual e Encontros Imediatos).",
+        "officialUrl": "https://www.cnes-geipan.fr/",
+        "officialLabel": "Comparar com Base GEIPAN",
+        "details": [
+          "Avistamentos distantes: Luzes Noturnas (LN), Discos Diurnos (DD) e casos Radar-Visual (RV).",
+          "Encontros próximos (a menos de 150 m): Grau 1 (visual), Grau 2 (vestígios físicos/elétricos) e Grau 3 (presença reportada).",
+          "Use o nosso Web App gratuito '/classificador' para montar um relatório organizado seguindo esses critérios."
         ]
       }
     ],

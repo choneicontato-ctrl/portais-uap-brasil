@@ -137,6 +137,18 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .vip-form input{flex:1;min-width:220px;padding:10px 14px;border-radius:6px;border:2px solid rgba(255,255,255,.35);background:#fff;color:#111;font-size:.88rem;outline:none}
 .vip-form button{padding:10px 18px;border-radius:6px;border:0;background:var(--acc);color:#0f172a;font-weight:900;font-size:.86rem;cursor:pointer}
 .vip-msg{margin-top:8px;font-size:.82rem;color:var(--acc);font-weight:700;display:none}
+.share-bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.share-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:6px;font-size:.82rem;font-weight:800;text-decoration:none;border:0;cursor:pointer;color:#fff;transition:transform .18s var(--ease)}
+.share-btn:active{transform:scale(0.97)}
+.share-wa{background:#16A34A}
+.share-copy{background:var(--main);color:var(--acc)}
+.clf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.clf-field label{display:block;font-size:.8rem;font-weight:800;color:var(--main);margin-bottom:5px}
+.clf-field select,.clf-field input{width:100%;padding:10px 12px;border-radius:6px;border:1.5px solid var(--border);font-size:.9rem;font-family:inherit;background:#fff;color:#111}
+.clf-result{display:none;margin-top:18px;padding:18px;border:2px solid var(--acc);border-radius:8px;background:var(--soft)}
+@media(max-width:650px){.clf-grid{grid-template-columns:1fr}}
+#uap-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px) scale(.96);opacity:0;pointer-events:none;background:var(--deep);color:var(--acc);border:1.5px solid var(--acc);padding:9px 16px;border-radius:999px;font-size:.82rem;font-weight:800;z-index:9999;transition:transform .2s var(--ease),opacity .2s var(--ease)}
+#uap-toast.is-open{opacity:1;transform:translate(-50%,0) scale(1)}
 /* Interactive 3D Metallic UAP Craft (GPU 60/120fps, 0 KB libs, pointer-events:none) */
 #ufo-stage{position:fixed;inset:0;pointer-events:none;z-index:880;overflow:hidden;perspective:900px;transition:opacity .28s var(--ease)}
 #ufo-stage.is-hidden{opacity:0}
@@ -250,7 +262,14 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     </div>
   </div>
   <button type="button" id="ufo-toggle" aria-label="Ativar ou desativar nave 3D">🛸 Nave: ON</button>
+  <div id="uap-toast" role="status" aria-live="polite"></div>
   <script>(function(){
+    var tt=null,te=document.getElementById('uap-toast');
+    window._uapToast=function(m){if(!te)return;te.textContent=m;te.classList.add('is-open');clearTimeout(tt);tt=setTimeout(function(){te.classList.remove('is-open');},2400);};
+    document.addEventListener('click',function(e){
+      var cp=e.target&&e.target.closest?e.target.closest('[data-copy-text]'):null;
+      if(cp){var txt=cp.getAttribute('data-copy-text')||location.href;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){window._uapToast('🔗 Link/relatório copiado!');});}else{window._uapToast('🔗 Copiado!');}}
+    });
     var rb=document.getElementById('ux-read-bar'),tk=false;
     window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){var sy=scrollY||0,mx=Math.max(1,document.documentElement.scrollHeight-innerHeight);if(rb)rb.style.transform='scaleX('+Math.min(1,sy/mx).toFixed(4)+')';tk=false;});}},{passive:true});
 
@@ -375,18 +394,59 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
   fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} | Arquivos Públicos, Notícias e Comunidade`, site.tagline, '/', homeHtml));
 
-  const urls = ['/', '/sobre', '/privacidade', '/contato'];
+  const urls = ['/', '/classificador', '/sobre', '/privacidade', '/contato'];
   for (const d of dossiers) {
     urls.push(`/${d.slug}`);
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul><p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p></article>`;
+    const fullUrl = `${siteUrl}/${d.slug}`;
+    const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${d.title} — Arquivo Oficial no ${site.name}: ${fullUrl}`)}`;
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul><p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p></article>`;
     fs.writeFileSync(path.join(outDir, `${d.slug}.html`), layout(`${d.title} | ${site.name}`, d.summary, `/${d.slug}`, body));
   }
   for (const a of news) {
     urls.push(`/${a.slug}`);
+    const fullUrl = `${siteUrl}/${a.slug}`;
+    const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${a.title} — Veja no ${site.name}: ${fullUrl}`)}`;
     const schema = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, image: [a.image], datePublished: a.publishedIso, author: { '@type': 'Organization', name: a.source, url: a.sourceUrl } })}</script>`;
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;"><p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p><p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p></article>`;
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;"><p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p><p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p></article>`;
     fs.writeFileSync(path.join(outDir, `${a.slug}.html`), layout(`${a.title} | ${site.name}`, a.description, `/${a.slug}`, body, schema));
   }
+
+  const clfBody = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p>
+  <section style="max-width:820px;margin:16px 0;border:1px solid var(--border);border-top:4px solid var(--acc);border-radius:8px;padding:22px;background:#fff;">
+    <span class="ed-tag">Web App Gratuito · Escala Hynek + GEIPAN</span>
+    <h1 style="margin:8px 0 6px;">🧭 Classificador Estruturado de Avistamento UAP</h1>
+    <p style="margin:0;color:var(--muted);font-size:.95rem;">Preencha as características observadas para gerar na hora um relatório organizado segundo a <strong>Escala de Hynek</strong> e critérios de triagem do <strong>GEIPAN (França)</strong>. Nenhum dado sai do seu navegador até você escolher compartilhar.</p>
+    <form id="clfForm">
+      <div class="clf-grid">
+        <div class="clf-field"><label for="cTipo">Tipo de fenômeno</label><select id="cTipo"><option value="LN">Luz noturna em movimento no céu</option><option value="DD">Objeto / disco visível de dia</option><option value="RV">Detecção por radar + visual</option><option value="CE1">Encontro próximo (&lt;150 m) apenas visual</option><option value="CE2">Encontro próximo com efeito físico/elétrico</option></select></div>
+        <div class="clf-field"><label for="cMov">Comportamento de movimento</label><select id="cMov"><option value="reto">Linha reta e velocidade constante (avião/satélite)</option><option value="estacionario">Parado / pairando em silêncio</option><option value="brusco">Mudança brusca de direção ou aceleração extrema</option></select></div>
+        <div class="clf-field"><label for="cDur">Duração aproximada</label><select id="cDur"><option value="< 1 min">Menos de 1 minuto</option><option value="1-5 min">Entre 1 e 5 minutos</option><option value="> 5 min">Mais de 5 minutos</option></select></div>
+        <div class="clf-field"><label for="cTest">Testemunhas e registro</label><select id="cTest"><option value="1">1 testemunha (sem foto/vídeo)</option><option value="2+">2 ou mais testemunhas independentes</option><option value="midia">Com foto/vídeo original + metadados</option></select></div>
+        <div class="clf-field"><label for="cLocal">Cidade / Estado</label><input type="text" id="cLocal" placeholder="Ex.: Varginha - MG"></div>
+        <div class="clf-field"><label for="cData">Data aproximada</label><input type="date" id="cData"></div>
+      </div>
+      <button type="submit" style="background:var(--main);color:var(--acc);border:0;padding:11px 20px;border-radius:6px;font-weight:900;font-size:.92rem;cursor:pointer;">Gerar Relatório de Classificação &rarr;</button>
+    </form>
+    <div class="clf-result" id="clfRes"></div>
+  </section>
+  <script>(function(){
+    var f=document.getElementById('clfForm'),out=document.getElementById('clfRes');if(!f||!out)return;
+    var hynekMap={LN:'Luz Noturna (LN)',DD:'Disco Diurno (DD)',RV:'Radar-Visual (RV)',CE1:'Encontro Imediato de 1º Grau (CE1)',CE2:'Encontro Imediato de 2º Grau (CE2)'};
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var tp=document.getElementById('cTipo').value,mv=document.getElementById('cMov').value,dr=document.getElementById('cDur').value,ts=document.getElementById('cTest').value;
+      var loc=(document.getElementById('cLocal').value||'Não informado').trim();
+      var dt=document.getElementById('cData').value||'Não informada';
+      var score=(mv==='brusco'?2:mv==='estacionario'?1:0)+(ts==='midia'?2:ts==='2+'?1:0)+(dr==='> 5 min'?1:0)+((tp==='RV'||tp==='CE2')?2:tp==='CE1'?1:0);
+      var geipan=mv==='reto'&&ts==='1'?'Classe A/B provável (verificar tráfego aéreo, Starlink ou satélite)':score>=4?'Classe C/D de prioridade (merece checagem cruzada de radar/clima)':'Classe C (dados insuficientes — colete hora exata e direção cardeal)';
+      var txt='RELATÓRIO DE AVISTAMENTO UAP (${site.name})\\n• Local: '+loc+'\\n• Data: '+dt+'\\n• Hynek: '+hynekMap[tp]+'\\n• Movimento: '+mv+' | Duração: '+dr+'\\n• Testemunhas/Mídia: '+ts+'\\n• Triagem (critério GEIPAN): '+geipan+'\\n• Gerado em: ${siteUrl}/classificador';
+      var wa='https://api.whatsapp.com/send?text='+encodeURIComponent(txt);
+      var ml='mailto:chonei.contato@gmail.com?subject='+encodeURIComponent('Relato UAP — '+loc)+'&body='+encodeURIComponent(txt);
+      out.style.display='block';
+      out.innerHTML='<strong style="color:var(--main);font-size:1rem;">✅ Classificação Gerada: '+hynekMap[tp]+'</strong><p style="margin:6px 0;font-size:.9rem;"><strong>Triagem (critério GEIPAN):</strong> '+geipan+'</p><pre style="white-space:pre-wrap;background:#fff;border:1px solid var(--border);padding:12px;border-radius:6px;font-size:.82rem;">'+txt.replace(/[<>]/g,'')+'</pre><div class="share-bar"><button type="button" class="share-btn share-copy" data-copy-text="'+txt.replace(/"/g,'&quot;')+'">📋 Copiar Relatório</button><a class="share-btn share-wa" href="'+wa+'" target="_blank" rel="noopener">📲 Enviar no WhatsApp</a><a class="share-btn" style="background:#0f172a;color:#fff;" href="'+ml+'">✉️ Enviar para a Redação</a></div>';
+    });
+  })();</script>`;
+  fs.writeFileSync(path.join(outDir, 'classificador.html'), layout(`Classificador de Avistamento UAP (Escala Hynek) | ${site.name}`, 'Ferramenta interativa gratuita para estruturar e classificar relatos UAP segundo a Escala de Hynek e critérios GEIPAN.', '/classificador', clfBody));
   for (const sp of [
     { s: 'sobre', t: `Sobre e Critério Editorial | ${site.name}`, b: `<h1>Sobre ${esc(site.name)}</h1><p>${esc(site.tagline)}</p><p><strong>Critério Editorial:</strong> Não publicamos notícias inventadas, boatos sem fonte ou relatos fictícios. Todas as matérias em tempo real são puxadas de feeds públicos de ciência, espaço, agências governamentais e veículos especializados, com crédito e link direto para a fonte original.</p>` },
     { s: 'privacidade', t: `Privacidade | ${site.name}`, b: `<h1>Política de Privacidade</h1><p>Métricas agregadas via Google Analytics 4 em conformidade com a LGPD.</p>` },
