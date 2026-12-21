@@ -16,6 +16,7 @@
       { "label": "Pentágono & AARO", "href": "/#dossies" },
       { "label": "Tempo Real", "href": "/#ultimas" },
       { "label": "Classificador UAP", "href": "/classificador" },
+      { "label": "Equipamentos", "href": "/equipamentos" },
       { "label": "YouTube & Redes", "href": "/#redes" },
       { "label": "Comunidade", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }
@@ -126,6 +127,7 @@
       { "label": "NASA & Vaticano", "href": "/#dossies" },
       { "label": "Ciência Tempo Real", "href": "/#ultimas" },
       { "label": "Classificador UAP", "href": "/classificador" },
+      { "label": "Equipamentos", "href": "/equipamentos" },
       { "label": "YouTube & Canais", "href": "/#redes" },
       { "label": "Comunidade", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }
@@ -236,6 +238,7 @@
       { "label": "Arquivo Brasil", "href": "/#dossies" },
       { "label": "Casos & Notícias", "href": "/#ultimas" },
       { "label": "Classificador UAP", "href": "/classificador" },
+      { "label": "Equipamentos", "href": "/equipamentos" },
       { "label": "Comunidades & Relatos", "href": "/#redes" },
       { "label": "Enviar Relato", "href": "/#comunidade" },
       { "label": "Sobre", "href": "/sobre" }

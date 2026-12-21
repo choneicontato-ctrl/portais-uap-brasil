@@ -2,6 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const sites = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'sites.json'), 'utf8'));
+const mlCatalogPath = path.join(process.cwd(), 'data', 'ml-equipamentos.json');
+const mlCatalog = fs.existsSync(mlCatalogPath)
+  ? JSON.parse(fs.readFileSync(mlCatalogPath, 'utf8').replace(/^\uFEFF/, ''))
+  : {};
 
 const INDEXNOW_KEY = '4f8a2c9e1b7d3a6f5e0c8d2a9b4e7f1c';
 const ADSENSE_ID = 'ca-pub-9496112845527598';
@@ -38,6 +42,8 @@ for (const site of sites) {
   const dossiers = site.dossiers || [];
   const channels = site.channels || [];
   const navLinks = site.navLinks || [];
+  const equips = mlCatalog[site.slug] || [];
+  const equipCats = [...new Set(equips.map((e) => e.categoria))];
 
   const lead = news[0] || {
     slug: dossiers[0]?.slug || 'sobre',
@@ -146,6 +152,17 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .clf-field label{display:block;font-size:.8rem;font-weight:800;color:var(--main);margin-bottom:5px}
 .clf-field select,.clf-field input{width:100%;padding:10px 12px;border-radius:6px;border:1.5px solid var(--border);font-size:.9rem;font-family:inherit;background:#fff;color:#111}
 .clf-result{display:none;margin-top:18px;padding:18px;border:2px solid var(--acc);border-radius:8px;background:var(--soft)}
+.eq-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.eq-card{border:1px solid var(--border);border-radius:6px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.eq-card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.09)}
+.eq-img{width:100%;height:175px;object-fit:contain;background:#fff;padding:10px;border-bottom:1px solid var(--border)}
+.eq-body{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.eq-body h3{margin:0;font-size:.86rem;line-height:1.3;color:var(--tx)}
+.eq-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--main);color:var(--acc);text-decoration:none;font-weight:800;font-size:.8rem;padding:9px 12px;border-radius:5px;transition:transform .18s var(--ease)}
+.eq-cta:hover{transform:translateY(-1px)}
+.eq-note{font-size:.78rem;color:var(--muted);background:var(--soft);border:1px solid var(--border);border-left:4px solid var(--acc);padding:10px 14px;border-radius:5px;margin:12px 0 16px}
+@media(max-width:1020px){.eq-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.eq-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.clf-grid{grid-template-columns:1fr}}
 #uap-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px) scale(.96);opacity:0;pointer-events:none;background:var(--deep);color:var(--acc);border:1.5px solid var(--acc);padding:9px 16px;border-radius:999px;font-size:.82rem;font-weight:800;z-index:9999;transition:transform .2s var(--ease),opacity .2s var(--ease)}
 #uap-toast.is-open{opacity:1;transform:translate(-50%,0) scale(1)}
@@ -374,6 +391,11 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       ${channels.map((ch) => `<a href="${esc(ch.url)}" target="_blank" rel="noopener nofollow" class="channel-card" data-s="1"><span class="ed-tag" style="font-size:.58rem;">${esc(ch.type)}</span><strong style="font-size:.93rem;">${esc(ch.name)}</strong><small style="color:var(--muted);">${esc(ch.handle)} &nearr;</small></a>`).join('')}
     </div>
 
+    ${equips.length ? `<div class="section-head" id="equipamentos"><h2>🔭 EQUIPAMENTOS RECOMENDADOS PARA OBSERVAÇÃO (${equips.length})</h2><a href="/equipamentos" style="font-size:.8rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div>
+    <div class="eq-grid">
+      ${equips.slice(0, 4).map((eq) => `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(eq.categoria)}</span><h3>${esc(eq.titulo)}</h3><a class="eq-cta" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver no Mercado Livre &nearr;</a></div></article>`).join('')}
+    </div>` : ''}
+
     <section class="community-arena" id="comunidade">
       <strong style="color:var(--acc);text-transform:uppercase;font-size:.8rem;">🛸 LISTA VIP — NOVOS ARQUIVOS &amp; 3 WEB APPS EXCLUSIVOS</strong>
       <h2 style="margin:6px 0;">Receba aviso quando liberarmos os Web Apps e novos dossiês públicos</h2>
@@ -394,7 +416,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
   fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} | Arquivos Públicos, Notícias e Comunidade`, site.tagline, '/', homeHtml));
 
-  const urls = ['/', '/classificador', '/sobre', '/privacidade', '/contato'];
+  const urls = ['/', '/classificador', '/equipamentos', '/sobre', '/privacidade', '/contato'];
   for (const d of dossiers) {
     urls.push(`/${d.slug}`);
     const fullUrl = `${siteUrl}/${d.slug}`;
@@ -428,6 +450,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       <button type="submit" style="background:var(--main);color:var(--acc);border:0;padding:11px 20px;border-radius:6px;font-weight:900;font-size:.92rem;cursor:pointer;">Gerar Relatório de Classificação &rarr;</button>
     </form>
     <div class="clf-result" id="clfRes"></div>
+    <div class="eq-note" style="margin-top:18px;">🔭 Quer registrar o céu com mais nitidez? <a href="/equipamentos" style="color:var(--main);font-weight:800;">Veja nossa curadoria de ${equips.length} equipamentos selecionados no Mercado Livre &rarr;</a></div>
   </section>
   <script>(function(){
     var f=document.getElementById('clfForm'),out=document.getElementById('clfRes');if(!f||!out)return;
@@ -447,6 +470,23 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     });
   })();</script>`;
   fs.writeFileSync(path.join(outDir, 'classificador.html'), layout(`Classificador de Avistamento UAP (Escala Hynek) | ${site.name}`, 'Ferramenta interativa gratuita para estruturar e classificar relatos UAP segundo a Escala de Hynek e critérios GEIPAN.', '/classificador', clfBody));
+
+  const eqBody = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p>
+  <section style="margin:16px 0;">
+    <span class="ed-tag">Curadoria Oficial · Mercado Livre</span>
+    <h1 style="margin:8px 0 6px;">🔭 Equipamentos Recomendados (${equips.length} itens selecionados)</h1>
+    <p style="margin:0;color:var(--muted);font-size:.95rem;">Seleção editorial de equipamentos para observação do céu, vigília noturna, astrofotografia e pesquisa de campo.</p>
+    <div class="eq-note"><strong>Transparência:</strong> como afiliado do Mercado Livre, podemos receber comissão por compras qualificadas feitas através dos links abaixo, sem nenhum custo extra para você. Preços, estoque e frete são consultados em tempo real diretamente no Mercado Livre.</div>
+    <div class="timeline-filters" aria-label="Filtrar equipamentos por categoria">
+      <button type="button" class="tl-btn active" data-eq="all">Todos (${equips.length})</button>
+      ${equipCats.map((cat) => `<button type="button" class="tl-btn" data-eq="${esc(cat)}">${esc(cat)}</button>`).join('')}
+    </div>
+    <div class="eq-grid" id="eqGrid">
+      ${equips.map((eq) => `<article class="eq-card" data-s="1" data-cat="${esc(eq.categoria)}"><img class="eq-img" src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(eq.categoria)}</span><h3>${esc(eq.titulo)}</h3><a class="eq-cta" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver preço e oferta no Mercado Livre &nearr;</a></div></article>`).join('')}
+    </div>
+  </section>
+  <script>(function(){document.querySelectorAll('[data-eq]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-eq]').forEach(function(x){x.classList.remove('active');});b.classList.add('active');var f=b.getAttribute('data-eq');document.querySelectorAll('#eqGrid .eq-card').forEach(function(it){it.style.display=(f==='all'||it.getAttribute('data-cat')===f)?'flex':'none';});});});})();</script>`;
+  fs.writeFileSync(path.join(outDir, 'equipamentos.html'), layout(`Equipamentos Recomendados para Observação | ${site.name}`, `Curadoria de ${equips.length} equipamentos selecionados no Mercado Livre para observação do céu, vigília e pesquisa de campo.`, '/equipamentos', eqBody));
   for (const sp of [
     { s: 'sobre', t: `Sobre e Critério Editorial | ${site.name}`, b: `<h1>Sobre ${esc(site.name)}</h1><p>${esc(site.tagline)}</p><p><strong>Critério Editorial:</strong> Não publicamos notícias inventadas, boatos sem fonte ou relatos fictícios. Todas as matérias em tempo real são puxadas de feeds públicos de ciência, espaço, agências governamentais e veículos especializados, com crédito e link direto para a fonte original.</p>` },
     { s: 'privacidade', t: `Privacidade | ${site.name}`, b: `<h1>Política de Privacidade</h1><p>Métricas agregadas via Google Analytics 4 em conformidade com a LGPD.</p>` },
