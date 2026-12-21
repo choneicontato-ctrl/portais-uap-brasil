@@ -137,6 +137,37 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .vip-form input{flex:1;min-width:220px;padding:10px 14px;border-radius:6px;border:2px solid rgba(255,255,255,.35);background:#fff;color:#111;font-size:.88rem;outline:none}
 .vip-form button{padding:10px 18px;border-radius:6px;border:0;background:var(--acc);color:#0f172a;font-weight:900;font-size:.86rem;cursor:pointer}
 .vip-msg{margin-top:8px;font-size:.82rem;color:var(--acc);font-weight:700;display:none}
+/* Interactive 3D Metallic UAP Craft (GPU 60/120fps, 0 KB libs, pointer-events:none) */
+#ufo-stage{position:fixed;inset:0;pointer-events:none;z-index:880;overflow:hidden;perspective:900px;transition:opacity .28s var(--ease)}
+#ufo-stage.is-hidden{opacity:0}
+#ufo-craft{
+  position:absolute;left:0;top:0;width:118px;height:66px;
+  transform-style:preserve-3d;will-change:transform;
+  filter:drop-shadow(0 18px 22px rgba(0,0,0,.42));
+}
+.ufo-beam{
+  position:absolute;left:50%;top:40px;width:96px;height:96px;
+  transform:translateX(-50%) scaleY(.35);transform-origin:50% 0;opacity:0;
+  background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--acc) 70%,transparent) 0%,color-mix(in srgb,var(--acc) 18%,transparent) 55%,transparent 78%);
+  clip-path:polygon(30% 0%,70% 0%,100% 100%,0% 100%);
+  transition:opacity .24s var(--ease),transform .28s var(--ease);
+}
+#ufo-craft.is-beaming .ufo-beam{opacity:.9;transform:translateX(-50%) scaleY(1)}
+.ufo-svg{display:block;width:118px;height:66px;overflow:visible}
+@keyframes ufoLights{0%,100%{opacity:.55}50%{opacity:1}}
+.ufo-node{animation:ufoLights 1.2s ease-in-out infinite}
+.ufo-node:nth-child(2){animation-delay:.2s}.ufo-node:nth-child(3){animation-delay:.4s}.ufo-node:nth-child(4){animation-delay:.6s}.ufo-node:nth-child(5){animation-delay:.8s}
+#ufo-toggle{
+  position:fixed;right:14px;bottom:14px;z-index:920;
+  border:1.5px solid var(--acc);background:var(--deep);color:#fff;
+  font-size:.73rem;font-weight:800;padding:6px 11px;border-radius:999px;
+  cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);
+  transition:transform .18s var(--ease),background .18s var(--ease);
+}
+#ufo-toggle:hover{transform:translateY(-1px);background:var(--main)}
+#ufo-toggle:active{transform:scale(0.96)}
+@media(max-width:600px){#ufo-craft,.ufo-svg{width:88px;height:50px}}
+@media(prefers-reduced-motion:reduce){#ufo-stage,#ufo-toggle{display:none !important}}
 .site-footer{background:var(--deep);color:#e2e8f0;margin-top:40px;padding:24px 0;font-size:.83rem;border-top:4px solid var(--acc)}
 @media(max-width:1020px){.fold-matrix,.hero-pair,.tl-list{grid-template-columns:1fr}.news-grid-5,.news-grid,.news-grid-3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.news-grid-5,.news-grid,.news-grid-3{grid-template-columns:1fr}.search-form{width:100%}}`;
@@ -187,7 +218,81 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     <div><strong>${esc(site.name)}</strong> — Conteúdo verídico com link direto para fontes oficiais, agências e comunidades.<br><small>Zero notícias ou relatos inventados. Todos os registros apontam para a fonte pública original.</small></div>
     <div><a href="/sobre" style="color:var(--acc);">Sobre</a> · <a href="/privacidade" style="color:var(--acc);">Privacidade</a> · <a href="/contato" style="color:var(--acc);">Enviar Relato / Contato</a></div>
   </div></footer>
-  <script>(function(){var rb=document.getElementById('ux-read-bar'),tk=false;window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){var sy=scrollY||0,mx=Math.max(1,document.documentElement.scrollHeight-innerHeight);if(rb)rb.style.transform='scaleX('+Math.min(1,sy/mx).toFixed(4)+')';tk=false;});}},{passive:true});})();</script>
+  <div id="ufo-stage" aria-hidden="true">
+    <div id="ufo-craft">
+      <div class="ufo-beam"></div>
+      <svg class="ufo-svg" viewBox="0 0 180 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="hullTop" x1="20" y1="28" x2="160" y2="54" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#334155"/><stop offset="28%" stop-color="#CBD5E1"/><stop offset="50%" stop-color="#F8FAFC"/><stop offset="72%" stop-color="#94A3B8"/><stop offset="100%" stop-color="#1E293B"/>
+          </linearGradient>
+          <linearGradient id="hullBtm" x1="90" y1="48" x2="90" y2="76" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#475569"/><stop offset="60%" stop-color="#0F172A"/><stop offset="100%" stop-color="#020617"/>
+          </linearGradient>
+          <radialGradient id="domeGlass" cx="42%" cy="32%" r="65%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="28%" stop-color="${c.accent}" stop-opacity=".8"/><stop offset="75%" stop-color="${c.main}" stop-opacity=".95"/><stop offset="100%" stop-color="#020617"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="90" cy="54" rx="82" ry="18" fill="url(#hullBtm)"/>
+        <path d="M22 50C40 34 140 34 158 50C170 53 173 56 170 59C145 69 35 69 10 59C7 56 10 53 22 50Z" fill="url(#hullTop)" stroke="#0F172A" stroke-width="1.2"/>
+        <ellipse cx="90" cy="60" rx="46" ry="7" fill="#020617" stroke="${c.accent}" stroke-width="1.4" opacity=".88"/>
+        <ellipse cx="90" cy="60" rx="18" ry="3.2" fill="${c.accent}" opacity=".9"/>
+        <path d="M56 44C58 22 72 13 90 13C108 13 122 22 124 44C108 49 72 49 56 44Z" fill="url(#domeGlass)" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+        <ellipse cx="78" cy="24" rx="11" ry="4.5" transform="rotate(-14 78 24)" fill="#FFFFFF" opacity=".52"/>
+        <g>
+          <circle class="ufo-node" cx="34" cy="56" r="3.4" fill="${c.accent}"/>
+          <circle class="ufo-node" cx="62" cy="60" r="3.4" fill="#FFFFFF"/>
+          <circle class="ufo-node" cx="90" cy="61.5" r="3.8" fill="${c.accent}"/>
+          <circle class="ufo-node" cx="118" cy="60" r="3.4" fill="#FFFFFF"/>
+          <circle class="ufo-node" cx="146" cy="56" r="3.4" fill="${c.accent}"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <button type="button" id="ufo-toggle" aria-label="Ativar ou desativar nave 3D">🛸 Nave: ON</button>
+  <script>(function(){
+    var rb=document.getElementById('ux-read-bar'),tk=false;
+    window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){var sy=scrollY||0,mx=Math.max(1,document.documentElement.scrollHeight-innerHeight);if(rb)rb.style.transform='scaleX('+Math.min(1,sy/mx).toFixed(4)+')';tk=false;});}},{passive:true});
+
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var stage=document.getElementById('ufo-stage'),craft=document.getElementById('ufo-craft'),btn=document.getElementById('ufo-toggle');
+    if(!stage||!craft||!btn)return;
+    var enabled=localStorage.getItem('ufo_3d_on')!=='0';
+    function syncUi(){stage.classList.toggle('is-hidden',!enabled);btn.textContent=enabled?'🛸 Nave: ON':'🛸 Nave: OFF';}
+    syncUi();
+    btn.addEventListener('click',function(e){e.stopPropagation();enabled=!enabled;try{localStorage.setItem('ufo_3d_on',enabled?'1':'0');}catch(_){}syncUi();});
+
+    var x=Math.max(120,window.innerWidth*0.72),y=150,tx=x,ty=y,vx=0,vy=0,lastMove=0,t0=Date.now(),beamT=null;
+    function setTarget(cx,cy){tx=Math.max(40,Math.min(window.innerWidth-120,cx-59));ty=Math.max(40,Math.min(window.innerHeight-90,cy-36));lastMove=Date.now();}
+    document.addEventListener('pointermove',function(e){if(e.pointerType!=='touch')setTarget(e.clientX,e.clientY);},{passive:true});
+    document.addEventListener('touchmove',function(e){if(e.touches&&e.touches[0])setTarget(e.touches[0].clientX,e.touches[0].clientY);},{passive:true});
+    document.addEventListener('pointerdown',function(e){
+      if(e.target===btn)return;
+      setTarget(e.clientX,e.clientY);
+      craft.classList.add('is-beaming');
+      clearTimeout(beamT);beamT=setTimeout(function(){craft.classList.remove('is-beaming');},550);
+    },{passive:true});
+
+    function loop(){
+      if(enabled){
+        var now=Date.now();
+        if(now-lastMove>3200){
+          var tt=(now-t0)*0.00055;
+          tx=window.innerWidth*0.5+Math.cos(tt)*Math.min(340,window.innerWidth*0.32)-59;
+          ty=150+Math.sin(tt*1.9)*52;
+        }
+        var dx=tx-x,dy=ty-y;
+        vx=(vx+dx*0.032)*0.80;vy=(vy+dy*0.032)*0.80;
+        x+=vx;y+=vy;
+        var bank=Math.max(-24,Math.min(24,vx*1.85));
+        var pitch=Math.max(-18,Math.min(18,-vy*1.55));
+        var hover=Math.sin((now-t0)*0.0038)*4;
+        craft.style.transform='translate3d('+x.toFixed(1)+'px,'+(y+hover).toFixed(1)+'px,0) rotateZ('+bank.toFixed(1)+'deg) rotateX('+pitch.toFixed(1)+'deg)';
+      }
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  })();</script>
 </body></html>`;
 
   const homeHtml = `
