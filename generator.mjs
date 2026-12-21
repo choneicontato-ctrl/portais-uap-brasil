@@ -44,6 +44,30 @@ for (const site of sites) {
   const navLinks = site.navLinks || [];
   const equips = mlCatalog[site.slug] || [];
   const equipCats = [...new Set(equips.map((e) => e.categoria))];
+  const daySeed = Math.floor(Date.now() / 86400000);
+  const hashStr = (str = '') => {
+    let h = daySeed;
+    for (let i = 0; i < str.length; i++) h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+    return Math.abs(h);
+  };
+  const pickEquips = (text = '', count = 3, salt = '') => {
+    if (!equips.length) return [];
+    const low = String(text).toLowerCase();
+    const score = (eq) => {
+      const cat = `${eq.categoria} ${eq.titulo}`.toLowerCase();
+      let s = 0;
+      if (/marte|planeta|estrela|galax|webb|nasa|seti|telesc|lua|astro|espa[çc]o|cometa/.test(low) && /telesc|bin[óo]c|astro|ocular|filtro/.test(cat)) s += 5;
+      if (/noturn|noite|vigil|radar|avist|luz|pentag|militar|ovni|uap/.test(low) && /vis[ãa]o|c[âa]mera|lanterna|trip[ée]|r[áa]dio|nvr/.test(cat)) s += 5;
+      if (/campo|exped|energia|solar|video|drone|audio|pesquisa|analise|an[áa]lise/.test(low) && /energia|solar|a[çc][ãa]o|notebook|drone|gimbal|gravador/.test(cat)) s += 5;
+      return s;
+    };
+    const rot = hashStr(`${site.slug}:${salt}`) % equips.length;
+    const rotated = equips.slice(rot).concat(equips.slice(0, rot));
+    return rotated.sort((a, b) => score(b) - score(a)).slice(0, count);
+  };
+  const renderEquipCards = (items, placement) => items.map((eq) =>
+    `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(eq.categoria)}</span><h3>${esc(eq.titulo)}</h3><a class="eq-cta" data-eq-track="${esc(eq.titulo)}" data-eq-place="${esc(placement)}" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver no Mercado Livre &nearr;</a></div></article>`
+  ).join('');
 
   const lead = news[0] || {
     slug: dossiers[0]?.slug || 'sobre',
@@ -161,8 +185,10 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .eq-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--main);color:var(--acc);text-decoration:none;font-weight:800;font-size:.8rem;padding:9px 12px;border-radius:5px;transition:transform .18s var(--ease)}
 .eq-cta:hover{transform:translateY(-1px)}
 .eq-note{font-size:.78rem;color:var(--muted);background:var(--soft);border:1px solid var(--border);border-left:4px solid var(--acc);padding:10px 14px;border-radius:5px;margin:12px 0 16px}
-@media(max-width:1020px){.eq-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.eq-grid{grid-template-columns:1fr}}
+.eq-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.eq-inline{margin:24px 0;padding:16px;border:1px solid var(--border);border-top:3px solid var(--acc);border-radius:8px;background:var(--soft)}
+@media(max-width:1020px){.eq-grid,.eq-grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.eq-grid,.eq-grid-3{grid-template-columns:1fr}}
 @media(max-width:650px){.clf-grid{grid-template-columns:1fr}}
 #uap-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px) scale(.96);opacity:0;pointer-events:none;background:var(--deep);color:var(--acc);border:1.5px solid var(--acc);padding:9px 16px;border-radius:999px;font-size:.82rem;font-weight:800;z-index:9999;transition:transform .2s var(--ease),opacity .2s var(--ease)}
 #uap-toast.is-open{opacity:1;transform:translate(-50%,0) scale(1)}
@@ -286,6 +312,8 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     document.addEventListener('click',function(e){
       var cp=e.target&&e.target.closest?e.target.closest('[data-copy-text]'):null;
       if(cp){var txt=cp.getAttribute('data-copy-text')||location.href;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){window._uapToast('🔗 Link/relatório copiado!');});}else{window._uapToast('🔗 Copiado!');}}
+      var eq=e.target&&e.target.closest?e.target.closest('[data-eq-track]'):null;
+      if(eq&&typeof gtag==='function'){gtag('event','click_equipamento',{item_name:eq.getAttribute('data-eq-track'),placement:eq.getAttribute('data-eq-place')||'geral',portal:'${site.slug}'});}
     });
     var rb=document.getElementById('ux-read-bar'),tk=false;
     window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){var sy=scrollY||0,mx=Math.max(1,document.documentElement.scrollHeight-innerHeight);if(rb)rb.style.transform='scaleX('+Math.min(1,sy/mx).toFixed(4)+')';tk=false;});}},{passive:true});
@@ -357,6 +385,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
           <h3 style="margin:0 0 8px;color:var(--main);font-size:.86rem;text-transform:uppercase;">FOCO EDITORIAL</h3>
           <p style="margin:0;font-size:.82rem;color:var(--muted);line-height:1.5;">${esc(site.focus)}</p>
         </div>
+        ${equips.length ? `<div class="sidebar-box" style="background:#fff;"><h3 style="margin:0 0 8px;color:var(--main);font-size:.86rem;text-transform:uppercase;">🔭 EQUIPAMENTO EM DESTAQUE</h3>${renderEquipCards(pickEquips(site.focus, 1, 'sidebar'), 'sidebar_home')}<p style="margin:8px 0 0;text-align:center;"><a href="/equipamentos" style="font-size:.76rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos os ${equips.length} itens &rarr;</a></p></div>` : ''}
       </aside>
     </section>
 
@@ -393,7 +422,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
     ${equips.length ? `<div class="section-head" id="equipamentos"><h2>🔭 EQUIPAMENTOS RECOMENDADOS PARA OBSERVAÇÃO (${equips.length})</h2><a href="/equipamentos" style="font-size:.8rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div>
     <div class="eq-grid">
-      ${equips.slice(0, 4).map((eq) => `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(eq.categoria)}</span><h3>${esc(eq.titulo)}</h3><a class="eq-cta" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver no Mercado Livre &nearr;</a></div></article>`).join('')}
+      ${renderEquipCards(pickEquips(site.focus, 4, 'home_grid'), 'home_grid')}
     </div>` : ''}
 
     <section class="community-arena" id="comunidade">
@@ -421,7 +450,8 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     urls.push(`/${d.slug}`);
     const fullUrl = `${siteUrl}/${d.slug}`;
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${d.title} — Arquivo Oficial no ${site.name}: ${fullUrl}`)}`;
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul><p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p></article>`;
+    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos recomendados para este tema</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(pickEquips(`${d.title} ${d.summary}`, 3, d.slug), 'dossie')}</div></section>` : '';
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul><p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p>${eqBox}</article>`;
     fs.writeFileSync(path.join(outDir, `${d.slug}.html`), layout(`${d.title} | ${site.name}`, d.summary, `/${d.slug}`, body));
   }
   for (const a of news) {
@@ -429,7 +459,8 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     const fullUrl = `${siteUrl}/${a.slug}`;
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${a.title} — Veja no ${site.name}: ${fullUrl}`)}`;
     const schema = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, image: [a.image], datePublished: a.publishedIso, author: { '@type': 'Organization', name: a.source, url: a.sourceUrl } })}</script>`;
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;"><p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p><p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p></article>`;
+    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos relacionados para observar e registrar</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(pickEquips(`${a.title} ${a.description}`, 3, a.slug), 'noticia')}</div></section>` : '';
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;"><p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p><p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p>${eqBox}</article>`;
     fs.writeFileSync(path.join(outDir, `${a.slug}.html`), layout(`${a.title} | ${site.name}`, a.description, `/${a.slug}`, body, schema));
   }
 
@@ -450,7 +481,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       <button type="submit" style="background:var(--main);color:var(--acc);border:0;padding:11px 20px;border-radius:6px;font-weight:900;font-size:.92rem;cursor:pointer;">Gerar Relatório de Classificação &rarr;</button>
     </form>
     <div class="clf-result" id="clfRes"></div>
-    <div class="eq-note" style="margin-top:18px;">🔭 Quer registrar o céu com mais nitidez? <a href="/equipamentos" style="color:var(--main);font-weight:800;">Veja nossa curadoria de ${equips.length} equipamentos selecionados no Mercado Livre &rarr;</a></div>
+    ${equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos para registrar próximos avistamentos</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(pickEquips('noturno avistamento vigilia telescopio', 3, 'classificador'), 'classificador')}</div></section>` : ''}
   </section>
   <script>(function(){
     var f=document.getElementById('clfForm'),out=document.getElementById('clfRes');if(!f||!out)return;
