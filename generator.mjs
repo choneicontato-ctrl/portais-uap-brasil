@@ -42,7 +42,9 @@ for (const site of sites) {
   const dossiers = site.dossiers || [];
   const channels = site.channels || [];
   const navLinks = site.navLinks || [];
-  const equips = mlCatalog[site.slug] || [];
+  const allEquips = mlCatalog[site.slug] || [];
+  const activeEquips = allEquips.filter((e) => e.inStock !== false);
+  const equips = activeEquips.length ? activeEquips : allEquips;
   const equipCats = [...new Set(equips.map((e) => e.categoria))];
   const daySeed = Math.floor(Date.now() / 86400000);
   const hashStr = (str = '') => {
