@@ -19,6 +19,8 @@ jobs:
         with:
           node-version: '20'
       - name: Sync official science & UAP news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node auto-update.mjs
       - name: Commit updated news
         if: github.event_name != 'push'

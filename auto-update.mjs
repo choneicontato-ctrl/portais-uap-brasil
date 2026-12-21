@@ -249,20 +249,53 @@ const bySite = {
   'seres-nao-humanos': [],
 };
 
+const apiKey = process.env.GEMINI_API_KEY;
+async function translateToPtBr(item) {
+  if (!apiKey || !item?.title || item.langPt) return item;
+  // Skip already-Portuguese sources
+  if (/ufo\.com\.br|vigilia\.com\.br|inovacaotecnologica|galileu|olhardigital|canaltech/i.test(item.sourceUrl || '')) {
+    return { ...item, langPt: true };
+  }
+  try {
+    const prompt = `Traduza de forma fiel e jornalística para o português do Brasil (sem inventar fatos). Retorne APENAS JSON {"title":"...","description":"..."}:\nTítulo: ${item.title}\nResumo: ${item.description}`;
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
+    });
+    if (!r.ok) return item;
+    const j = await r.json();
+    const p = JSON.parse(j?.candidates?.[0]?.content?.parts?.[0]?.text || '{}');
+    if (p.title) {
+      return { ...item, title: String(p.title).trim(), description: String(p.description || item.description).trim(), langPt: true };
+    }
+  } catch {}
+  return item;
+}
+
 for (const siteSlug of Object.keys(bySite)) {
   const siteFeeds = FEEDS.filter((f) => f.site === siteSlug);
   const fetched = (await Promise.all(siteFeeds.map(parseFeed))).flat();
   const outPath = path.join(dataDir, `${siteSlug}.json`);
   const prev = fs.existsSync(outPath) ? JSON.parse(fs.readFileSync(outPath, 'utf8').replace(/^\uFEFF/, '')) : [];
   const map = new Map();
-  for (const it of [...fetched, ...prev]) {
+  for (const it of [...prev, ...fetched]) {
     if (it?.slug && it?.title && !map.has(it.slug)) {
       map.set(it.slug, it);
     }
   }
-  const merged = [...map.values()]
+  let merged = [...map.values()]
     .sort((a, b) => new Date(b.publishedIso).getTime() - new Date(a.publishedIso).getTime())
     .slice(0, 48);
+  if (apiKey) {
+    let translatedCount = 0;
+    for (let i = 0; i < merged.length && translatedCount < 6; i++) {
+      if (!merged[i].langPt) {
+        merged[i] = await translateToPtBr(merged[i]);
+        translatedCount++;
+      }
+    }
+  }
   fs.writeFileSync(outPath, JSON.stringify(merged, null, 2));
   console.log(`[${siteSlug}] synced ${fetched.length} fresh / ${merged.length} total real niche items.`);
 }

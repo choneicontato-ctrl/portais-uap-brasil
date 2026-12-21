@@ -127,8 +127,18 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .channel-card{border:1px solid var(--border);border-left:4px solid var(--main);border-radius:5px;padding:13px 14px;background:#fff;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--tx);transition:transform .18s var(--ease)}
 .channel-card:hover{transform:translateY(-2px);border-left-color:var(--acc)}
 .community-arena{margin:24px 0;background:linear-gradient(135deg,var(--deep),var(--main));border:2px solid var(--acc);border-radius:8px;padding:22px;color:#fff}
+.timeline-filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.tl-btn{border:1px solid var(--border);background:#fff;color:var(--main);padding:6px 12px;border-radius:999px;font-size:.76rem;font-weight:800;cursor:pointer;transition:transform .18s var(--ease),background .18s var(--ease),color .18s var(--ease)}
+.tl-btn.active,.tl-btn:hover{background:var(--main);color:var(--acc);border-color:var(--main)}
+.tl-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tl-item{border:1px solid var(--border);border-left:4px solid var(--acc);border-radius:5px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:4px}
+.tl-year{font-size:.72rem;font-weight:900;color:var(--main);text-transform:uppercase}
+.vip-form{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.vip-form input{flex:1;min-width:220px;padding:10px 14px;border-radius:6px;border:2px solid rgba(255,255,255,.35);background:#fff;color:#111;font-size:.88rem;outline:none}
+.vip-form button{padding:10px 18px;border-radius:6px;border:0;background:var(--acc);color:#0f172a;font-weight:900;font-size:.86rem;cursor:pointer}
+.vip-msg{margin-top:8px;font-size:.82rem;color:var(--acc);font-weight:700;display:none}
 .site-footer{background:var(--deep);color:#e2e8f0;margin-top:40px;padding:24px 0;font-size:.83rem;border-top:4px solid var(--acc)}
-@media(max-width:1020px){.fold-matrix,.hero-pair{grid-template-columns:1fr}.news-grid-5,.news-grid,.news-grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1020px){.fold-matrix,.hero-pair,.tl-list{grid-template-columns:1fr}.news-grid-5,.news-grid,.news-grid-3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.news-grid-5,.news-grid,.news-grid-3{grid-template-columns:1fr}.search-form{width:100%}}`;
 
   fs.writeFileSync(path.join(outDir, 'styles.css'), css);
@@ -214,17 +224,43 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       ${dossiers.map((d) => `<a href="/${d.slug}" class="news-card" data-s="1" style="padding:14px;border-top:3px solid var(--main);"><span class="ed-tag">${esc(d.country)}</span><h3 style="margin:8px 0 6px;font-size:.95rem;">${esc(d.title)}</h3><p style="margin:0;font-size:.82rem;color:var(--muted);">${esc(d.summary)}</p><small style="color:var(--main);font-weight:800;margin-top:8px;">Abrir documento e link oficial &rarr;</small></a>`).join('')}
     </div>
 
+    <div class="section-head" id="timeline"><h2>⏳ LINHA DO TEMPO DOS ARQUIVOS PÚBLICOS (1947 → 2026)</h2></div>
+    <div class="timeline-filters" aria-label="Filtrar por país">
+      <button type="button" class="tl-btn active" data-tl="all">Todos</button>
+      <button type="button" class="tl-btn" data-tl="BR">Brasil</button>
+      <button type="button" class="tl-btn" data-tl="EUA">EUA / Pentágono</button>
+      <button type="button" class="tl-btn" data-tl="FR">França (GEIPAN)</button>
+      <button type="button" class="tl-btn" data-tl="UK">Reino Unido</button>
+      <button type="button" class="tl-btn" data-tl="VA">Vaticano</button>
+      <button type="button" class="tl-btn" data-tl="CN">China (FAST)</button>
+    </div>
+    <div class="tl-list" id="tlList">
+      <div class="tl-item" data-country="EUA"><span class="tl-year">1952–1969 · EUA (Força Aérea / NARA)</span><strong>Projeto Blue Book</strong><small style="color:var(--muted);">Mais de 12.600 registros catalogados e hoje públicos nos Arquivos Nacionais dos EUA (NARA).</small></div>
+      <div class="tl-item" data-country="BR"><span class="tl-year">1977–1978 · Brasil (FAB / Pará)</span><strong>Operação Prato</strong><small style="color:var(--muted);">Relatórios, croquis e fotografias produzidos pela 1ª Zona Aérea da FAB — disponíveis no SIAN/Arquivo Nacional.</small></div>
+      <div class="tl-item" data-country="FR"><span class="tl-year">1977 · França (CNES)</span><strong>Criação do GEIPAN</strong><small style="color:var(--muted);">Agência espacial francesa abre banco público de relatos civis classificados de A até D.</small></div>
+      <div class="tl-item" data-country="BR"><span class="tl-year">1986 · Brasil (CINDACTA / FAB)</span><strong>Noite Oficial dos OVNIs</strong><small style="color:var(--muted);">Detecções simultâneas por radar e interceptação por caças F-5E e Mirage III sobre SP, RJ, MG e GO.</small></div>
+      <div class="tl-item" data-country="UK"><span class="tl-year">2008–2013 · Reino Unido (MoD)</span><strong>Abertura dos Arquivos do MoD</strong><small style="color:var(--muted);">Milhares de páginas britânicas transferidas ao The National Archives para consulta pública.</small></div>
+      <div class="tl-item" data-country="VA"><span class="tl-year">2009–2024 · Vaticano (Specola Vaticana)</span><strong>Congressos de Astrobiologia</strong><small style="color:var(--muted);">Observatório Astronômico do Vaticano promove estudos abertos sobre exoplanetas e vida extraterrestre.</small></div>
+      <div class="tl-item" data-country="CN"><span class="tl-year">2016–2026 · China (NAOC / FAST)</span><strong>Radiotelescópio FAST &amp; SETI</strong><small style="color:var(--muted);">Maior radiotelescópio de prato único do mundo participa da busca científica por tecnossinais.</small></div>
+      <div class="tl-item" data-country="EUA"><span class="tl-year">2022–2026 · EUA (Pentágono &amp; NASA)</span><strong>AARO, Audiências e Estudo NASA UAP</strong><small style="color:var(--muted);">Escritório oficial do Departamento de Defesa, sessões públicas no Congresso e painel científico aberto da NASA.</small></div>
+    </div>
+
     <div class="section-head" id="redes"><h2>ÓRGÃOS PÚBLICOS, YOUTUBE, INSTAGRAM &amp; COMUNIDADES</h2></div>
     <div class="news-grid-3">
       ${channels.map((ch) => `<a href="${esc(ch.url)}" target="_blank" rel="noopener nofollow" class="channel-card" data-s="1"><span class="ed-tag" style="font-size:.58rem;">${esc(ch.type)}</span><strong style="font-size:.93rem;">${esc(ch.name)}</strong><small style="color:var(--muted);">${esc(ch.handle)} &nearr;</small></a>`).join('')}
     </div>
 
     <section class="community-arena" id="comunidade">
-      <strong style="color:var(--acc);text-transform:uppercase;font-size:.8rem;">🛸 COMUNIDADE, RELATOS REAIS &amp; WEB APPS</strong>
-      <h2 style="margin:6px 0;">Tem um registro ou relato verificado com data, local e foto/vídeo?</h2>
-      <p style="margin:0 0 12px;opacity:.92;font-size:.92rem;">Este portal reúne exclusivamente fontes verificáveis, documentos públicos e pesquisas abertas. Para enviar um relato, estudo ou sugestão de pauta para análise editorial (sem publicação de material inventado), escreva para <strong>chonei.contato@gmail.com</strong>. Em breve: Web Apps exclusivos desta rede.</p>
-      <a href="/contato" style="display:inline-block;background:var(--acc);color:#0f172a;padding:9px 16px;border-radius:6px;font-weight:900;text-decoration:none;font-size:.85rem;">Enviar Relato / Falar com a Redação &rarr;</a>
+      <strong style="color:var(--acc);text-transform:uppercase;font-size:.8rem;">🛸 LISTA VIP — NOVOS ARQUIVOS &amp; 3 WEB APPS EXCLUSIVOS</strong>
+      <h2 style="margin:6px 0;">Receba aviso quando liberarmos os Web Apps e novos dossiês públicos</h2>
+      <p style="margin:0;opacity:.92;font-size:.92rem;">Estamos preparando 3 ferramentas/Web Apps exclusivos para a comunidade acompanhar registros oficiais, mapas e alertas em tempo real. Deixe seu e-mail para entrar na lista prioritária (ou envie um relato real para <strong>chonei.contato@gmail.com</strong>).</p>
+      <form class="vip-form" id="vipForm" onsubmit="event.preventDefault();var em=document.getElementById('vipEmail').value.trim();if(!em)return;try{localStorage.setItem('vip_uap_email',em);}catch(e){}var m=document.getElementById('vipMsg');m.style.display='block';m.innerHTML='✅ Interesse registrado! Para confirmar ou enviar um relato, clique aqui: <a style=&quot;color:#fff;text-decoration:underline;&quot; href=&quot;mailto:chonei.contato@gmail.com?subject=Lista%20VIP%20${encodeURIComponent(site.name)}&amp;body=Quero%20entrar%20na%20lista%20VIP%20com%20o%20email:%20'+encodeURIComponent(em)+'&quot;>Confirmar envio por e-mail &rarr;</a>';">
+        <input type="email" id="vipEmail" required placeholder="Seu melhor e-mail para alertas e lista VIP...">
+        <button type="submit">Entrar na Lista VIP &rarr;</button>
+      </form>
+      <div class="vip-msg" id="vipMsg"></div>
     </section>
+    <script>(function(){document.querySelectorAll('.tl-btn').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tl-btn').forEach(function(x){x.classList.remove('active');});b.classList.add('active');var f=b.getAttribute('data-tl');document.querySelectorAll('#tlList .tl-item').forEach(function(it){it.style.display=(f==='all'||it.getAttribute('data-country')===f)?'flex':'none';});});});})();</script>
 
     <div class="section-head"><h2>MAIS REGISTROS &amp; NOTÍCIAS VERIFICADAS</h2></div>
     <div class="news-grid">
