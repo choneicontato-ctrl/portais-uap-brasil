@@ -3,39 +3,249 @@
     "slug": "o-contato-seres-nao-humanos",
     "name": "O Contato com Seres Não Humanos",
     "short": "M1",
-    "tagline": "Notícias em tempo real • Arquivos Públicos UAP (Pentágono, NASA, Brasil, Vaticano)",
+    "tagline": "Governo, Pentágono (AARO), Congresso dos EUA, NARA & Registros Militares UAP",
     "colors": {
       "main": "#0F2942",
       "top": "#163A5C",
       "deep": "#091B2C",
       "accent": "#38BDF8"
     },
-    "focus": "Arquivos Militares, Audiências do Congresso dos EUA (UAP), Pentágono (AARO) e Relatórios Oficiais."
+    "focus": "Arquivos Militares, Audiências do Congresso dos EUA (UAP), Pentágono (AARO), NARA e Relatórios de Defesa.",
+    "navLinks": [
+      { "label": "Início", "href": "/" },
+      { "label": "Pentágono & AARO", "href": "/#dossies" },
+      { "label": "Tempo Real", "href": "/#ultimas" },
+      { "label": "YouTube & Redes", "href": "/#redes" },
+      { "label": "Comunidade", "href": "/#comunidade" },
+      { "label": "Sobre", "href": "/sobre" }
+    ],
+    "dossiers": [
+      {
+        "slug": "aaro-pentagono-relatorios-oficiais-uap",
+        "country": "EUA · Pentágono / DoD",
+        "title": "AARO (Pentágono): Como Funcionam os Relatórios Oficiais de UAP",
+        "summary": "Estrutura do escritório All-domain Anomaly Resolution Office do Departamento de Defesa dos EUA, metodologia de triagem militar e portal público de casos resolvidos e pendentes.",
+        "officialUrl": "https://www.aaro.mil/",
+        "officialLabel": "Acessar Portal Oficial AARO.mil",
+        "details": [
+          "Criada pelo Departamento de Defesa norte-americano para unificar registros de fenômenos anômalos em ar, espaço e ambiente subaquático.",
+          "Publica relatórios anuais obrigatórios ao Congresso dos EUA e divulga vídeos/análises de casos analisados por especialistas de defesa.",
+          "Mantém canal formal de recebimento de relatos de militares da ativa, veteranos e prestadores federais."
+        ]
+      },
+      {
+        "slug": "nara-arquivos-nacionais-eua-colecao-uap",
+        "country": "EUA · NARA / Arquivos Nacionais",
+        "title": "NARA (Arquivos Nacionais dos EUA): Coleção Oficial de Documentos UAP",
+        "summary": "Acesso público aos arquivos federais desclassificados pela legislação de transparência UAP, incluindo registros históricos do Projeto Blue Book.",
+        "officialUrl": "https://www.archives.gov/research/topics/uaps",
+        "officialLabel": "Consultar Acervo Oficial NARA",
+        "details": [
+          "O National Archives and Records Administration (NARA) centraliza documentos governamentais transferidos por agências federais sob diretriz legal dos EUA.",
+          "Reúne microfilmes, memorandos históricos da Força Aérea (Projeto Blue Book, encerrado em 1969) e novos lotes conforme desclassificação.",
+          "Acesso 100% público e verificável diretamente pelo catálogo oficial governamental."
+        ]
+      },
+      {
+        "slug": "congresso-eua-audiencias-publicas-uap",
+        "country": "EUA · Congresso / Oversight",
+        "title": "Audiências Públicas no Congresso dos EUA: Testemunhos Sob Juramento",
+        "summary": "Resumo factual das sessões públicas realizadas no Capitólio com ex-oficiais de inteligência e aviadores navais sobre segurança aeroespacial.",
+        "officialUrl": "https://oversight.house.gov/",
+        "officialLabel": "Comitê de Supervisão da Câmara (EUA)",
+        "details": [
+          "As audiências públicas colocaram o tema UAP na pauta bipartidária de segurança nacional e transparência orçamentária.",
+          "Pilotos e ex-agentes relataram encontros em áreas de treinamento militar e pediram canais seguros de notificação sem estigma profissional.",
+          "Transcrições e vídeos oficiais ficam arquivados publicamente no canal do Congresso norte-americano."
+        ]
+      },
+      {
+        "slug": "mod-reino-unido-arquivos-defesa-nacionais",
+        "country": "Reino Unido · MoD / National Archives",
+        "title": "Arquivos Desclassificados do Reino Unido (Ministério da Defesa / MoD)",
+        "summary": "Milhares de páginas de registros britânicos de avistamentos civis e militares transferidos para consulta pública no The National Archives.",
+        "officialUrl": "https://www.nationalarchives.gov.uk/ufos/",
+        "officialLabel": "The National Archives — UK",
+        "details": [
+          "A unidade especializada do Ministério da Defesa britânico compilou cartas, mapas e relatórios de radares durante décadas antes de encerrar o escritório em 2009.",
+          "Os documentos revelam protocolos oficiais de resposta aérea e casos investigados em conjunto com controle de tráfego aéreo.",
+          "Guias e lotes digitalizados estão disponíveis publicamente no portal nacional britânico."
+        ]
+      }
+    ],
+    "channels": [
+      { "type": "Órgão Público", "name": "AARO — Departamento de Defesa (EUA)", "handle": "aaro.mil", "url": "https://www.aaro.mil/" },
+      { "type": "Órgão Público", "name": "NARA — UAP Records (EUA)", "handle": "archives.gov", "url": "https://www.archives.gov/research/topics/uaps" },
+      { "type": "Portal Investigativo", "name": "Revista UFO Brasil", "handle": "ufo.com.br", "url": "https://ufo.com.br/" },
+      { "type": "Defesa & Aviação", "name": "The War Zone (TWZ)", "handle": "twz.com", "url": "https://www.twz.com/" },
+      { "type": "Comunidade Reddit", "name": "r/UAP & r/UFOs (Discussão Pública)", "handle": "reddit.com/r/UAP", "url": "https://www.reddit.com/r/UAP/" },
+      { "type": "YouTube Oficial", "name": "NASA Live & Canal Oficial", "handle": "@NASA", "url": "https://www.youtube.com/@NASA" }
+    ]
   },
   {
     "slug": "o-primeiro-contato",
     "name": "O Primeiro Contato",
     "short": "M1",
-    "tagline": "Ciência Espacial, Astrobiologia, NASA, Vaticano e Fenômenos Não Identificados",
+    "tagline": "NASA UAP, SETI, Astrobiologia, James Webb, Observatório do Vaticano & Ciência",
     "colors": {
       "main": "#3B0764",
       "top": "#4C1D95",
       "deep": "#240440",
       "accent": "#F59E0B"
     },
-    "focus": "Astrobiologia, NASA UAP Study, Sinais Espaciais, Observatório do Vaticano e Missões Científicas."
+    "focus": "Astrobiologia, NASA UAP Study, Sinais Espaciais (SETI/FAST), Telescópio James Webb e Observatório do Vaticano.",
+    "navLinks": [
+      { "label": "Início", "href": "/" },
+      { "label": "NASA & Vaticano", "href": "/#dossies" },
+      { "label": "Ciência Tempo Real", "href": "/#ultimas" },
+      { "label": "YouTube & Canais", "href": "/#redes" },
+      { "label": "Comunidade", "href": "/#comunidade" },
+      { "label": "Sobre", "href": "/sobre" }
+    ],
+    "dossiers": [
+      {
+        "slug": "nasa-estudo-independente-uap-dados-abertos",
+        "country": "NASA · Ciência Aberta",
+        "title": "NASA UAP: Estudo Independente, Sensores Calibrados e IA",
+        "summary": "Como a agência espacial norte-americana estruturará a coleta científica de dados abertos para distinguir fenômenos conhecidos de anomalias reais.",
+        "officialUrl": "https://science.nasa.gov/uap/",
+        "officialLabel": "NASA Science — Página Oficial UAP",
+        "details": [
+          "Painel composto por astrônomos, astrofísicos e especialistas em ciência de dados defende rigor metodológico e calibração de instrumentos.",
+          "Recomenda usar satélites de observação da Terra, aprendizado de máquina e relato padronizado de aviação civil.",
+          "Conclusão central: não há evidência científica conclusiva de origem extraterrestre nos dados públicos atuais, mas a qualidade dos dados precisa melhorar."
+        ]
+      },
+      {
+        "slug": "observatorio-vaticano-astrobiologia-vida-extraterrestre",
+        "country": "Vaticano · Specola Vaticana",
+        "title": "Observatório Astronômico do Vaticano: Astrobiologia e Vida Fora da Terra",
+        "summary": "O papel histórico do Observatório do Vaticano em congressos de astrobiologia, meteorítica e reflexão ética sobre um eventual contato.",
+        "officialUrl": "https://www.vaticanobservatory.org/",
+        "officialLabel": "Vatican Observatory (Oficial)",
+        "details": [
+          "Mantido pela Santa Sé, o observatório possui sedes em Castel Gandolfo (Itália) e no Arizona (EUA), realizando pesquisas em astronomia e exoplanetas.",
+          "Reúne cientistas internacionais para discutir bioassinaturas, origem da vida e impacto filosófico da descoberta de vida extraterrestre.",
+          "Publica artigos, podcasts e notas públicas diretamente em seu site oficial."
+        ]
+      },
+      {
+        "slug": "seti-fast-china-busca-tecnossinais",
+        "country": "SETI · China (FAST) · Global",
+        "title": "SETI e Radiotelescópio FAST (China): A Busca Científica por Tecnossinais",
+        "summary": "Como observatórios internacionais rastreiam milhões de estrelas em busca de transmissões de rádio, pulsos de laser e assinaturas tecnológicas.",
+        "officialUrl": "https://www.seti.org/",
+        "officialLabel": "SETI Institute (Oficial)",
+        "details": [
+          "O SETI Institute opera pesquisas com o Allen Telescope Array (ATA) analisando sinais de rádio de banda estreita no espaço profundo.",
+          "O radiotelescópio FAST (Five-hundred-meter Aperture Spherical Telescope), na China, é o maior telescópio de prato único do mundo e também apoia buscas de sinais alienígenas.",
+          "Todos os sinais candidatos passam por protocolos públicos de verificação antes de qualquer anúncio científico."
+        ]
+      },
+      {
+        "slug": "james-webb-exoplanetas-bioassinaturas",
+        "country": "NASA / ESA / CSA · JWST",
+        "title": "Telescópio James Webb e Bioassinaturas em Exoplanetas",
+        "summary": "Como a espectroscopia infravermelha analisa atmosferas de mundos distantes em busca de água, metano, CO₂ e sinais químicos de habitabilidade.",
+        "officialUrl": "https://science.nasa.gov/mission/webb/",
+        "officialLabel": "Missão James Webb — NASA",
+        "details": [
+          "O JWST permite observar a luz filtrada pela atmosfera de exoplanetas em zonas habitáveis.",
+          "Cientistas buscam combinações de gases que possam indicar atividade biológica, sempre aplicando revisão por pares.",
+          "Os dados brutos e comunicados oficiais ficam abertos à comunidade científica mundial."
+        ]
+      }
+    ],
+    "channels": [
+      { "type": "Agência Espacial", "name": "NASA Science — UAP & Exoplanetas", "handle": "science.nasa.gov", "url": "https://science.nasa.gov/uap/" },
+      { "type": "YouTube Oficial", "name": "NASA YouTube (Vídeos & Lives)", "handle": "@NASA", "url": "https://www.youtube.com/@NASA" },
+      { "type": "Ciência & Astrobiologia", "name": "SETI Institute", "handle": "seti.org", "url": "https://www.seti.org/" },
+      { "type": "Observatório", "name": "Vatican Observatory", "handle": "vaticanobservatory.org", "url": "https://www.vaticanobservatory.org/" },
+      { "type": "Instagram Oficial", "name": "NASA no Instagram", "handle": "@nasa", "url": "https://www.instagram.com/nasa/" },
+      { "type": "Instagram Oficial", "name": "SETI Institute no Instagram", "handle": "@setiinstitute", "url": "https://www.instagram.com/setiinstitute/" }
+    ]
   },
   {
     "slug": "seres-nao-humanos",
     "name": "Seres Não Humanos — O Que Você Sabe?",
     "short": "M1",
-    "tagline": "Acervo Público: Operação Prato, Noite Oficial dos OVNIs (1986), NARA, GEIPAN e China",
+    "tagline": "Acervo Brasil & Mundo: Operação Prato, 1986, Arquivo Nacional, GEIPAN & Relatos",
     "colors": {
       "main": "#064E3B",
       "top": "#065F46",
       "deep": "#043327",
       "accent": "#FACC15"
     },
-    "focus": "Acervo Histórico Brasileiro (FAB / Arquivo Nacional), Casos Clássicos Mundiais e Documentos Públicos."
+    "focus": "Acervo Histórico Brasileiro (FAB / Arquivo Nacional), Casos Clássicos Mundiais (GEIPAN), Relatos Reais e Comunidades.",
+    "navLinks": [
+      { "label": "Início", "href": "/" },
+      { "label": "Arquivo Brasil", "href": "/#dossies" },
+      { "label": "Casos & Notícias", "href": "/#ultimas" },
+      { "label": "Comunidades & Relatos", "href": "/#redes" },
+      { "label": "Enviar Relato", "href": "/#comunidade" },
+      { "label": "Sobre", "href": "/sobre" }
+    ],
+    "dossiers": [
+      {
+        "slug": "operacao-prato-1977-colares-fab-arquivo-nacional",
+        "country": "Brasil · Pará / FAB (1977)",
+        "title": "Operação Prato (1977–1978): O Que Está no Arquivo Nacional",
+        "summary": "Investigação militar conduzida pela 1ª Zona Aérea da Força Aérea Brasileira em Colares (PA), com centenas de documentos, croquis e fotografias públicas.",
+        "officialUrl": "https://www.gov.br/arquivonacional/pt-br",
+        "officialLabel": "Consultar SIAN / Arquivo Nacional",
+        "details": [
+          "Deflagrada em 1977 após relatos de moradores sobre objetos luminosos na ilha de Colares e arredores no Pará.",
+          "Os relatórios oficiais da equipe militar foram transferidos para guarda pública no Sistema de Informações do Arquivo Nacional (SIAN).",
+          "Inclui mapas, desenhos feitos por testemunhas e registros horários de observação."
+        ]
+      },
+      {
+        "slug": "noite-oficial-dos-ovnis-1986-brasil",
+        "country": "Brasil · FAB / CINDACTA (1986)",
+        "title": "Noite Oficial dos OVNIs (19 de maio de 1986): Radar e Interceptação",
+        "summary": "Mais de 20 objetos detectados em radares civis e militares sobre São Paulo, Rio de Janeiro, Minas Gerais e Goiás, com caças F-5E e Mirage III acionados.",
+        "officialUrl": "https://www.gov.br/arquivonacional/pt-br",
+        "officialLabel": "Arquivo Nacional do Brasil (Gov.br)",
+        "details": [
+          "O episódio gerou coletiva oficial do Ministério da Aeronáutica na época e relatório técnico conclusivo posterior.",
+          "As gravações de controle de tráfego aéreo (CINDACTA) e transcrições estão catalogadas no acervo público brasileiro.",
+          "É um dos casos de detecção simultânea (visual + radar) mais estudados da América Latina."
+        ]
+      },
+      {
+        "slug": "geipan-franca-banco-publico-relatos",
+        "country": "França · GEIPAN / CNES",
+        "title": "GEIPAN (França): O Banco Público Aberto de Relatos e Classificações",
+        "summary": "Como a agência espacial francesa investiga relatos de cidadãos e classifica casos de A (explicado) até D (sem explicação após análise).",
+        "officialUrl": "https://www.cnes-geipan.fr/",
+        "officialLabel": "Base Pública GEIPAN / CNES",
+        "details": [
+          "Criado em 1977 e integrado ao CNES (agência espacial francesa), publica na internet os dossiês anonimizados de testemunhas.",
+          "Usa quatro categorias públicas: A (perfeitamente identificado), B (provavelmente identificado), C (dados insuficientes) e D (não identificado).",
+          "Referência mundial de transparência científica no tratamento de relatos civis."
+        ]
+      },
+      {
+        "slug": "arquivo-nacional-brasil-como-pesquisar-ovnis",
+        "country": "Brasil · Guia de Consulta Pública",
+        "title": "Como Pesquisar Documentos Oficiais de OVNIs no Arquivo Nacional (SIAN)",
+        "summary": "Passo a passo prático para qualquer cidadão pesquisar gratuitamente o fundo 'Objeto Voador Não Identificado' no portal federal brasileiro.",
+        "officialUrl": "https://sian.an.gov.br/",
+        "officialLabel": "Abrir Sistema SIAN (Oficial)",
+        "details": [
+          "Basta criar um cadastro gratuito no sistema SIAN do Arquivo Nacional do Brasil.",
+          "Pesquise pelo fundo documental correspondente a Objetos Voadores Não Identificados (BR DFANBSB ARX).",
+          "Todos os arquivos digitalizados podem ser baixados e conferidos diretamente na fonte governamental."
+        ]
+      }
+    ],
+    "channels": [
+      { "type": "Órgão Público", "name": "Arquivo Nacional do Brasil (SIAN)", "handle": "sian.an.gov.br", "url": "https://sian.an.gov.br/" },
+      { "type": "Portal Brasileiro", "name": "Portal Vigília (Casos & Pesquisa)", "handle": "vigilia.com.br", "url": "https://vigilia.com.br/" },
+      { "type": "Portal Brasileiro", "name": "Revista UFO Brasil", "handle": "ufo.com.br", "url": "https://ufo.com.br/" },
+      { "type": "Base Internacional", "name": "GEIPAN / Agência Espacial Francesa", "handle": "cnes-geipan.fr", "url": "https://www.cnes-geipan.fr/" },
+      { "type": "Comunidade Reddit", "name": "r/UFOs & r/UFOB (Relatos Mundiais)", "handle": "reddit.com/r/UFOs", "url": "https://www.reddit.com/r/UFOs/" },
+      { "type": "Instagram Oficial", "name": "Arquivo Nacional no Instagram", "handle": "@arquivonacionalbrasil", "url": "https://www.instagram.com/arquivonacionalbrasil/" }
+    ]
   }
 ]
