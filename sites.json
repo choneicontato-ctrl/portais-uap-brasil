@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "o-contato-seres-nao-humanos",
+    "name": "O Contato com Seres Não Humanos",
+    "short": "OCSNH",
+    "tagline": "Notícias em tempo real, relatórios oficiais desclassificados (Pentágono, NASA, Brasil, Vaticano) e investigações sobre UAPs.",
+    "theme": {
+      "bg": "#060913",
+      "surface": "#0d1324",
+      "text": "#f1f5f9",
+      "muted": "#94a3b8",
+      "primary": "#38bdf8",
+      "accent": "#22c55e",
+      "border": "#1e293b"
+    },
+    "focus": "Arquivos Militares, Audiências do Congresso dos EUA (UAP), Pentágono (AARO) e Relatórios Oficiais."
+  },
+  {
+    "slug": "o-primeiro-contato",
+    "name": "O Primeiro Contato",
+    "short": "OPC",
+    "tagline": "Observatório de Ciência Espacial, Astrobiologia, NASA, Vaticano e Fenômenos Aeroespaciais Não Identificados.",
+    "theme": {
+      "bg": "#0b0f17",
+      "surface": "#131a29",
+      "text": "#f8fafc",
+      "muted": "#9ca3af",
+      "primary": "#a855f7",
+      "accent": "#f59e0b",
+      "border": "#262f45"
+    },
+    "focus": "Astrobiologia, NASA UAP Study, Sinais Espaciais, Observatório do Vaticano e Missões Científicas."
+  },
+  {
+    "slug": "seres-nao-humanos",
+    "name": "Seres Não Humanos — O Que Você Sabe?",
+    "short": "SNH",
+    "tagline": "Acervo público detalhado: Operação Prato, Noite Oficial dos OVNIs (1986), NARA (EUA), GEIPAN (França) e China.",
+    "theme": {
+      "bg": "#090d0b",
+      "surface": "#111a15",
+      "text": "#ecfdf5",
+      "muted": "#9ca3af",
+      "primary": "#10b981",
+      "accent": "#eab308",
+      "border": "#1f3328"
+    },
+    "focus": "Acervo Histórico Brasileiro (FAB / Arquivo Nacional), Casos Clássicos Mundiais e Documentos Públicos."
+  }
+]
