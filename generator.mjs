@@ -83,7 +83,14 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .main-header{background:linear-gradient(180deg,var(--top),var(--main));color:#FFFFFF;min-height:80px;display:flex;align-items:center;border-bottom:3px solid var(--acc)}
 .header-grid{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 18px;width:100%;flex-wrap:wrap}
 .brand-left{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
-.m1-badge{background:rgba(255,255,255,.12);border:2px solid var(--acc);color:var(--acc);font-weight:900;font-size:1.4rem;padding:4px 12px;border-radius:6px}
+.m1-badge{background:rgba(0,0,0,.28);border:2px solid var(--acc);border-radius:10px;padding:5px 9px;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 14px rgba(0,0,0,.35),inset 0 0 10px rgba(255,255,255,.06);transition:transform .22s var(--ease),box-shadow .22s var(--ease)}
+.brand-left:hover .m1-badge{transform:scale(1.04);box-shadow:0 0 18px color-mix(in srgb,var(--acc) 45%,transparent)}
+.eye-logo{display:block;width:44px;height:28px;overflow:visible}
+.eye-pupil{transform-origin:32px 20px;transition:transform .25s var(--ease)}
+.brand-left:hover .eye-pupil{transform:scale(1.16)}
+@keyframes eyePulse{0%,100%{opacity:.85}50%{opacity:1}}
+.eye-iris-glow{animation:eyePulse 3.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.eye-iris-glow{animation:none}}
 .brand-title{font-size:1.4rem;font-weight:800;line-height:1.1}.brand-slogan{font-size:.82rem;color:var(--acc);font-weight:600}
 .search-form{display:flex;align-items:center;background:#fff;border-radius:999px;padding:0 14px;height:36px;width:255px;border:2px solid var(--acc)}
 .search-form input{border:0;outline:0;width:100%;font-size:.84rem;background:transparent;color:#111}
@@ -126,6 +133,19 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
   fs.writeFileSync(path.join(outDir, 'styles.css'), css);
 
+  const eyeSvg = (w = 44, h = 28) => `<svg class="eye-logo" width="${w}" height="${h}" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M3 20C10 8 20.5 3 32 3C43.5 3 54 8 61 20C54 32 43.5 37 32 37C20.5 37 10 32 3 20Z" fill="rgba(0,0,0,0.55)" stroke="${c.accent}" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M12 20C17 12.5 24 9 32 9C40 9 47 12.5 52 20C47 27.5 40 31 32 31C24 31 17 27.5 12 20Z" fill="rgba(255,255,255,0.06)"/>
+    <circle class="eye-iris-glow" cx="32" cy="20" r="10.2" fill="${c.main}" stroke="${c.accent}" stroke-width="2"/>
+    <circle cx="32" cy="20" r="6.6" fill="none" stroke="${c.accent}" stroke-width="0.9" stroke-dasharray="2 2.2" opacity="0.75"/>
+    <g class="eye-pupil">
+      <ellipse cx="32" cy="20" rx="2.6" ry="5.6" fill="#020617"/>
+      <circle cx="32" cy="20" r="1.4" fill="${c.accent}"/>
+    </g>
+    <circle cx="28.6" cy="16.4" r="1.7" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="35.6" cy="23.2" r="0.9" fill="#FFFFFF" opacity="0.55"/>
+  </svg>`;
+
   const layout = (title, desc, canon, body, extra = '') => `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -133,6 +153,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
   <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="google-site-verification" content="${GSC_META}"><meta name="msvalidate.01" content="${BING_META}"><meta name="p:domain_verify" content="${PINTEREST_META}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="canonical" href="${siteUrl}${canon}">
   <link rel="stylesheet" href="/styles.css">
   <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
@@ -142,9 +163,9 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 </head>
 <body>
   <div id="ux-read-bar" aria-hidden="true"></div>
-  <div class="utility-bar"><div class="container utility-inner"><div class="utility-links"><a href="https://o-contato-seres-nao-humanos.pages.dev/">rede.m1 · contato</a><a href="https://o-primeiro-contato.pages.dev/">primeiro contato</a><a href="https://seres-nao-humanos.pages.dev/">seres não humanos</a></div><a href="/sobre" style="font-weight:700;color:var(--main);text-decoration:none;white-space:nowrap;">Critério Editorial</a></div></div>
+  <div class="utility-bar"><div class="container utility-inner"><div class="utility-links"><a href="https://o-contato-seres-nao-humanos.pages.dev/">rede.olho · contato</a><a href="https://o-primeiro-contato.pages.dev/">primeiro contato</a><a href="https://seres-nao-humanos.pages.dev/">seres não humanos</a></div><a href="/sobre" style="font-weight:700;color:var(--main);text-decoration:none;white-space:nowrap;">Critério Editorial</a></div></div>
   <header class="main-header"><div class="container header-grid">
-    <a href="/" class="brand-left"><span class="m1-badge">${esc(site.short)}</span><div><div class="brand-title">${esc(site.name)}</div><div class="brand-slogan">${esc(site.tagline)}</div></div></a>
+    <a href="/" class="brand-left" aria-label="${esc(site.name)}"><span class="m1-badge">${eyeSvg(44, 28)}</span><div><div class="brand-title">${esc(site.name)}</div><div class="brand-slogan">${esc(site.tagline)}</div></div></a>
     <form class="search-form" onsubmit="event.preventDefault();var q=this.querySelector('input').value.toLowerCase();document.querySelectorAll('[data-s]').forEach(el=>{el.style.display=!q||el.textContent.toLowerCase().includes(q)?'':'none';});"><input type="search" placeholder="Buscar caso, órgão ou notícia..."></form>
   </div></header>
   <nav class="nav-bar"><div class="container nav-scroll">
@@ -238,6 +259,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   fs.writeFileSync(path.join(outDir, 'ads.txt'), `google.com, ${ADSENSE_ID.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
   const rssItems = news.slice(0, 20).map((a) => `    <item><title>${esc(a.title)}</title><link>${siteUrl}/${a.slug}</link><guid>${siteUrl}/${a.slug}</guid><pubDate>${new Date(a.publishedIso).toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join('\n');
+  fs.writeFileSync(path.join(outDir, 'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${c.deep}"/><path d="M8 32C14 21 22.5 16 32 16C41.5 16 50 21 56 32C50 43 41.5 48 32 48C22.5 48 14 43 8 32Z" fill="${c.main}" stroke="${c.accent}" stroke-width="3"/><circle cx="32" cy="32" r="9.5" fill="#020617" stroke="${c.accent}" stroke-width="2.2"/><ellipse cx="32" cy="32" rx="2.4" ry="5.5" fill="${c.accent}"/><circle cx="29" cy="28.5" r="1.8" fill="#FFFFFF"/></svg>\n`);
   fs.writeFileSync(path.join(outDir, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(site.name)}</title><link>${siteUrl}/</link><description>${esc(site.tagline)}</description><language>pt-br</language>\n${rssItems}\n</channel></rss>\n`);
   console.log(`Generated UNIQUE M1 ${site.slug} (${news.length} niche items, ${dossiers.length} dossiers, ${urls.length} URLs)`);
 }
