@@ -1,5 +1,29 @@
 [
   {
+    "slug": "new-map-of-lagoon-nebula-solves-decades-old-cosmic-mystery",
+    "title": "Novo mapa da Nebulosa da Lagoa resolve mistério cósmico de décadas",
+    "description": "Novo trabalho da estudante de pós-graduação da Universidade do Chile, Amrita Singh, tem grandes implicações para a formação e evolução de galáxias e resolve um mistério astrofísico de longa data sobre como medir a composição química do gás disperso entre as estrelas.",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-map-of-lagoon-nebu.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T18:00:01.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "why-parasitic-space-aliens-could-be-the-real-grinches",
+    "title": "Por que alienígenas parasitas espaciais podem ser os verdadeiros Grinches",
+    "description": "Ao contrário do Grinch, que roubou o Natal, mas teve uma mudança de coração digna de Charles Dickens, espécies predatórias do tipo que atacou a Terra no filme de Roland Emmerich de 1996, 'Independence Day', eram predadores de topo vindos do espaço. Essas criaturas detestáveis não tinham noção do que alguém c",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-parasitic-space-al.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T17:00:08.000Z",
+    "langPt": true
+  },
+  {
     "slug": "nasa-odyssey-s-final-images-of-mars-show-cratered-landscape",
     "title": "Últimas imagens de Marte da sonda Odyssey da NASA mostram paisagem repleta de crateras",
     "description": "Durante 25 anos, a sonda 2001 Mars Odyssey da NASA mapeou o gelo, a composição química e os elementos da superfície do Planeta Vermelho, fornecendo dados que os cientistas ainda usam hoje na busca por locais potenciais de pouso. A missão da Odyssey em Marte chegou ao fim em 7 de dezembro.",
@@ -260,7 +284,8 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/the-debrief-remove-jonathan-grey-david-grusch/",
     "publishedAt": "2026-12-14",
-    "publishedIso": "2026-12-14T21:10:10.000Z"
+    "publishedIso": "2026-12-14T21:10:10.000Z",
+    "langPt": true
   },
   {
     "slug": "proposta-para-abrir-arquivos-de-ovnis-fica-fora-do-projeto-de-defesa-dos",
@@ -271,7 +296,8 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/uapda-emenda-burlison-fora-ndaa-2027/",
     "publishedAt": "2026-12-13",
-    "publishedIso": "2026-12-13T19:47:27.000Z"
+    "publishedIso": "2026-12-13T19:47:27.000Z",
+    "langPt": true
   },
   {
     "slug": "agua-viva-no-ceu-como-um-nome-se-transformou-em-folclore-da-ufologia",
@@ -282,6 +308,7 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/agua-viva-no-ceu-como-um-nome-se-transformou-em-folclore-da-ufologia/",
     "publishedAt": "2026-12-12",
-    "publishedIso": "2026-12-12T21:33:30.000Z"
+    "publishedIso": "2026-12-12T21:33:30.000Z",
+    "langPt": true
   }
 ]
