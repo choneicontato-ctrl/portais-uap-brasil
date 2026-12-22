@@ -396,7 +396,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       ${dossiers.map((d) => `<a href="/${d.slug}" class="news-card" data-s="1" style="padding:14px;border-top:3px solid var(--main);"><span class="ed-tag">${esc(d.country)}</span><h3 style="margin:8px 0 6px;font-size:.95rem;">${esc(d.title)}</h3><p style="margin:0;font-size:.82rem;color:var(--muted);">${esc(d.summary)}</p><small style="color:var(--main);font-weight:800;margin-top:8px;">Abrir documento e link oficial &rarr;</small></a>`).join('')}
     </div>
 
-    <div class="section-head" id="timeline"><h2>⏳ LINHA DO TEMPO DOS ARQUIVOS PÚBLICOS (1947 → 2026)</h2></div>
+    <div class="section-head" id="timeline"><h2>⏳ LINHA DO TEMPO DOS ARQUIVOS PÚBLICOS (1947 → ${new Date().getFullYear()})</h2></div>
     <div class="timeline-filters" aria-label="Filtrar por país">
       <button type="button" class="tl-btn active" data-tl="all">Todos</button>
       <button type="button" class="tl-btn" data-tl="BR">Brasil</button>
@@ -413,8 +413,8 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
       <div class="tl-item" data-country="BR"><span class="tl-year">1986 · Brasil (CINDACTA / FAB)</span><strong>Noite Oficial dos OVNIs</strong><small style="color:var(--muted);">Detecções simultâneas por radar e interceptação por caças F-5E e Mirage III sobre SP, RJ, MG e GO.</small></div>
       <div class="tl-item" data-country="UK"><span class="tl-year">2008–2013 · Reino Unido (MoD)</span><strong>Abertura dos Arquivos do MoD</strong><small style="color:var(--muted);">Milhares de páginas britânicas transferidas ao The National Archives para consulta pública.</small></div>
       <div class="tl-item" data-country="VA"><span class="tl-year">2009–2024 · Vaticano (Specola Vaticana)</span><strong>Congressos de Astrobiologia</strong><small style="color:var(--muted);">Observatório Astronômico do Vaticano promove estudos abertos sobre exoplanetas e vida extraterrestre.</small></div>
-      <div class="tl-item" data-country="CN"><span class="tl-year">2016–2026 · China (NAOC / FAST)</span><strong>Radiotelescópio FAST &amp; SETI</strong><small style="color:var(--muted);">Maior radiotelescópio de prato único do mundo participa da busca científica por tecnossinais.</small></div>
-      <div class="tl-item" data-country="EUA"><span class="tl-year">2022–2026 · EUA (Pentágono &amp; NASA)</span><strong>AARO, Audiências e Estudo NASA UAP</strong><small style="color:var(--muted);">Escritório oficial do Departamento de Defesa, sessões públicas no Congresso e painel científico aberto da NASA.</small></div>
+      <div class="tl-item" data-country="CN"><span class="tl-year">2016–${new Date().getFullYear()} · China (NAOC / FAST)</span><strong>Radiotelescópio FAST &amp; SETI</strong><small style="color:var(--muted);">Maior radiotelescópio de prato único do mundo participa da busca científica por tecnossinais.</small></div>
+      <div class="tl-item" data-country="EUA"><span class="tl-year">2022–${new Date().getFullYear()} · EUA (Pentágono &amp; NASA)</span><strong>AARO, Audiências e Estudo NASA UAP</strong><small style="color:var(--muted);">Escritório oficial do Departamento de Defesa, sessões públicas no Congresso e painel científico aberto da NASA.</small></div>
     </div>
 
     <div class="section-head" id="redes"><h2>ÓRGÃOS PÚBLICOS, YOUTUBE, INSTAGRAM &amp; COMUNIDADES</h2></div>
