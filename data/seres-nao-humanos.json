@@ -1,5 +1,28 @@
 [
   {
+    "slug": "nasa-odyssey-s-final-images-of-mars-show-cratered-landscape",
+    "title": "Últimas imagens de Marte da sonda Odyssey da NASA mostram paisagem repleta de crateras",
+    "description": "Durante 25 anos, a sonda 2001 Mars Odyssey da NASA mapeou o gelo, a composição química e os elementos da superfície do Planeta Vermelho, fornecendo dados que os cientistas ainda usam hoje na busca por locais potenciais de pouso. A missão da Odyssey em Marte chegou ao fim em 7 de dezembro.",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-tilted-grayscale-1.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T23:20:03.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-s-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-t",
+    "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+    "description": "Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they o",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-new-sun-watching.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T23:00:06.000Z"
+  },
+  {
     "slug": "cone-de-luz-visto-em-rondonia-e-no-acre-e-associado-a-foguete-chines",
     "title": "Cone de luz visto em Rondônia e no Acre é associado a foguete chinês",
     "description": "Cone de luz filmado em Rondônia e no Acre na noite de domingo é associado à pluma do foguete chinês Long March 8A, lançado cerca de uma hora antes.",
@@ -144,14 +167,15 @@
   },
   {
     "slug": "exomoons-thought-to-orbit-planets-beyond-the-solar-system-could-be-place",
-    "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-    "description": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our ",
+    "title": "'Exoluas' que orbitam planetas além do sistema solar podem ser locais para buscar vida alienígena",
+    "description": "Em dezembro de 2026, astrônomos afirmaram ter detectado três exoluas — luas que orbitam um exoplaneta distante. As descobertas foram publicadas no The Astrophysical Journal Letters. Se confirmada, essa descoberta mostraria que luas que orbitam planetas não se limitam ao nosso",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-l-1.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
     "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T00:40:06.000Z"
+    "publishedIso": "2026-12-18T00:40:06.000Z",
+    "langPt": true
   },
   {
     "slug": "pilotos-da-delta-relatam-luzes-em-circulos-sobre-oklahoma-analise-aponta",
@@ -162,18 +186,20 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/pilotos-delta-ovnis-oklahoma-starlink/",
     "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T21:04:46.000Z"
+    "publishedIso": "2026-12-17T21:04:46.000Z",
+    "langPt": true
   },
   {
     "slug": "new-stellar-model-makes-sense-of-an-impossible-galaxy",
-    "title": "New stellar model makes sense of an 'impossible' galaxy",
-    "description": "Astronomers have uncovered a promising solution to a confounding mystery surrounding observations taken by the James Webb Space Telescope (JWST), which appeared to show the hallmarks of a highly evolved galaxy remarkably early on in the universe's history.",
+    "title": "Novo modelo estelar dá sentido a uma galáxia 'impossível'",
+    "description": "Astrônomos descobriram uma solução promissora para um mistério desconcertante em torno de observações feitas pelo Telescópio Espacial James Webb (JWST), que pareciam mostrar as características de uma galáxia altamente evoluída notavelmente cedo na história do universo.",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-stellar-model-make.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
     "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T13:40:04.000Z"
+    "publishedIso": "2026-12-17T13:40:04.000Z",
+    "langPt": true
   },
   {
     "slug": "nasa-s-hubble-catches-an-exploding-star",

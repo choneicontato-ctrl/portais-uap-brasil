@@ -1,14 +1,62 @@
 [
   {
+    "slug": "new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+    "title": "Novo estudo sugere buscar matéria escura no universo primordial",
+    "description": "Um novo estudo liderado pelo Observatório Astronômico de Xangai, da Academia Chinesa de Ciências, estabeleceu uma estrutura teórica que conecta as propriedades da matéria escura à formação precoce de galáxias e a observáveis da reionização cósmica.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang_20260527_010404_20261222_003210.webp",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T00:33:48.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+    "title": "Amostras sugerem que o meteorito IM1 fazia parte de um objeto interestelar",
+    "description": "Pesquisadores do Projeto Galileo da Universidade de Harvard encontraram anomalias isotópicas incomumente grandes em esferulas submétricas recuperadas do Oceano Pacífico, perto do local do primeiro meteoro interestelar relatado, o IM1 (CNEOS 2014-01-08). As descobertas",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/noirlab2322a-scaled_20261221_215211.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T22:31:53.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+    "title": "Lance Henriksen, ator de 'Alien' e 'O Exterminador do Futuro', morre aos 86 anos",
+    "description": "\"Familiares e amigos se lembrarão de seu espírito generoso, de seu senso de humor travesso e muitas vezes irreverente, e de seu coração destemido.\"",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/sjJtwpqkVM8UczmDrJrZe6-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T21:19:08.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+    "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+    "description": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/starship3_20261221_214418.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T20:35:00.000Z"
+  },
+  {
     "slug": "on-this-day-in-space-dec-21-1968-nasa-launches-apollo-8-astronauts-to-th",
-    "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-    "description": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+    "title": "Nesta data no espaço! 21 de dezembro de 1968: NASA lança astronautas da Apollo 8 à Lua no primeiro voo lunar tripulado da história",
+    "description": "Em 21 de dezembro de 1968, a missão Apollo 8 da NASA lançou três astronautas rumo à Lua e de volta à Terra. Veja por que isso foi importante.",
     "category": "Espaço & Sinais",
     "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
     "source": "Space.com",
     "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T19:59:48.000Z"
+    "publishedIso": "2026-12-21T19:59:48.000Z",
+    "langPt": true
   },
   {
     "slug": "nasa-s-mission-control-of-the-future",
@@ -33,6 +81,17 @@
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T17:58:42.000Z",
     "langPt": true
+  },
+  {
+    "slug": "seti-air-newsletter-december-2026",
+    "title": "SETI AIR Newsletter - December 2026",
+    "description": "2026 in Review: Ten Highlights from the SETI AIR Program",
+    "category": "SETI & Astrobiologia",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
+    "source": "SETI Institute",
+    "sourceUrl": "https://www.seti.org/news/seti-air-newsletter-december-2026/",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T17:36:05.000Z"
   },
   {
     "slug": "what-s-the-real-story-behind-the-infamous-face-on-mars",
@@ -482,60 +541,5 @@
     "sourceUrl": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
     "publishedAt": "2026-12-15",
     "publishedIso": "2026-12-15T18:05:22.000Z"
-  },
-  {
-    "slug": "astronomy-space-science-education-public-outreach-newsletter-december-20",
-    "title": "Astronomy & Space Science Education & Public Outreach Newsletter – December 2026, part 1",
-    "description": "Dr. Larry Lebofsky publishes a couple newsletters each month with the latest news in astronomy, space science and what’s visible in the night sky. Click...",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/Astronomy-Newsletter-Cover-2026-12-part-1-155x87.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/astronomy-space-science-education-public-outreach-newsletter-december-2026-part-1/",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T16:41:24.000Z"
-  },
-  {
-    "slug": "from-the-backyard-matrix-how-far-down-the-ai-rabbit-hole-has-alice-taken",
-    "title": "From the Backyard Matrix: How Far Down The AI Rabbit Hole Has Alice Taken This Priest?",
-    "description": "After last week, I presume some of you are wondering, “How is Fr. James’ algorithm coming he’s writing with the help of Artificial...",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/Short-Eared-VO-155x87.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/general/from-the-backyard-matrix-how-far-down-the-ai-rabbit-hole-has-alice-taken-this-priest/",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T03:48:21.000Z"
-  },
-  {
-    "slug": "searching-the-moon-for-microscopic-alien-technology",
-    "title": "Searching the Moon for Microscopic Alien Technology",
-    "description": "Searching the Moon for Microscopic Alien Technology",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/searching-the-moon-for-microscopic-alien-technology/",
-    "publishedAt": "2026-12-14",
-    "publishedIso": "2026-12-14T09:49:57.000Z"
-  },
-  {
-    "slug": "there-is-plenty-of-space-in-this-neighborhood",
-    "title": "There is Plenty of Space in this Neighborhood",
-    "description": "Apollo, Gemini, Lovell, Collins — these are names from the U.S. space program of the 1960s. They are also names of streets and a school in small Kentucky...",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/10/Spacehood-FI-155x87.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/there-is-plenty-of-space-in-this-neighborhood/",
-    "publishedAt": "2026-12-12",
-    "publishedIso": "2026-12-12T08:00:00.000Z"
-  },
-  {
-    "slug": "a-new-crater-on-the-moon-what-a-fresh-impact-reveals-about-the-lunar-sur",
-    "title": "A New Crater on the Moon: What a Fresh Impact Reveals About the Lunar Surface",
-    "description": "A New Crater on the Moon: What a Fresh Impact Reveals About the Lunar Surface",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/a-new-crater-on-the-moon/",
-    "publishedAt": "2026-12-11",
-    "publishedIso": "2026-12-11T14:23:05.000Z"
   }
 ]
