@@ -13,14 +13,15 @@
   },
   {
     "slug": "nasa-s-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-t",
-    "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
-    "description": "Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they o",
+    "title": "Novo quarteto de observação solar da NASA acerta previsão de chegada de tempestade solar com margem de 30 minutos",
+    "description": "As tempestades solares estão entre os fenômenos mais perigosos vindos do espaço, mas o rastreamento delas sempre foi difícil. Por décadas, meteorologistas espaciais não conseguiram prever exatamente quando uma tempestade solar severa atingiria a Terra, em grande parte porque...",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-new-sun-watching.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T23:00:06.000Z"
+    "publishedIso": "2026-12-21T23:00:06.000Z",
+    "langPt": true
   },
   {
     "slug": "cone-de-luz-visto-em-rondonia-e-no-acre-e-associado-a-foguete-chines",
@@ -36,14 +37,15 @@
   },
   {
     "slug": "a-revolution-in-exoplanet-direct-imaging",
-    "title": "A revolution in exoplanet direct imaging",
-    "description": "More than 6,000 exoplanets—distant worlds orbiting stars other than our sun—have been detected, yet fewer than 1% have actually been directly observed. Now, direct observation of exoplanets is entering a new era with the first on-sky observations with PLACID (",
+    "title": "Uma revolução na imagem direta de exoplanetas",
+    "description": "Mais de 6.000 exoplanetas — mundos distantes que orbitam estrelas que não o nosso sol — foram detectados, mas menos de 1% foram efetivamente observados de forma direta. Agora, a observação direta de exoplanetas entra em uma nova era com as primeiras observações no céu feitas com o PLACID (",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-revolution-in-exopla.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T15:20:04.000Z"
+    "publishedIso": "2026-12-21T15:20:04.000Z",
+    "langPt": true
   },
   {
     "slug": "sera-que-a-profecia-sobre-invasao-alienigena-em-2027-vai-se-concretizar",
@@ -203,36 +205,39 @@
   },
   {
     "slug": "nasa-s-hubble-catches-an-exploding-star",
-    "title": "NASA's Hubble catches an exploding star",
-    "description": "This new image from NASA's Hubble Space Telescope builds on one of the mission's defining scientific legacies: measuring the expansion rate of the universe, or the Hubble constant.",
+    "title": "Telescópio Hubble da NASA registra uma estrela em explosão",
+    "description": "Esta nova imagem do Telescópio Espacial Hubble da NASA baseia-se em um dos legados científicos mais marcantes da missão: a medição da taxa de expansão do universo, ou constante de Hubble.",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-spiral-galaxy-is-vie-1.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-nasa-hubble-star.html",
     "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T21:00:07.000Z"
+    "publishedIso": "2026-12-16T21:00:07.000Z",
+    "langPt": true
   },
   {
     "slug": "clearest-evidence-yet-of-milky-way-s-last-galactic-firework",
-    "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
-    "description": "Around 11 billion years ago, the Milky Way experienced one of the most dramatic events in its history: a collision with another galaxy known as Gaia-Sausage-Enceladus. Now, a new study published in Monthly Notices of the Royal Astronomical Society has uncovere",
+    "title": "A evidência mais clara até o momento do último 'fogos de artifício galáctico' da Via Láctea",
+    "description": "Há cerca de 11 bilhões de anos, a Via Láctea passou por um dos eventos mais dramáticos de sua história: uma colisão com outra galáxia conhecida como Gaia-Sausage-Enceladus. Agora, um novo estudo publicado na revista Monthly Notices of the Royal Astronomical Society revelou novos dados sobre o fenômeno.",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/clearest-evidence-yet-2.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
     "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T17:00:06.000Z"
+    "publishedIso": "2026-12-16T17:00:06.000Z",
+    "langPt": true
   },
   {
     "slug": "spacecraft-aids-in-search-for-seas-beyond-our-solar-system-by-spotting-e",
-    "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
-    "description": "Light reflected from shimmering seas of exoplanets could signal habitability. Scientists tested the technique by turning the robotic gaze of NASA's OSIRIS-APEX spacecraft to Earth. The results were published in Nature.",
+    "title": "Nave espacial auxilia na busca por mares além do sistema solar ao detectar reflexo de oceanos da Terra",
+    "description": "A luz refletida pelos mares cintilantes de exoplanetas pode sinalizar habitabilidade. Cientistas testaram a técnica voltando o olhar robótico da espaçonave OSIRIS-APEX, da NASA, para a Terra. Os resultados foram publicados na revista Nature.",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-osiris-apex-aids.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
     "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T16:00:28.000Z"
+    "publishedIso": "2026-12-16T16:00:28.000Z",
+    "langPt": true
   },
   {
     "slug": "piloto-relata-ovni-quadrado-e-vermelho-em-queda-diante-de-jato-na-califo",
@@ -243,7 +248,8 @@
     "source": "Portal Vigília Brasil",
     "sourceUrl": "https://vigilia.com.br/piloto-netjets-ovni-quadrado-vermelho-california/",
     "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T21:55:29.000Z"
+    "publishedIso": "2026-12-15T21:55:29.000Z",
+    "langPt": true
   },
   {
     "slug": "the-debrief-remove-fonte-de-reportagem-de-2023-e-fragiliza-denuncias-de-",

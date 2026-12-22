@@ -1,5 +1,41 @@
 [
   {
+    "slug": "why-parasitic-space-aliens-could-be-the-real-grinches",
+    "title": "Por que alienígenas espaciais parasitários podem ser os verdadeiros Grinches",
+    "description": "Alienígenas espaciais predadores podem representar uma forma particularmente malevona de Grinch natalino, caso a biologia evolutiva sirva de guia.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/PIA17999_20261222_091239.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T09:17:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "apod-2026-december-22-stars-dance-and-sing-with-gaia",
+    "title": "APOD: 22 de dezembro de 2026 – Estrelas dançam e cantam com Gaia",
+    "description": "A publicação APOD: 22 de dezembro de 2026 – Estrelas dançam e cantam com Gaia foi publicada primeiro em NASA Science.",
+    "category": "NASA Science",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1920&#038;h=960&#038;fit=clip",
+    "source": "NASA Science",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T05:05:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-stati",
+    "title": "NASA trabalha para consertar unidade de resfriamento com defeito na Estação Espacial Internacional",
+    "description": "Um dos dois sistemas externos de resfriamento da ISS desligou inesperadamente hoje (21 de dez), mas os astronautas estão seguros e o laboratório orbital está estável, afirma a NASA.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T02:49:33.000Z",
+    "langPt": true
+  },
+  {
     "slug": "new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
     "title": "Novo estudo sugere buscar matéria escura no universo primordial",
     "description": "Um novo estudo liderado pelo Observatório Astronômico de Xangai, da Academia Chinesa de Ciências, estabeleceu uma estrutura teórica que conecta as propriedades da matéria escura à formação precoce de galáxias e a observáveis da reionização cósmica.",
@@ -84,14 +120,15 @@
   },
   {
     "slug": "seti-air-newsletter-december-2026",
-    "title": "SETI AIR Newsletter - December 2026",
-    "description": "2026 in Review: Ten Highlights from the SETI AIR Program",
+    "title": "Boletim SETI AIR - Dezembro de 2026",
+    "description": "Retrospectiva de 2026: Dez Destaques do Programa SETI AIR",
     "category": "SETI & Astrobiologia",
     "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
     "source": "SETI Institute",
     "sourceUrl": "https://www.seti.org/news/seti-air-newsletter-december-2026/",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T17:36:05.000Z"
+    "publishedIso": "2026-12-21T17:36:05.000Z",
+    "langPt": true
   },
   {
     "slug": "what-s-the-real-story-behind-the-infamous-face-on-mars",
@@ -203,14 +240,15 @@
   },
   {
     "slug": "super-intelligent-grok-on-the-galileo-affair-2-of-3",
-    "title": "Super-Intelligent Grok on the Galileo Affair (2 of 3)",
-    "description": "The AI “Grok” can write a history of astronomy article featuring the opposition to the Copernican system. How well does it handle some questions on that...",
+    "title": "Superinteligente Grok sobre o Caso Galileu (Parte 2 de 3)",
+    "description": "A inteligência artificial 'Grok' pode redigir um artigo de história da astronomia abordando a oposição ao sistema copernicano. Quão bem ela lida com algumas questões sobre isso...",
     "category": "Vaticano & Ciência",
     "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/11/Grok2-FI-155x87.jpg",
     "source": "Vatican Observatory",
     "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/super-intelligent-grok-on-the-galileo-affair-2-of-3/",
     "publishedAt": "2026-12-19",
-    "publishedIso": "2026-12-19T08:00:00.000Z"
+    "publishedIso": "2026-12-19T08:00:00.000Z",
+    "langPt": true
   },
   {
     "slug": "here-s-what-happened-the-last-time-a-massive-galaxy-collided-with-the-mi",
@@ -508,38 +546,5 @@
     "sourceUrl": "https://www.seti.org/news/ppod-december-7-2026/",
     "publishedAt": "2026-12-15",
     "publishedIso": "2026-12-15T19:52:59.000Z"
-  },
-  {
-    "slug": "carbon-rich-molecules-write-the-rules-of-enceladus-s-ocean-floor",
-    "title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
-    "description": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But so far we’ve only been able to take a passing glance at it via flybys and remote ",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/enceladus-ocean-floor-vents-to-plumes.jpg_20261215_195135.webp",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T19:51:38.000Z"
-  },
-  {
-    "slug": "a-super-long-night-s-yule-moon-rounds-out-2026",
-    "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-    "description": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest point to Earth in i",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/55551213373_ea63ddcf09_c_20261215_190915.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T19:42:00.000Z"
-  },
-  {
-    "slug": "satellites-can-detect-ai-data-center-pollution-from-space",
-    "title": "Satellites Can Detect AI Data Center Pollution From Space",
-    "description": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. Space",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/tempo-concept-jpg_20261215_174140.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T18:05:22.000Z"
   }
 ]
