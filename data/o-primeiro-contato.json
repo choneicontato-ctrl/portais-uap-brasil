@@ -1,5 +1,41 @@
 [
   {
+    "slug": "spacex-completes-starship-double-catch-for-the-first-time-ushering-in-fu",
+    "title": "SpaceX Completa Captura Dupla da Starship pela Primeira Vez, Inaugurando Reutilização Total de Foguetes",
+    "description": "A SpaceX alegou ter alcançado o \"santo graal da tecnologia de foguetes\" após capturar um estágio superior da Starship, bem como um propulsor Super Heavy. A captura bem-sucedida do estágio superior por braços mecânicos na torre de lançamento da empresa no Texas marcou a primeira vez que todos os principais elementos da",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/261222-starship3_20261222_204139.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T21:30:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "scientists-release-first-3d-images-of-solar-wind-taken-by-the-punch-miss",
+    "title": "Cientistas divulgam primeiras imagens 3D do vento solar capturadas pela missão PUNCH",
+    "description": "Novas imagens visuais da missão PUNCH (Polarimeter to Unify the Corona and Heliosphere), da NASA, estão tornando o vento solar visível por meio de uma nova geração de imagens tridimensionais produzidas pelo Southwest Research Institute (SwRI).",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/2026-12-15_punch_news_polarized-images-of-solar-wind_1200w_20261222_204305.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T20:58:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for",
+    "title": "NASA seleciona Voyager Technologies para fornecer demonstrador de tecnologia para sua base lunar",
+    "description": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA, desenvolvida pela Northrop Grumman, para a região do polo sul lunar como parte da primeira fase do desenvolvimento da Base Lunar.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/pia26708-figb_20261222_200803.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T20:09:32.000Z",
+    "langPt": true
+  },
+  {
     "slug": "nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-ba",
     "title": "NASA busca conselhos do lendário diretor da Apollo Gene Kranz para comando e controle da Base Lunar",
     "description": "A NASA recebeu de volta o lendário diretor de voo da Apollo, Gene Kranz, para uma discussão sobre o passado e o futuro próximo do comando e controle, com foco na Lua.",
@@ -57,6 +93,18 @@
     "sourceUrl": "https://www.universetoday.com/articles/top-skywatching-events-for-2027",
     "publishedAt": "2026-12-22",
     "publishedIso": "2026-12-22T14:45:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "astrobiologist-dale-andersen-s-antarctic-field-report-22-december-2026-s",
+    "title": "Relatório de Campo na Antártica do Astrobiólogo Dale Andersen: 22 de dezembro de 2026: Ventos com força de tempestade o dia todo",
+    "description": "Acompanhe a expedição desde a chegada à Antártica em meio a condições meteorológicas severas, passando pelo estabelecimento de um acampamento de pesquisa remoto até mergulhos científicos sob a cobertura de gelo permanente do lago.",
+    "category": "SETI & Astrobiologia",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
+    "source": "SETI Institute",
+    "sourceUrl": "https://www.seti.org/news/antarctic-field-report-december-22-2026/",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T14:22:51.000Z",
     "langPt": true
   },
   {
@@ -217,14 +265,27 @@
   },
   {
     "slug": "new-radio-instrument-at-the-seti-institute-s-hat-creek-radio-observatory",
-    "title": "New Radio Instrument at the SETI Institute’s Hat Creek Radio Observatory Expands the Search for Brief Signals from Space",
-    "description": "Originally developed for the Arecibo Observatory, ALPACA now offers a new way to monitor the radio sky.",
+    "title": "Novo instrumento de rádio no Observatório Hat Creek, do Instituto SETI, expande a busca por sinais breves do espaço",
+    "description": "Originalmente desenvolvido para o Observatório Arecibo, o ALPACA agora oferece uma nova maneira de monitorar o céu em ondas de rádio.",
     "category": "SETI & Astrobiologia",
     "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
     "source": "SETI Institute",
     "sourceUrl": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T15:15:33.000Z"
+    "publishedIso": "2026-12-21T15:15:33.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-s-spacex-crew-13-dragon-spacecraft-port-relocation",
+    "title": "Relocação da espaçonave Dragon da missão Crew-13 da SpaceX pela NASA",
+    "description": "Assista aos astronautas da NASA Jessica Watkins e Luke Delaney, ao astronauta Joshua Kutryk, da CSA (Agência Espacial Canadense), e ao cosmonauta Sergey Teteryatnikov, da Roscosmos, realizarem a relocação da espaçonave SpaceX Dragon da porta dianteira para a porta voltada para o espaço da estação orbital",
+    "category": "YouTube Ciência",
+    "image": "https://i3.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=R19FrlmQu7I",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T12:26:24.000Z",
+    "langPt": true
   },
   {
     "slug": "astrobiologist-dale-andersen-s-antarctic-field-report-2026-december-14-1",
@@ -497,60 +558,5 @@
     "sourceUrl": "https://www.youtube.com/watch?v=CkgYbtpew7E",
     "publishedAt": "2026-12-17",
     "publishedIso": "2026-12-17T17:31:33.000Z"
-  },
-  {
-    "slug": "the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
-    "description": "We see lots of images of brilliant nebulae, illuminated by nearby stars, but some nebulae are not illuminated. They're called dark nebulae because their thick gas and dust block light. The Hubble examined one part of the dark Northern Coalsack Nebula and found",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/Hubble_NorthernCoalsack_potm2612a_20261216_215503.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T15:50:43.000Z"
-  },
-  {
-    "slug": "seti-institute-2026-annual-report",
-    "title": "SETI Institute 2026 Annual Report",
-    "description": "The SETI Institute 2026 Annual Report is the story of the past year of our quest to find life and intelligence in the universe and the people who make it possible.",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/2026-annual-report/",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T11:38:02.000Z"
-  },
-  {
-    "slug": "a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
-    "title": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
-    "description": "An amateur astronomer spotted a brightly flaring star in 2019 and alerted astronomers at Warwick University in the UK. They used the Hubble to observe it and determined it was a cataclysmic variable, a binary star with a white dwarf primary and a lower-mass br",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/final_warwick_pr_20261216_204200.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T21:31:23.000Z"
-  },
-  {
-    "slug": "could-hungry-martian-microbes-be-breathing-in-the-red-planet-s-thin-air",
-    "title": "Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?",
-    "description": "Follow the water. That has been the mantra of NASA’s search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But, according to a new hypothesis in ",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/Ds2_20261216_205736.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T20:58:44.000Z"
-  },
-  {
-    "slug": "live-video-from-the-international-space-station-official-nasa-stream",
-    "title": "Live Video from the International Space Station (Official NASA Stream)",
-    "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty. Views of Earth are also streamed from an external camera located outside of the space station. During periods of signal loss due to",
-    "category": "YouTube Ciência",
-    "image": "https://i2.ytimg.com/vi/-7rurBIgjgw/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=-7rurBIgjgw",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T20:43:54.000Z"
   }
 ]

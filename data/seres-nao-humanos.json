@@ -1,5 +1,53 @@
 [
   {
+    "slug": "originally-designed-for-arecibo-radio-instrument-finds-a-new-home-at-hat",
+    "title": "Instrumento de rádio originalmente projetado para Arecibo encontra novo lar no observatório Hat Creek",
+    "description": "Um instrumento de radioastronomia desenvolvido originalmente para o Observatório Arecibo, em Porto Rico, encontrou um novo lar no Observatório de Radioastronomia Hat Creek (HCRO) do Instituto SETI, no norte da Califórnia. Trata-se da Câmera de Arranjo Faseado de Banda L Avançada para Astronomia (ALPACA).",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-radio-instrument-a.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T21:50:03.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "cone-de-luz-no-nordeste-e-arco-de-janelas-em-mato-grosso-eram-a-starship",
+    "title": "Cone de luz no Nordeste e arco de “janelas” em Mato Grosso eram a Starship em voo histórico",
+    "description": "Cone de luz no Nordeste e semicírculo em Mato Grosso eram a Starship no 16º voo: booster e nave capturados, na primeira recuperação completa de um sistema orbital.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/montagem-starship-v2-1350.jpg",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/cone-nordeste-semicirculo-mato-grosso-starship-voo-16/",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T20:21:01.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "how-farming-waste-and-fungi-could-help-build-habitats-in-outer-space",
+    "title": "Como resíduos agrícolas e fungos podem ajudar a construir habitats no espaço sideral",
+    "description": "Nova pesquisa da Universidade de Tecnologia de Sydney (UTS) sugere que resíduos de culturas alimentares cultivadas no espaço podem ser combinados com fungos para produzir materiais de construção sustentáveis diretamente na Lua ou em Marte.",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-farming-waste-and.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-farming-fungi-habitats-outer-space.html",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T20:20:08.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "testemunhas-relatam-triangulo-negro-sobre-massachusetts",
+    "title": "Testemunhas relatam triângulo negro sobre Massachusetts",
+    "description": "Cinco relatos ao NUFORC descrevem um triângulo negro silencioso sobre Winchester e Arlington, em Massachusetts; fotos e tamanho seguem sem verificação.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/triangulo-massachusetts-ilustracao.jpg",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/testemunhas-triangulo-negro-massachusetts-nuforc/",
+    "publishedAt": "2026-12-22",
+    "publishedIso": "2026-12-22T19:50:14.000Z",
+    "langPt": true
+  },
+  {
     "slug": "new-map-of-lagoon-nebula-solves-decades-old-cosmic-mystery",
     "title": "Novo mapa da Nebulosa da Lagoa resolve mistério cósmico de décadas",
     "description": "Novo trabalho da estudante de pós-graduação da Universidade do Chile, Amrita Singh, tem grandes implicações para a formação e evolução de galáxias e resolve um mistério astrofísico de longa data sobre como medir a composição química do gás disperso entre as estrelas.",
