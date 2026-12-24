@@ -1,5 +1,53 @@
 [
   {
+    "slug": "a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-li",
+    "title": "Galáxia dominada por matéria escura pode explicar por que outras ao redor têm pouca ou nenhuma",
+    "description": "Astrônomos usando o Observatório W. M. Keck descobriram uma galáxia dominada por matéria escura no final de uma trilha de galáxias que anteriormente apresentavam deficiência desse elemento. A descoberta oferece novas pistas sobre como essas galáxias incomuns podem ter se formado.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+    "publishedAt": "2026-12-24",
+    "publishedIso": "2026-12-24T01:28:18.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "could-life-have-ever-existed-on-venus",
+    "title": "A Vida Pôde Alguma Vez Existir em Vênus?",
+    "description": "Os três locais mais prováveis no sistema solar interior para a formação de vida são Vênus, Terra e Marte. Dos três, apenas a Terra venceu a loteria da vida (que tenhamos conhecimento). Marte não parece ter nenhuma vida no momento e ainda não há um veredito sobre se i",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+    "publishedAt": "2026-12-23",
+    "publishedIso": "2026-12-23T22:22:50.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perf",
+    "title": "Asteroide Ryugu já abrigou um oceano subterrâneo de água quase doce ideal para a química pré-biótica",
+    "description": "Novas descobertas de pesquisadores japoneses revelam o contexto astrobiológico do asteroide Ryugu, seguindo descobertas recentes sobre seu asteroide parente, Bennu.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry",
+    "publishedAt": "2026-12-23",
+    "publishedIso": "2026-12-23T19:44:19.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "what-is-a-short-stack-rocket",
+    "title": "O que é um foguete \"Short Stack\"?",
+    "description": "A missão Artemis III está tomando forma rapidamente. As equipes em breve levarão a configuração \"short stack\" do foguete SLS (Space Launch System) para a plataforma de lançamento para testar atualizações recentes de hardware. O resto do foguete — incluindo o estágio superior e o Orion sp",
+    "category": "YouTube Ciência",
+    "image": "https://i1.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/shorts/dQ9NDe3BaEk",
+    "publishedAt": "2026-12-23",
+    "publishedIso": "2026-12-23T19:38:01.000Z",
+    "langPt": true
+  },
+  {
     "slug": "nasa-s-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-",
     "title": "Jato X-59 da NASA realiza seu 50º voo | Foto espacial do dia de 23 de dezembro de 2026",
     "description": "A aeronave de pesquisa supersônica silenciosa X-59 da NASA realizou seu 50º voo em 15 de dezembro de 2026, decolando do Centro de Pesquisa de Voo Armstrong da NASA em Edwards, na Califórnia.",
@@ -21,6 +69,18 @@
     "sourceUrl": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
     "publishedAt": "2026-12-23",
     "publishedIso": "2026-12-23T16:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "u-s-spacewalk-102",
+    "title": "Caminhada Espacial 102 dos EUA",
+    "description": "Na quinta-feira, 24 de dezembro, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk iniciarão o trabalho para restaurar a funcionalidade de um dos loops de refrigeração externos da Estação Espacial Internacional, após seu desligamento inesperado em 21 de dezembro.",
+    "category": "YouTube Ciência",
+    "image": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=0ZozwjqRTt4",
+    "publishedAt": "2026-12-23",
+    "publishedIso": "2026-12-23T15:41:21.000Z",
     "langPt": true
   },
   {
@@ -121,14 +181,15 @@
   },
   {
     "slug": "planetary-picture-of-the-day-week-of-december-14-2026",
-    "title": "Planetary Picture of the Day - Week of December 14, 2026",
-    "description": "This week, we highlight recent milestones. From China's Tianwen-2 sampling Earth's quasi-moon Kamoʻoalewa and Roman's spectacular portrait of the Large Magellanic Cloud to BepiColombo's first glimpse of Mercury through its science camera. We also examine the i",
+    "title": "Foto Planetária do Dia - Semana de 14 de dezembro de 2026",
+    "description": "Nesta semana, destacamos marcos recentes. Desde a missão Tianwen-2, da China, coletando amostras da quase-lua da Terra Kamoʻoalewa, e o retrato espetacular da Grande Nuvem de Magalhães feito pelo telescópio Roman, até o primeiro vislumbre de Mercúrio pela câmera científica da BepiColombo. Também examinamos o i",
     "category": "SETI & Astrobiologia",
     "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
     "source": "SETI Institute",
     "sourceUrl": "https://www.seti.org/news/ppod-december-14-2026/",
     "publishedAt": "2026-12-22",
-    "publishedIso": "2026-12-22T14:54:34.000Z"
+    "publishedIso": "2026-12-22T14:54:34.000Z",
+    "langPt": true
   },
   {
     "slug": "top-skywatching-events-for-2027",
@@ -309,6 +370,17 @@
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T17:00:00.000Z",
     "langPt": true
+  },
+  {
+    "slug": "moon-base-update-december-2026-dec-21-2026",
+    "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
+    "description": "Join NASA leaders — and Apollo flight director Gene Kranz — for the latest updates on our Moon Base, including plans for the future of mission control. Participants in the fireside chat, taking place at NASA's Johnson Space Center in Houston, will include: - N",
+    "category": "YouTube Ciência",
+    "image": "https://i4.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=CkgYbtpew7E",
+    "publishedAt": "2026-12-21",
+    "publishedIso": "2026-12-21T16:55:54.000Z"
   },
   {
     "slug": "asteroid-bennu-delivered-the-missing-pieces-of-life-s-energy-molecule",
@@ -501,73 +573,5 @@
     "publishedAt": "2026-12-18",
     "publishedIso": "2026-12-18T17:28:26.000Z",
     "langPt": true
-  },
-  {
-    "slug": "swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-l",
-    "title": "Substituir grandes telescópios por pequenas redes pode turbinar lasers do espaço profundo",
-    "description": "Comunicar-se com uma sonda no espaço profundo geralmente exige uma antena parabólica massiva, como as que compõem a Rede de Espaço Profundo da NASA (DSN). Embora tenham se mostrado ferramentas confiáveis por décadas, elas têm uma grande desvantagem: são lentas. A comunicação óptica...",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/Screenshot_2026-12-18_093645_20261218_143757.png",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
-    "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T14:38:07.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "what-if-aliens-are-waiting-for-the-right-moment-to-call",
-    "title": "E se os alienígenas estiverem esperando o momento certo para ligar?",
-    "description": "E se os alienígenas estiverem esperando o momento certo para ligar?",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/what-if-aliens-are-waiting/",
-    "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T13:23:01.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-plan",
-    "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-    "description": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/ZyzzG432tACosrbfrvsg2N-1920-80.png",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
-    "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T13:00:00.000Z"
-  },
-  {
-    "slug": "nasa-targeting-jan-19-for-bounceback-launch-of-boeing-s-starliner-astron",
-    "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-    "description": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-    "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T00:04:09.000Z"
-  },
-  {
-    "slug": "the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
-    "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
-    "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/hls-eva-steps-apr2020_20261217_223654.webp",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T22:45:19.000Z"
-  },
-  {
-    "slug": "earth-s-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-se",
-    "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
-    "description": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/1280px-Pacific_Ocean_as_viewed_from_GOES-18_on_September_23_2023_20261217_212039.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T22:08:52.000Z"
   }
 ]
