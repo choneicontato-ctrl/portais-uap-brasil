@@ -373,14 +373,15 @@
   },
   {
     "slug": "moon-base-update-december-2026-dec-21-2026",
-    "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
-    "description": "Join NASA leaders — and Apollo flight director Gene Kranz — for the latest updates on our Moon Base, including plans for the future of mission control. Participants in the fireside chat, taking place at NASA's Johnson Space Center in Houston, will include: - N",
+    "title": "Atualização da Base Lunar: Dezembro de 2026 (21 de dez. de 2026)",
+    "description": "Junte-se aos líderes da NASA — e ao diretor de voo da Apollo, Gene Kranz — para as atualizações mais recentes sobre nossa Base Lunar, incluindo planos para o futuro do controle de missão. Os participantes da conversa informal, que ocorrerá no Centro Espacial Johnson da NASA em Houston, incluirão: - N",
     "category": "YouTube Ciência",
     "image": "https://i4.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg",
     "source": "YouTube Oficial NASA",
     "sourceUrl": "https://www.youtube.com/watch?v=CkgYbtpew7E",
     "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T16:55:54.000Z"
+    "publishedIso": "2026-12-21T16:55:54.000Z",
+    "langPt": true
   },
   {
     "slug": "asteroid-bennu-delivered-the-missing-pieces-of-life-s-energy-molecule",
