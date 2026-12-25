@@ -1,5 +1,17 @@
 [
   {
+    "slug": "apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+    "title": "APOD: 25 de dezembro de 2026 – Região de Formação Estelar S106: O Anjo de Neve Celestial",
+    "description": "A publicação APOD: 25 de dezembro de 2026 – Região de Formação Estelar S106: O Anjo de Neve Celestial foi publicada primeiro em NASA Science.",
+    "category": "NASA Science",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
+    "source": "NASA Science",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "publishedAt": "2026-12-25",
+    "publishedIso": "2026-12-25T05:05:00.000Z",
+    "langPt": true
+  },
+  {
     "slug": "astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-a",
     "title": "Astronautas em caminhada espacial na Véspera de Natal iniciam conserto do sistema de refrigeração da EEI, mas são impedidos por linha de fluido emperrada",
     "description": "O astronauta da NASA Anil Menon e Joshua Kutryk, da Agência Espacial Canadense, realizaram uma caminhada espacial na Véspera de Natal do lado de fora da Estação Espacial Internacional para começar a substituir uma bomba de resfriamento com falha.",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
     "publishedAt": "2026-12-19",
     "publishedIso": "2026-12-19T01:21:05.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "on-this-day-in-space-dec-18-1999-nasa-launches-terra-earth-watching-sate",
-    "title": "Neste dia no espaço! 18 de dez. de 1999: NASA lança satélite de observação da Terra Terra em missão de 27 anos para estudar nosso planeta natal a partir do espaço",
-    "description": "Em 18 de dezembro de 1999, a NASA lançou seu principal satélite Terra na órbita da Terra para coletar dados sobre o clima em mudança do nosso planeta. Veja por que isso importava.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-    "publishedAt": "2026-12-18",
-    "publishedIso": "2026-12-18T21:02:34.000Z",
     "langPt": true
   }
 ]
