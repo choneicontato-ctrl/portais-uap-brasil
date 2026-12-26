@@ -1,66 +1,81 @@
 [
   {
-    "id": "ferias-volta-aulas",
+    "id": "volta-as-aulas",
     "start": "12-26",
     "end": "01-31",
-    "badge": "ESPECIAL FÉRIAS & VOLTA ÀS AULAS",
-    "title": "Equipamentos de campo, notebooks potentes e telescópios para começar o ano equipado",
-    "cta": "Ver oferta em destaque no Mercado Livre"
+    "badge": "ESPECIAL VOLTA ÀS AULAS 2027",
+    "title": "Ofertas temporárias de Volta às Aulas no Mercado Livre (mochilas, cadernos, material escolar e tablet de estudo)",
+    "cta": "Ver no Mercado Livre",
+    "products": [
+      {
+        "categoria": "Mochila Escolar / Universitária",
+        "titulo": "Mochila Notebook 15 Polegadas USB Reforçada Grande",
+        "link": "https://meli.la/2LA7uWj",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_2X_964723-MLB114677598701_072026-E-mochila-notebook-15-polegadas-usb-reforcada-trabalho-grande.webp"
+      },
+      {
+        "categoria": "Kit Material Escolar",
+        "titulo": "Kit Papelaria Escolar 10 Peças Volta às Aulas (Caderno, Caneta, Estojo, Borracha e Marca-Texto)",
+        "link": "https://meli.la/2f8FNAR",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_2X_771630-MLA121811925696_122026-E.webp"
+      },
+      {
+        "categoria": "Kit Cadernos 10 Matérias",
+        "titulo": "Kit 4 Cadernos 10 Matérias 160fls Espiral Capa Dura Universitário ZIP Tilibra",
+        "link": "https://meli.la/2dfgv3M",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_2X_994904-MLA99555206670_122025-E.webp"
+      },
+      {
+        "categoria": "Tablet para Estudos",
+        "titulo": "Tablet Samsung Galaxy Tab S10 FE WiFi 128GB 8GB Tela 10.9\" 90Hz com S Pen e Capa",
+        "link": "https://meli.la/2DUoX3K",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_2X_750270-MLA114533832700_082026-E.webp"
+      }
+    ]
   },
   {
-    "id": "carnaval-viagem",
+    "id": "carnaval",
     "start": "02-01",
     "end": "02-20",
-    "badge": "ESPECIAL CARNAVAL & EXPEDIÇÃO",
-    "title": "Vai viajar ou acampar no feriado? Veja câmeras 4K, drones, visão noturna e energia portátil",
-    "cta": "Conferir equipamento em destaque"
-  },
-  {
-    "id": "mes-consumidor",
-    "start": "03-01",
-    "end": "03-16",
-    "badge": "SEMANA DO CONSUMIDOR",
-    "title": "Curadoria especial de telescópios, visão noturna e equipamentos de pesquisa no Mercado Livre",
-    "cta": "Ver destaque da semana"
+    "badge": "ESPECIAL CARNAVAL",
+    "title": "Seleção temporária de Carnaval e Viagem",
+    "cta": "Ver no Mercado Livre",
+    "products": []
   },
   {
     "id": "dia-das-maes",
     "start": "04-20",
     "end": "05-15",
     "badge": "ESPECIAL DIA DAS MÃES",
-    "title": "Ideias de presentes criativos em astronomia, fotografia e tecnologia",
-    "cta": "Ver sugestão em destaque"
-  },
-  {
-    "id": "dia-dos-namorados",
-    "start": "05-25",
-    "end": "06-13",
-    "badge": "ESPECIAL DIA DOS NAMORADOS",
-    "title": "Presentes marcantes para quem ama o céu noturno, ciência e aventura",
-    "cta": "Ver oferta em destaque"
+    "title": "Seleção temporária de presentes para o Dia das Mães",
+    "cta": "Ver no Mercado Livre",
+    "products": []
   },
   {
     "id": "dia-dos-pais",
     "start": "07-20",
     "end": "08-12",
     "badge": "ESPECIAL DIA DOS PAIS",
-    "title": "Telescópios, binóculos, visão noturna e drones — os presentes mais procurados",
-    "cta": "Ver destaque no Mercado Livre"
+    "title": "Seleção temporária de presentes para o Dia dos Pais",
+    "cta": "Ver no Mercado Livre",
+    "products": []
   },
   {
     "id": "black-friday",
     "start": "11-01",
     "end": "11-30",
-    "badge": "ESQUENTA & BLACK FRIDAY",
-    "title": "Seleção dos 20 equipamentos mais buscados para observação e expedição",
-    "cta": "Conferir oferta oficial"
+    "badge": "ESPECIAL BLACK FRIDAY",
+    "title": "Seleção temporária de ofertas de Black Friday",
+    "cta": "Ver no Mercado Livre",
+    "products": []
   },
   {
     "id": "natal",
     "start": "12-01",
     "end": "12-25",
     "badge": "ESPECIAL NATAL",
-    "title": "Presentes de astronomia, câmeras, drones e notebooks com entrega oficial",
-    "cta": "Ver oferta no Mercado Livre"
+    "title": "Seleção temporária de presentes de Natal",
+    "cta": "Ver no Mercado Livre",
+    "products": []
   }
 ]
