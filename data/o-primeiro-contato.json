@@ -1,5 +1,17 @@
 [
   {
+    "slug": "the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+    "title": "A Ascensão da Sociologia: Lições para a Vida Lunar e Pesquisa de Hibernação",
+    "description": "A astrossociologia é um campo emergente que examina o lado humano da exploração espacial, indo além das considerações técnicas e biomédicas para abranger o bem-estar psicológico, social e geral dos astronautas.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/default_20261226_174651.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+    "publishedAt": "2026-12-26",
+    "publishedIso": "2026-12-26T18:09:37.000Z",
+    "langPt": true
+  },
+  {
     "slug": "don-t-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineu",
     "title": "Não perca a Lua, Júpiter e Marte em um alinhamento celestial deslumbrante esta noite",
     "description": "O gigante gasoso Júpiter e a Lua minguante se encontrarão para um belo evento durante a madrugada de 26 a 27 de dezembro. Veja como observá-lo.",
@@ -9,6 +21,18 @@
     "sourceUrl": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
     "publishedAt": "2026-12-26",
     "publishedIso": "2026-12-26T11:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "orion-and-los-tres-reyes-magos",
+    "title": "Órion e os Três Reis Magos",
+    "description": "Se o céu estiver limpo esta noite, saia assim que escurecer e procure pelos Magos vindo do leste.",
+    "category": "Vaticano & Ciência",
+    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/Orion-X-Mas-FIa-155x87.jpg",
+    "source": "Vatican Observatory",
+    "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/orion-and-los-tres-reyes-magos/",
+    "publishedAt": "2026-12-26",
+    "publishedIso": "2026-12-26T08:00:00.000Z",
     "langPt": true
   },
   {
@@ -549,30 +573,6 @@
     "sourceUrl": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
     "publishedAt": "2026-12-20",
     "publishedIso": "2026-12-20T11:00:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "spacex-fuels-up-starship-super-heavy-booster-ahead-of-1st-ever-florida-l",
-    "title": "SpaceX abastece propulsor Starship Super Heavy antes do primeiro lançamento na Flórida (fotos)",
-    "description": "A SpaceX abasteceu um propulsor Super Heavy no Centro Espacial Kennedy da NASA na sexta-feira (18 de dezembro), como parte dos preparativos para o primeiro lançamento de um Starship a partir da Flórida.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-    "publishedAt": "2026-12-20",
-    "publishedIso": "2026-12-20T05:00:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "an-ancient-star-with-puzzling-chemical-fingerprints",
-    "title": "Uma estrela antiga com impressões digitais químicas enigmáticas",
-    "description": "A DESI 1917 pode ter até 13 bilhões de anos. É uma das estrelas com menor teor de ferro já detectadas, mas é enriquecida com outros elementos pesados. A estrela enigmática pode conter as impressões digitais químicas das primeiras estrelas do Universo, as hipotéticas estrelas da População 3.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/eso2616b_20261218_215910.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
-    "publishedAt": "2026-12-19",
-    "publishedIso": "2026-12-19T15:12:48.000Z",
     "langPt": true
   }
 ]
