@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ferias-volta-aulas",
+    "start": "12-26",
+    "end": "01-31",
+    "badge": "ESPECIAL FÉRIAS & VOLTA ÀS AULAS",
+    "title": "Equipamentos de campo, notebooks potentes e telescópios para começar o ano equipado",
+    "cta": "Ver oferta em destaque no Mercado Livre"
+  },
+  {
+    "id": "carnaval-viagem",
+    "start": "02-01",
+    "end": "02-20",
+    "badge": "ESPECIAL CARNAVAL & EXPEDIÇÃO",
+    "title": "Vai viajar ou acampar no feriado? Veja câmeras 4K, drones, visão noturna e energia portátil",
+    "cta": "Conferir equipamento em destaque"
+  },
+  {
+    "id": "mes-consumidor",
+    "start": "03-01",
+    "end": "03-16",
+    "badge": "SEMANA DO CONSUMIDOR",
+    "title": "Curadoria especial de telescópios, visão noturna e equipamentos de pesquisa no Mercado Livre",
+    "cta": "Ver destaque da semana"
+  },
+  {
+    "id": "dia-das-maes",
+    "start": "04-20",
+    "end": "05-15",
+    "badge": "ESPECIAL DIA DAS MÃES",
+    "title": "Ideias de presentes criativos em astronomia, fotografia e tecnologia",
+    "cta": "Ver sugestão em destaque"
+  },
+  {
+    "id": "dia-dos-namorados",
+    "start": "05-25",
+    "end": "06-13",
+    "badge": "ESPECIAL DIA DOS NAMORADOS",
+    "title": "Presentes marcantes para quem ama o céu noturno, ciência e aventura",
+    "cta": "Ver oferta em destaque"
+  },
+  {
+    "id": "dia-dos-pais",
+    "start": "07-20",
+    "end": "08-12",
+    "badge": "ESPECIAL DIA DOS PAIS",
+    "title": "Telescópios, binóculos, visão noturna e drones — os presentes mais procurados",
+    "cta": "Ver destaque no Mercado Livre"
+  },
+  {
+    "id": "black-friday",
+    "start": "11-01",
+    "end": "11-30",
+    "badge": "ESQUENTA & BLACK FRIDAY",
+    "title": "Seleção dos 20 equipamentos mais buscados para observação e expedição",
+    "cta": "Conferir oferta oficial"
+  },
+  {
+    "id": "natal",
+    "start": "12-01",
+    "end": "12-25",
+    "badge": "ESPECIAL NATAL",
+    "title": "Presentes de astronomia, câmeras, drones e notebooks com entrega oficial",
+    "cta": "Ver oferta no Mercado Livre"
+  }
+]

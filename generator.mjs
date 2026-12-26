@@ -6,6 +6,14 @@ const mlCatalogPath = path.join(process.cwd(), 'data', 'ml-equipamentos.json');
 const mlCatalog = fs.existsSync(mlCatalogPath)
   ? JSON.parse(fs.readFileSync(mlCatalogPath, 'utf8').replace(/^\uFEFF/, ''))
   : {};
+const seasonalPath = path.join(process.cwd(), 'calendario-sazonal.json');
+const seasonalList = fs.existsSync(seasonalPath)
+  ? JSON.parse(fs.readFileSync(seasonalPath, 'utf8').replace(/^\uFEFF/, ''))
+  : [];
+const mmdd = new Date().toISOString().slice(5, 10);
+const activeSeason = seasonalList.find((ev) =>
+  ev.start <= ev.end ? (mmdd >= ev.start && mmdd <= ev.end) : (mmdd >= ev.start || mmdd <= ev.end)
+) || null;
 
 const INDEXNOW_KEY = '4f8a2c9e1b7d3a6f5e0c8d2a9b4e7f1c';
 const ADSENSE_ID = 'ca-pub-9496112845527598';
@@ -244,6 +252,10 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     <circle cx="35.6" cy="23.2" r="0.9" fill="#FFFFFF" opacity="0.55"/>
   </svg>`;
 
+  const seasonEquip = equips.length ? pickEquips(activeSeason?.title || site.focus, 1, `season:${activeSeason?.id || 'none'}`)[0] : null;
+  const seasonBannerHtml = activeSeason && seasonEquip
+    ? `<div style="margin:14px 0 6px;padding:12px 16px;border-radius:8px;background:linear-gradient(135deg,var(--deep),var(--main));border:2px solid var(--acc);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><div><span class="ed-tag" style="margin-bottom:4px;">📅 ${esc(activeSeason.badge)}</span><div style="font-weight:800;font-size:.92rem;margin-top:4px;">${esc(activeSeason.title)}</div><small style="opacity:.88;">Destaque: ${esc(seasonEquip.titulo)}</small></div><div style="display:flex;gap:8px;flex-wrap:wrap;"><a href="${esc(seasonEquip.link)}" data-eq-track="${esc(seasonEquip.titulo)}" data-eq-place="banner_sazonal_${esc(activeSeason.id)}" target="_blank" rel="noopener noreferrer sponsored nofollow" style="background:var(--acc);color:#0f172a;font-weight:900;font-size:.8rem;padding:9px 14px;border-radius:6px;text-decoration:none;white-space:nowrap;">${esc(activeSeason.cta)} &nearr;</a><a href="/equipamentos" style="background:rgba(255,255,255,.14);color:#fff;font-weight:800;font-size:.8rem;padding:9px 12px;border-radius:6px;text-decoration:none;white-space:nowrap;">Ver todos (${equips.length})</a></div></div>`
+    : '';
   const layout = (title, desc, canon, body, extra = '') => `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -270,7 +282,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     ${navLinks.map((n) => `<a href="${esc(n.href)}">${esc(n.label)}</a>`).join('')}
   </div></nav>
   <div class="live-ticker-bar"><div class="container live-ticker-inner"><span class="live-pill">TEMPO REAL</span><span style="font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(lead.title)} — Fonte: ${esc(lead.source)} (${esc(formatDatePt(lead.publishedIso))})</span></div></div>
-  <main class="container">${body}</main>
+  <main class="container">${seasonBannerHtml}${body}</main>
   <footer class="site-footer"><div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
     <div><strong>${esc(site.name)}</strong> — Conteúdo verídico com link direto para fontes oficiais, agências e comunidades.<br><small>Zero notícias ou relatos inventados. Todos os registros apontam para a fonte pública original.</small></div>
     <div><a href="/sobre" style="color:var(--acc);">Sobre</a> · <a href="/privacidade" style="color:var(--acc);">Privacidade</a> · <a href="/contato" style="color:var(--acc);">Enviar Relato / Contato</a></div>
