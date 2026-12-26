@@ -33,6 +33,8 @@ jobs:
           git add data/*.json
           git diff --cached --quiet || git commit -m "chore: sync UAP & space news per portal"
           git push
+      - name: Validate affiliate links (Rule 13 gate)
+        run: node validate-links.mjs
       - name: Generate all 3 UAP portals
         run: node generator.mjs
       - name: Deploy all 3 portals to Cloudflare Pages
