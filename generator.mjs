@@ -534,19 +534,20 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
   fs.writeFileSync(path.join(outDir, 'equipamentos.html'), layout(`Equipamentos Recomendados para Observação | ${site.name}`, `Curadoria de ${equips.length} equipamentos selecionados no Mercado Livre para observação do céu, vigília e pesquisa de campo.`, '/equipamentos', eqBody));
 
   const backSchoolEv = seasonalList.find((ev) => ev.id === 'volta-as-aulas');
-  const backSchoolProds = backSchoolEv?.products || [];
-  if (backSchoolProds.length) {
-    const vaBody = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p>
-    <section style="margin:16px 0;">
-      <span class="ed-tag">📅 Especial Volta às Aulas · Até 10/02</span>
-      <h1 style="margin:8px 0 6px;">🎒 Guia &amp; Ofertas de Volta às Aulas (Mochila, Cadernos, Material Escolar e Tablet)</h1>
-      <p style="margin:0;color:var(--muted);font-size:.95rem;">Seleção temporária no Mercado Livre para famílias que precisam fechar a lista escolar com praticidade — ativa até <strong>10/02</strong>.</p>
+  const isBackSchoolActive = activeSeason?.id === 'volta-as-aulas';
+  const backSchoolProds = isBackSchoolActive ? (backSchoolEv?.products || []) : [];
+  const vaBody = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p>
+  <section style="margin:16px 0;">
+    <span class="ed-tag">📅 Especial Volta às Aulas · ${isBackSchoolActive ? 'Ativo até 10/02' : 'Temporada Encerrada'}</span>
+    <h1 style="margin:8px 0 6px;">🎒 Guia &amp; Ofertas de Volta às Aulas (Mochila, Cadernos, Material Escolar e Tablet)</h1>
+    ${backSchoolProds.length
+      ? `<p style="margin:0;color:var(--muted);font-size:.95rem;">Seleção temporária no Mercado Livre para famílias que precisam fechar a lista escolar com praticidade — ativa até <strong>10/02</strong>.</p>
       <div class="eq-note"><strong>Checklist rápido antes de comprar:</strong> confira o número de matérias pedido pela escola (10 ou mais), prefira mochila com costura reforçada para o peso diário e verifique se o estojo comporta lápis, canetas e marca-textos sem apertar. Como afiliado do Mercado Livre, podemos receber comissão sem custo adicional para você.</div>
-      <div class="eq-grid">${backSchoolProds.map((sp) => `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(sp.foto)}" alt="${esc(sp.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(sp.categoria)}</span><h3>${esc(sp.titulo)}</h3><a class="eq-cta" data-eq-track="${esc(sp.titulo)}" data-eq-place="pagina_volta_as_aulas" href="${esc(sp.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver preço e oferta no Mercado Livre &nearr;</a></div></article>`).join('')}</div>
-      <div class="eq-note" style="margin-top:18px;">🧭 Veio pelo portal de Astronomia &amp; UAP? <a href="/equipamentos" style="color:var(--main);font-weight:800;">Ver nossos ${equips.length} equipamentos de observação &rarr;</a></div>
-    </section>`;
-    fs.writeFileSync(path.join(outDir, 'volta-as-aulas.html'), layout(`Especial Volta às Aulas: Mochilas, Cadernos e Tablet | ${site.name}`, 'Seleção temporária de Volta às Aulas no Mercado Livre com mochila reforçada, kit papelaria, cadernos Tilibra 10 matérias e tablet de estudo.', '/volta-as-aulas', vaBody));
-  }
+      <div class="eq-grid">${backSchoolProds.map((sp) => `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(sp.foto)}" alt="${esc(sp.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(sp.categoria)}</span><h3>${esc(sp.titulo)}</h3><a class="eq-cta" data-eq-track="${esc(sp.titulo)}" data-eq-place="pagina_volta_as_aulas" href="${esc(sp.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver preço e oferta no Mercado Livre &nearr;</a></div></article>`).join('')}</div>`
+      : `<div class="eq-note"><strong>Campanha sazonal encerrada em 10/02.</strong> Os produtos temporários de Volta às Aulas foram removidos automaticamente ao final do período e voltam apenas na próxima temporada.</div>`}
+    <div class="eq-note" style="margin-top:18px;">🧭 Veio pelo portal de Astronomia &amp; UAP? <a href="/equipamentos" style="color:var(--main);font-weight:800;">Ver nossos ${equips.length} equipamentos de observação &rarr;</a></div>
+  </section>`;
+  fs.writeFileSync(path.join(outDir, 'volta-as-aulas.html'), layout(`Especial Volta às Aulas: Mochilas, Cadernos e Tablet | ${site.name}`, 'Seleção temporária de Volta às Aulas no Mercado Livre com mochila reforçada, kit papelaria, cadernos Tilibra 10 matérias e tablet de estudo.', '/volta-as-aulas', vaBody));
   for (const sp of [
     { s: 'sobre', t: `Sobre e Critério Editorial | ${site.name}`, b: `<h1>Sobre ${esc(site.name)}</h1><p>${esc(site.tagline)}</p><p><strong>Critério Editorial:</strong> Não publicamos notícias inventadas, boatos sem fonte ou relatos fictícios. Todas as matérias em tempo real são puxadas de feeds públicos de ciência, espaço, agências governamentais e veículos especializados, com crédito e link direto para a fonte original.</p>` },
     { s: 'privacidade', t: `Privacidade | ${site.name}`, b: `<h1>Política de Privacidade</h1><p>Métricas agregadas via Google Analytics 4 em conformidade com a LGPD.</p>` },
