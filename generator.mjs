@@ -98,12 +98,14 @@ for (const site of sites) {
 
   // Deduplicate images where possible in hero/secondary stack
   const used = new Set([lead.slug]);
+  const usedImgs = new Set([lead.image]);
   const pickNext = (count) => {
     const res = [];
     for (const item of news) {
-      if (used.has(item.slug)) continue;
+      if (used.has(item.slug) || usedImgs.has(item.image)) continue;
       res.push(item);
       used.add(item.slug);
+      usedImgs.add(item.image);
       if (res.length >= count) break;
     }
     return res;
@@ -263,8 +265,10 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
   </svg>`;
 
   const seasonProds = (activeSeason && Array.isArray(activeSeason.products) && activeSeason.products.length) ? activeSeason.products : [];
-  const seasonBannerHtml = activeSeason && seasonProds.length
-    ? `<section style="margin:14px 0 10px;padding:14px 16px;border-radius:8px;background:linear-gradient(135deg,var(--deep),var(--main));border:2px solid var(--acc);color:#fff;"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;"><div><span class="ed-tag">📅 ${esc(activeSeason.badge)}</span><div style="font-weight:800;font-size:.92rem;margin-top:4px;">${esc(activeSeason.title)}</div></div><small style="opacity:.85;">Vitrine temporária · sai do ar automaticamente após a data</small></div><div class="eq-grid">${seasonProds.map((sp) => `<article class="eq-card"><img class="eq-img" src="${esc(sp.foto)}" alt="${esc(sp.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(sp.categoria)}</span><h3>${esc(sp.titulo)}</h3><a class="eq-cta" data-eq-track="${esc(sp.titulo)}" data-eq-place="sazonal_${esc(activeSeason.id)}" href="${esc(sp.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">${esc(activeSeason.cta || 'Ver no Mercado Livre')} &nearr;</a></div></article>`).join('')}</div></section>`
+  const uapSeasonIdx = { 'o-contato-seres-nao-humanos': 0, 'o-primeiro-contato': 1, 'seres-nao-humanos': 2 }[site.slug] ?? 0;
+  const seasonSingle = seasonProds[uapSeasonIdx % Math.max(1, seasonProds.length)];
+  const seasonBannerHtml = activeSeason && seasonSingle
+    ? `<section style="margin:14px 0 10px;padding:12px 16px;border-radius:8px;background:linear-gradient(135deg,var(--deep),var(--main));border:2px solid var(--acc);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><div style="display:flex;align-items:center;gap:12px;flex:1;min-width:240px;"><img src="${esc(seasonSingle.foto)}" alt="${esc(seasonSingle.titulo)}" style="width:58px;height:58px;object-fit:contain;background:#fff;border-radius:6px;padding:4px;flex-shrink:0;" loading="lazy"><div><span class="ed-tag">📅 ${esc(activeSeason.badge)}</span><div style="font-weight:800;font-size:.92rem;margin-top:3px;">${esc(seasonSingle.titulo)}</div><small style="opacity:.85;">${esc(seasonSingle.categoria)} · sai do ar automaticamente após 10/02</small></div></div><div style="display:flex;gap:8px;flex-wrap:wrap;"><a class="eq-cta" style="margin-top:0;background:var(--acc);color:#0f172a;" data-eq-track="${esc(seasonSingle.titulo)}" data-eq-place="sazonal_${esc(activeSeason.id)}" href="${esc(seasonSingle.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">${esc(activeSeason.cta || 'Ver no Mercado Livre')} &nearr;</a><a href="/volta-as-aulas" style="background:rgba(255,255,255,.14);color:#fff;font-weight:800;font-size:.8rem;padding:9px 12px;border-radius:6px;text-decoration:none;white-space:nowrap;">Ver lista (4)</a></div></section>`
     : '';
   const layout = (title, desc, canon, body, extra = '') => `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -383,6 +387,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
   })();</script>
 </body></html>`;
 
+  const homePicks = equips.length ? pickEquips(site.focus, 5, 'home_all') : [];
   const homeHtml = `
     <section class="fold-matrix">
       <div>
@@ -409,7 +414,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
           <h3 style="margin:0 0 8px;color:var(--main);font-size:.86rem;text-transform:uppercase;">FOCO EDITORIAL</h3>
           <p style="margin:0;font-size:.82rem;color:var(--muted);line-height:1.5;">${esc(site.focus)}</p>
         </div>
-        ${equips.length ? `<div class="sidebar-box" style="background:#fff;"><h3 style="margin:0 0 8px;color:var(--main);font-size:.86rem;text-transform:uppercase;">🔭 EQUIPAMENTO EM DESTAQUE</h3>${renderEquipCards(pickEquips(site.focus, 1, 'sidebar'), 'sidebar_home')}<p style="margin:8px 0 0;text-align:center;"><a href="/equipamentos" style="font-size:.76rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos os ${equips.length} itens &rarr;</a></p></div>` : ''}
+        ${homePicks.length ? `<div class="sidebar-box" style="background:#fff;"><h3 style="margin:0 0 8px;color:var(--main);font-size:.86rem;text-transform:uppercase;">🔭 EQUIPAMENTO EM DESTAQUE</h3>${renderEquipCards(homePicks.slice(0, 1), 'sidebar_home')}<p style="margin:8px 0 0;text-align:center;"><a href="/equipamentos" style="font-size:.76rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos os ${equips.length} itens &rarr;</a></p></div>` : ''}
       </aside>
     </section>
 
@@ -446,7 +451,7 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
     ${equips.length ? `<div class="section-head" id="equipamentos"><h2>🔭 EQUIPAMENTOS RECOMENDADOS PARA OBSERVAÇÃO (${equips.length})</h2><a href="/equipamentos" style="font-size:.8rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div>
     <div class="eq-grid">
-      ${renderEquipCards(pickEquips(site.focus, 4, 'home_grid'), 'home_grid')}
+      ${renderEquipCards(homePicks.slice(1, 5), 'home_grid')}
     </div>` : ''}
 
     <section class="community-arena" id="comunidade">
