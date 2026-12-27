@@ -75,6 +75,11 @@ for (const site of sites) {
     const rotated = equips.slice(rot).concat(equips.slice(0, rot));
     return rotated.sort((a, b) => score(b) - score(a)).slice(0, count);
   };
+  const renderMidEquip = (items, placement) => {
+    const eq = items && items[0];
+    if (!eq) return '';
+    return `<div class="eq-mid"><div class="eq-mid-info"><img src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div><span class="ed-tag" style="font-size:.55rem;">Recomendado para este tema</span><div style="font-weight:800;font-size:.86rem;color:var(--tx);margin-top:2px;">${esc(eq.titulo)}</div></div></div><a class="eq-cta" style="margin-top:0;white-space:nowrap;" data-eq-track="${esc(eq.titulo)}" data-eq-place="${esc(placement)}_mid" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver no Mercado Livre &nearr;</a></div>`;
+  };
   const renderEquipCards = (items, placement) => items.map((eq) =>
     `<article class="eq-card" data-s="1"><img class="eq-img" src="${esc(eq.foto)}" alt="${esc(eq.titulo)}" loading="lazy"><div class="eq-body"><span class="ed-tag" style="font-size:.58rem;">${esc(eq.categoria)}</span><h3>${esc(eq.titulo)}</h3><a class="eq-cta" data-eq-track="${esc(eq.titulo)}" data-eq-place="${esc(placement)}" href="${esc(eq.link)}" target="_blank" rel="noopener noreferrer sponsored nofollow">Ver no Mercado Livre &nearr;</a></div></article>`
   ).join('');
@@ -196,6 +201,11 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 .eq-cta:hover{transform:translateY(-1px)}
 .eq-note{font-size:.78rem;color:var(--muted);background:var(--soft);border:1px solid var(--border);border-left:4px solid var(--acc);padding:10px 14px;border-radius:5px;margin:12px 0 16px}
 .eq-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.eq-mid{margin:16px 0;padding:12px 14px;border:1px solid var(--border);border-left:4px solid var(--acc);border-radius:6px;background:var(--soft);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eq-mid-info{display:flex;align-items:center;gap:10px;min-width:200px;flex:1}
+.eq-mid-info img{width:54px;height:54px;object-fit:contain;background:#fff;border:1px solid var(--border);border-radius:5px;padding:3px;flex-shrink:0}
+.guide-box{max-width:860px;margin:18px 0;line-height:1.72}
+.guide-box h2{margin:22px 0 8px;color:var(--main);border-left:4px solid var(--acc);padding-left:9px;font-size:1.08rem}
 .eq-inline{margin:24px 0;padding:16px;border:1px solid var(--border);border-top:3px solid var(--acc);border-radius:8px;background:var(--soft)}
 @media(max-width:1020px){.eq-grid,.eq-grid-3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.eq-grid,.eq-grid-3{grid-template-columns:1fr}}
@@ -459,13 +469,55 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
 
   fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} | Arquivos Públicos, Notícias e Comunidade`, site.tagline, '/', homeHtml));
 
-  const urls = ['/', '/classificador', '/equipamentos', '/volta-as-aulas', '/sobre', '/privacidade', '/contato'];
+  const buyerGuides = {
+    'o-contato-seres-nao-humanos': {
+      slug: 'guia-visao-noturna-vigilia',
+      tag: 'Guia de Compra · Vigília Noturna',
+      title: 'Como Escolher Binóculo ou Monóculo de Visão Noturna Infravermelho para Vigília Noturna',
+      desc: 'Critérios técnicos reais (alcance IR 850nm, resolução do sensor, tripé e autonomia) para observar o céu noturno sem gastar errado.',
+      sections: [
+        ['1. Monóculo ou Binóculo de Visão Noturna: qual escolher?', 'Para vigílias curtas e mobilidade em trilha, o monóculo digital é mais leve e cabe no bolso. Já para sessões longas de observação do céu ou monitoramento fixo em sítio/fazenda, o binóculo infravermelho oferece apoio melhor, menor cansaço visual e encaixe estável em tripé.'],
+        ['2. O que realmente importa na ficha técnica (sem cair em exagero)', 'Desconfie de anúncios que prometem alcance infinito sem especificar o iluminador. Priorize modelos com LED infravermelho 850nm ajustável em níveis, gravação em cartão microSD (1080p ou 4K real do sensor) e rosca padrão 1/4 para tripé — porque qualquer tremor na mão borra objetos distantes à noite.'],
+        ['3. Energia, tripé e registro de campo', 'Em noites frias ou úmidas, a bateria descarrega mais rápido. Sempre que possível, combine o equipamento com tripé hidráulico firme e bateria externa ou modelo recarregável por USB-C. Para perímetro residencial ou rural fixo, câmeras externas PTZ Starlight ou solares com gravação contínua complementam a vigília.'],
+      ],
+      q: 'visão noturna infravermelho tripé câmera',
+    },
+    'o-primeiro-contato': {
+      slug: 'guia-primeiro-telescopio',
+      tag: 'Guia de Compra · Astronomia & Céu Profundo',
+      title: 'Como Escolher Seu Primeiro Telescópio Astronômico (Refrator, Refletor ou Binóculo 15x70)',
+      desc: 'Comparativo prático entre telescópios refratores, refletores newtonianos e binóculos astronômicos para observar Lua, planetas e céu profundo.',
+      sections: [
+        ['1. A regra nº 1: abertura (mm) vale mais que "aumento de 600x"', 'Iniciantes costumam olhar apenas o número de aumento na caixa, mas o que define nitidez e brilho é o diâmetro da lente ou espelho (abertura em mm). Um refrator de 70mm a 100mm ou refletor de 130mm a 150mm entrega imagens muito mais nítidas do que modelos genéricos com lentes pequenas.'],
+        ['2. Refrator, Refletor ou Binóculo Astronômico?', 'O telescópio refrator (lentes) exige quase zero manutenção e é ótimo para Lua e planetas. O refletor newtoniano (espelho, como 130mm ou 150mm) entrega mais abertura por real investido para nebulosas e aglomerados. Já um binóculo astronômico 15x70 ou 20x80 em tripé é o caminho mais rápido para varrer o céu inteiro com campo amplo.'],
+        ['3. Próximo passo: oculares, filtros e astrofotografia', 'Comece dominando a busca com a ocular de menor aumento (20mm ou 25mm) antes de passar para 10mm ou 4mm. Quando quiser registrar planetas e a Lua no computador, câmeras planetárias dedicadas USB 3.0 entregam muito mais definição do que segurar o celular na mão.'],
+      ],
+      q: 'telescópio celestron binóculo astronômico astrofotografia',
+    },
+    'seres-nao-humanos': {
+      slug: 'guia-equipamentos-campo-energia',
+      tag: 'Guia de Compra · Pesquisa de Campo',
+      title: 'Kit de Pesquisa de Campo: Estação de Energia Portátil, Câmera 4K e Drone Estabilizado',
+      desc: 'Como montar um setup confiável para expedições noturnas e registro em campo: autonomia elétrica, gravação estável e captação aérea.',
+      sections: [
+        ['1. Autonomia elétrica longe da tomada (Power Station LiFePO4)', 'Em observações noturnas, acampamentos ou áreas rurais, depender só do carro limita notebooks, câmeras e roteadores. Estações portáteis com bateria LiFePO4 (como linhas de 700Wh a 1400Wh) suportam centenas de ciclos e alimentam múltiplos aparelhos em 110V/220V e USB-C sem ruído de gerador a combustível.'],
+        ['2. Registro em vídeo 4K e áudio limpo sem perda de foco', 'Câmeras de ação modernas com estabilização avançada e bom desempenho noturno permitem gravação contínua em campo com resistência à chuva. Para entrevistas, relatos de testemunhas ou registro sonoro ambiente, gravadores digitais dedicados com entradas XLR garantem áudio limpo sem depender do microfone interno do celular.'],
+        ['3. Estabilização e mapeamento aéreo com drone', 'Gimbals de 3 eixos eliminam tremores em gravações com smartphone, enquanto drones compactos estabilizados facilitam reconhecer terreno, trilhas e áreas abertas com segurança antes do anoitecer (sempre respeitando as normas da ANAC/DECEA).'],
+      ],
+      q: 'estação energia bluetti câmera ação notebook drone',
+    },
+  };
+  const myGuide = buyerGuides[site.slug];
+  const urls = ['/', '/classificador', '/equipamentos', '/volta-as-aulas', ...(myGuide ? [`/${myGuide.slug}`] : []), '/sobre', '/privacidade', '/contato'];
   for (const d of dossiers) {
     urls.push(`/${d.slug}`);
     const fullUrl = `${siteUrl}/${d.slug}`;
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${d.title} — Arquivo Oficial no ${site.name}: ${fullUrl}`)}`;
-    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos recomendados para este tema</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(pickEquips(`${d.title} ${d.summary}`, 3, d.slug), 'dossie')}</div></section>` : '';
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul><p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p>${eqBox}</article>`;
+    const dossiePicks = pickEquips(`${d.title} ${d.summary}`, 3, d.slug);
+    const eqMid = renderMidEquip(dossiePicks, 'dossie');
+    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos recomendados para este tema</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver catálogo completo (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(dossiePicks, 'dossie')}</div></section>` : '';
+    const extraGuideLink = myGuide ? `<p><a href="/${myGuide.slug}" style="font-weight:800;color:var(--main);">📘 Leia também: ${esc(myGuide.title)} &rarr;</a></p>` : '';
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(d.country)}</span><h1>${esc(d.title)}</h1><p style="font-size:1.05rem;color:var(--muted);">${esc(d.summary)}</p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div>${eqMid}<ul>${d.details.map((x) => `<li style="margin-bottom:8px;">${esc(x)}</li>`).join('')}</ul>${extraGuideLink}<p><a href="${esc(d.officialUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">${esc(d.officialLabel)} &nearr;</a></p>${eqBox}</article>`;
     fs.writeFileSync(path.join(outDir, `${d.slug}.html`), layout(`${d.title} | ${site.name}`, d.summary, `/${d.slug}`, body));
   }
   for (const a of news) {
@@ -473,8 +525,11 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     const fullUrl = `${siteUrl}/${a.slug}`;
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(`${a.title} — Veja no ${site.name}: ${fullUrl}`)}`;
     const schema = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, image: [a.image], datePublished: a.publishedIso, author: { '@type': 'Organization', name: a.source, url: a.sourceUrl } })}</script>`;
-    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos relacionados para observar e registrar</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(pickEquips(`${a.title} ${a.description}`, 3, a.slug), 'noticia')}</div></section>` : '';
-    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;"><p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p><p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p>${eqBox}</article>`;
+    const artPicks = pickEquips(`${a.title} ${a.description}`, 3, a.slug);
+    const eqMid = renderMidEquip(artPicks, 'noticia');
+    const contextNote = `<div style="margin:14px 0;padding:12px 14px;background:var(--soft);border:1px solid var(--border);border-radius:6px;font-size:.9rem;color:var(--muted);"><strong>Contexto &amp; verificação:</strong> registro publicado originalmente por <strong>${esc(a.source)}</strong> em ${esc(formatDatePt(a.publishedIso))}. Você pode consultar o material original no link abaixo ou estruturar observações semelhantes no <a href="/classificador" style="color:var(--main);font-weight:800;">Classificador UAP (Escala de Hynek)</a>.${myGuide ? ` Confira também nosso <a href="/${myGuide.slug}" style="color:var(--main);font-weight:800;">${esc(myGuide.title)}</a>.` : ''}</div>`;
+    const eqBox = equips.length ? `<section class="eq-inline"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;"><strong style="color:var(--main);font-size:.9rem;text-transform:uppercase;">🔭 Equipamentos relacionados para observar e registrar</strong><a href="/equipamentos" style="font-size:.78rem;font-weight:800;color:var(--main);text-decoration:none;">Ver todos (${equips.length}) &rarr;</a></div><div class="eq-grid-3">${renderEquipCards(artPicks, 'noticia')}</div></section>` : '';
+    const body = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar</a></p><article style="max-width:840px;margin:16px 0;"><span class="ed-tag">${esc(a.category)}</span><h1>${esc(a.title)}</h1><p><small>Fonte oficial: <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="color:var(--main);font-weight:800;">${esc(a.source)} &nearr;</a> (${esc(formatDatePt(a.publishedIso))})</small></p><div class="share-bar"><a class="share-btn share-wa" href="${waUrl}" target="_blank" rel="noopener">📲 Compartilhar no WhatsApp</a><button type="button" class="share-btn share-copy" data-copy-text="${esc(fullUrl)}">🔗 Copiar Link</button><a class="share-btn" style="background:#0f172a;color:#fff;" href="/classificador">🧭 Classificar Avistamento</a></div><img src="${esc(a.image)}" alt="${esc(a.title)}" style="width:100%;max-height:420px;object-fit:cover;border-radius:6px;">${eqMid}<p style="font-size:1.05rem;line-height:1.7;">${esc(a.description)}</p>${contextNote}<p><a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nofollow" style="display:inline-block;background:var(--main);color:var(--acc);padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;">Ler matéria original na fonte &rarr;</a></p>${eqBox}</article>`;
     fs.writeFileSync(path.join(outDir, `${a.slug}.html`), layout(`${a.title} | ${site.name}`, a.description, `/${a.slug}`, body, schema));
   }
 
@@ -531,6 +586,21 @@ body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--bg);colo
     </div>
   </section>
   <script>(function(){document.querySelectorAll('[data-eq]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-eq]').forEach(function(x){x.classList.remove('active');});b.classList.add('active');var f=b.getAttribute('data-eq');document.querySelectorAll('#eqGrid .eq-card').forEach(function(it){it.style.display=(f==='all'||it.getAttribute('data-cat')===f)?'flex':'none';});});});})();</script>`;
+  if (myGuide) {
+    const gPicks = pickEquips(myGuide.q, 4, `guide:${myGuide.slug}`);
+    const gBody = `<p style="margin-top:16px;"><a href="/" style="color:var(--main);font-weight:800;">&larr; Voltar para ${esc(site.name)}</a></p>
+    <article class="guide-box">
+      <span class="ed-tag">${esc(myGuide.tag)}</span>
+      <h1>${esc(myGuide.title)}</h1>
+      <p style="font-size:1.05rem;color:var(--muted);">${esc(myGuide.desc)}</p>
+      <div class="eq-note"><strong>Transparência:</strong> guia editorial independente. Os links abaixo levam para anúncios oficiais no Mercado Livre (sem custo adicional ao comprador).</div>
+      ${myGuide.sections.map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join('')}
+      <h2>Equipamentos Selecionados para Este Perfil</h2>
+      <div class="eq-grid">${renderEquipCards(gPicks, `guia_${myGuide.slug}`)}</div>
+      <p style="margin-top:18px;"><a href="/equipamentos" style="font-weight:800;color:var(--main);">Ver catálogo completo (${equips.length} equipamentos) &rarr;</a></p>
+    </article>`;
+    fs.writeFileSync(path.join(outDir, `${myGuide.slug}.html`), layout(`${myGuide.title} | ${site.name}`, myGuide.desc, `/${myGuide.slug}`, gBody));
+  }
   fs.writeFileSync(path.join(outDir, 'equipamentos.html'), layout(`Equipamentos Recomendados para Observação | ${site.name}`, `Curadoria de ${equips.length} equipamentos selecionados no Mercado Livre para observação do céu, vigília e pesquisa de campo.`, '/equipamentos', eqBody));
 
   const backSchoolEv = seasonalList.find((ev) => ev.id === 'volta-as-aulas');
