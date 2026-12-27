@@ -1,5 +1,17 @@
 [
   {
+    "slug": "on-this-day-in-space-dec-27-1984-scientists-discovery-infamous-mars-mete",
+    "title": "Neste dia no espaço! 27 de dezembro de 1984: Cientistas descobrem o famoso meteorito marciano Allan Hills 84001 na Antártica",
+    "description": "Em 27 de dezembro de 1984, um dos meteoritos de Marte mais famosos foi encontrado na Antártica. Veja por que ele importa até hoje.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+    "publishedAt": "2026-12-27",
+    "publishedIso": "2026-12-27T16:30:24.000Z",
+    "langPt": true
+  },
+  {
     "slug": "nasa-just-funded-a-bold-plan-to-scoop-up-venus-s-acid-clouds-and-bring-t",
     "title": "A NASA acabou de financiar um plano ousado para coletar nuvens ácidas de Vênus e trazê-las de volta à Terra",
     "description": "Temos relatado os vários esforços para planejar e executar uma missão de retorno de amostras de Vênus há alguns anos. Os apoiadores desse conceito receberam ótimas notícias recentemente, com o projeto \"Venus Atmosphere and Cloud Particle Sample Return for Astrobiolo",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T16:47:34.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "new-radio-instrument-at-the-seti-institute-s-hat-creek-radio-observatory",
-    "title": "Novo instrumento de rádio no Observatório Hat Creek, do Instituto SETI, expande a busca por sinais breves do espaço",
-    "description": "Originalmente desenvolvido para o Observatório Arecibo, o ALPACA agora oferece uma nova maneira de monitorar o céu em ondas de rádio.",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
-    "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T15:15:33.000Z",
     "langPt": true
   }
 ]
