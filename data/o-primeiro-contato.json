@@ -1,5 +1,29 @@
 [
   {
+    "slug": "anatomy-of-a-mission-concept-i-venus-phantom",
+    "title": "Anatomia de um Conceito de Missão I: Vênus Phantom",
+    "description": "O Universe Today destaca pesquisas recentes e propostas de missões inovadoras que podem desafiar nossa compreensão do cosmos, focando em conceitos que podem levar vários anos para se concretizarem.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+    "publishedAt": "2026-12-27",
+    "publishedIso": "2026-12-27T04:52:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "a-crucial-building-block-for-life-just-turned-up-in-titan-s-clouds",
+    "title": "Um Bloco de Construção Crucial para a Vida Acaba de Ser Encontrado nas Nuvens de Titã",
+    "description": "Há momentos ocasionais na cobertura de astrobiologia em que escrevemos sobre nomes químicos excepcionalmente difíceis de pronunciar. Hoje é um desses dias, conforme uma equipe de pesquisadores liderada por Alexander Thelen, do Caltech e do Goddard Space Flight Center da NASA",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/an-illustration-of-the-3_20261226_225821.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
+    "publishedAt": "2026-12-26",
+    "publishedIso": "2026-12-26T22:58:36.000Z",
+    "langPt": true
+  },
+  {
     "slug": "the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
     "title": "A Ascensão da Sociologia: Lições para a Vida Lunar e Pesquisa de Hibernação",
     "description": "A astrossociologia é um campo emergente que examina o lado humano da exploração espacial, indo além das considerações técnicas e biomédicas para abranger o bem-estar psicológico, social e geral dos astronautas.",
@@ -549,30 +573,6 @@
     "sourceUrl": "https://www.seti.org/news/antarctic-field-report-december-14-15-2026/",
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T09:23:30.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "new-study-shows-that-3i-atlas-is-similar-to-objects-in-the-solar-system",
-    "title": "Novo estudo mostra que o 3I/ATLAS é semelhante a objetos do Sistema Solar",
-    "description": "Uma equipe do CSIC comparou a luz refletida pelo cometa — visível da Terra entre julho e novembro de 2025 — com a de um dos meteoritos primitivos da NASA.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/3i-atlas-hubble.jpg_20250809_085036_1_20250831_125808_20261220_194819.webp",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
-    "publishedAt": "2026-12-20",
-    "publishedIso": "2026-12-20T20:24:02.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "don-t-miss-the-ursid-meteor-shower-peak-overnight-tonight-here-s-what-to",
-    "title": "Não perca o pico da chuva de meteoros Úrsidas nesta noite! Veja o que esperar",
-    "description": "A chuva de meteoros Úrsidas atinge seu pico na noite de 21 a 22 de dezembro, enquanto a Terra atravessa a corrente de detritos do Cometa 8P/Tuttle. Aqui está o que você precisa saber.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/LNrUmz7wFvmabTnV29Er9C-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-    "publishedAt": "2026-12-20",
-    "publishedIso": "2026-12-20T11:00:00.000Z",
     "langPt": true
   }
 ]
