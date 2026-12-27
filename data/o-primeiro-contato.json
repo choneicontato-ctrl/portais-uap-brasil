@@ -1,5 +1,17 @@
 [
   {
+    "slug": "nasa-just-funded-a-bold-plan-to-scoop-up-venus-s-acid-clouds-and-bring-t",
+    "title": "A NASA acabou de financiar um plano ousado para coletar nuvens ácidas de Vênus e trazê-las de volta à Terra",
+    "description": "Temos relatado os vários esforços para planejar e executar uma missão de retorno de amostras de Vênus há alguns anos. Os apoiadores desse conceito receberam ótimas notícias recentemente, com o projeto \"Venus Atmosphere and Cloud Particle Sample Return for Astrobiolo",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-carr_20261227_131102.webp",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+    "publishedAt": "2026-12-27",
+    "publishedIso": "2026-12-27T13:11:16.000Z",
+    "langPt": true
+  },
+  {
     "slug": "anatomy-of-a-mission-concept-i-venus-phantom",
     "title": "Anatomia de um Conceito de Missão I: Vênus Phantom",
     "description": "O Universe Today destaca pesquisas recentes e propostas de missões inovadoras que podem desafiar nossa compreensão do cosmos, focando em conceitos que podem levar vários anos para se concretizarem.",
@@ -177,6 +189,18 @@
     "sourceUrl": "https://www.youtube.com/shorts/dQ9NDe3BaEk",
     "publishedAt": "2026-12-23",
     "publishedIso": "2026-12-23T19:38:01.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "u-s-spacewalk-103",
+    "title": "Caminhada Espacial 103 dos EUA",
+    "description": "Após a recente caminhada espacial na quinta-feira, 24 de dezembro, dois astronautas continuarão os esforços para remover um módulo de bomba defeituoso da Estação Espacial Internacional. Isso incluirá esforços para terminar de desinstalar duas das quatro linhas de fluido de desconexão rápida acopladas a",
+    "category": "YouTube Ciência",
+    "image": "https://i1.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=HTJjdMPllkQ",
+    "publishedAt": "2026-12-23",
+    "publishedIso": "2026-12-23T16:38:43.000Z",
     "langPt": true
   },
   {
@@ -549,30 +573,6 @@
     "sourceUrl": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T15:15:33.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "nasa-s-spacex-crew-13-dragon-spacecraft-port-relocation",
-    "title": "Relocação da espaçonave Dragon da missão Crew-13 da SpaceX pela NASA",
-    "description": "Assista aos astronautas da NASA Jessica Watkins e Luke Delaney, ao astronauta Joshua Kutryk, da CSA (Agência Espacial Canadense), e ao cosmonauta Sergey Teteryatnikov, da Roscosmos, realizarem a relocação da espaçonave SpaceX Dragon da porta dianteira para a porta voltada para o espaço da estação orbital",
-    "category": "YouTube Ciência",
-    "image": "https://i3.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=R19FrlmQu7I",
-    "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T12:26:24.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "astrobiologist-dale-andersen-s-antarctic-field-report-2026-december-14-1",
-    "title": "Relatório de Campo na Antártica 2026 do Astrobiólogo Dale Andersen: 14 a 15 de dezembro",
-    "description": "Acompanhe a expedição desde a chegada à Antártica em meio a condições meteorológicas severas, passando pelo estabelecimento de um acampamento de pesquisa remoto até mergulhos científicos sob a camada de gelo permanente do lago.",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/antarctic-field-report-december-14-15-2026/",
-    "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T09:23:30.000Z",
     "langPt": true
   }
 ]
