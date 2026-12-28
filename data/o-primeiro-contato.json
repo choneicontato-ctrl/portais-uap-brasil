@@ -1,5 +1,17 @@
 [
   {
+    "slug": "young-star-system-pds-70-mirrors-our-early-solar-system",
+    "title": "Sistema estelar jovem PDS 70 espelha nosso sistema solar primitivo",
+    "description": "Nosso sistema solar apresenta uma arquitetura um tanto uniforme de planetas menores e rochosos (terrestres) orbitando perto do nosso Sol e planetas gasosos gigantes maiores orbitando mais longe. No entanto, essa arquitetura foi quase instantaneamente desafiada quando a primeira confirmada",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+    "publishedAt": "2026-12-27",
+    "publishedIso": "2026-12-27T22:49:33.000Z",
+    "langPt": true
+  },
+  {
     "slug": "on-this-day-in-space-dec-27-1984-scientists-discovery-infamous-mars-mete",
     "title": "Neste dia no espaço! 27 de dezembro de 1984: Cientistas descobrem o famoso meteorito marciano Allan Hills 84001 na Antártica",
     "description": "Em 27 de dezembro de 1984, um dos meteoritos de Marte mais famosos foi encontrado na Antártica. Veja por que ele importa até hoje.",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.youtube.com/watch?v=CkgYbtpew7E",
     "publishedAt": "2026-12-21",
     "publishedIso": "2026-12-21T16:55:54.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "asteroid-bennu-delivered-the-missing-pieces-of-life-s-energy-molecule",
-    "title": "Asteroide Bennu entregou as peças que faltavam da molécula de energia da vida",
-    "description": "Ainda estamos recebendo novas notícias sobre Bennu. Após o retorno bem-sucedido de amostras do asteroide em setembro de 2023, temos relatado um fluxo constante de pesquisas relacionadas àqueles preciosos 121,6 gramas de material, com grande foco em ligações com a astrobiologia.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
-    "publishedAt": "2026-12-21",
-    "publishedIso": "2026-12-21T16:47:34.000Z",
     "langPt": true
   }
 ]
