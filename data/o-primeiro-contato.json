@@ -1,5 +1,29 @@
 [
   {
+    "slug": "gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+    "title": "A gravidade molda vulcões submarinos em mundos oceânicos",
+    "description": "Quando pensamos em mundos oceânicos, frequentemente lembramos da Terra, já que é o único planeta que conhecemos com oceanos. No entanto, embora a Terra possua oceanos superficiais, existem vários corpos planetários em nosso próprio sistema solar que possuem oceanos subterrâneos que podem p",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/europa-enceladus-vents.jpg_750_20261229_212755.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+    "publishedAt": "2026-12-29",
+    "publishedIso": "2026-12-29T21:46:38.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "title": "JWST flagra mais das primeiras estrelas do Universo",
+    "description": "A busca pelas primeiras estrelas a se formarem no Universo continua a avançar com novos dados do Telescópio Espacial James Webb (JWST). Elas aparecem em um estudo de uma galáxia antiga chamada Hebe, que se apresenta como era quando o Universo tinha apenas 440 milhões de anos",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+    "publishedAt": "2026-12-29",
+    "publishedIso": "2026-12-29T20:38:59.000Z",
+    "langPt": true
+  },
+  {
     "slug": "birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
     "title": "Aves de penas diferentes | Foto espacial do dia de 29 de dezembro de 2026",
     "description": "Uma águia-pescadora descansa na grama enquanto o foguete \"short stack\" do SLS (Space Launch System) da missão Artemis III da NASA é transportado para a Plataforma de Lançamento 39B do Centro Espacial Kennedy, na Flórida, em 28 de dezembro de 2026.",
@@ -549,30 +573,6 @@
     "sourceUrl": "https://www.youtube.com/watch?v=blvm-NcYuoA",
     "publishedAt": "2026-12-22",
     "publishedIso": "2026-12-22T18:50:34.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "did-venus-eat-its-moon",
-    "title": "Vênus comeu sua lua?",
-    "description": "Vênus comeu sua lua?",
-    "category": "SETI & Astrobiologia",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "SETI Institute",
-    "sourceUrl": "https://www.seti.org/news/did-venus-eat-its-moon/",
-    "publishedAt": "2026-12-22",
-    "publishedIso": "2026-12-22T16:57:10.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "space-out-nasa-s-roman-space-telescope",
-    "title": "Espaço afora: Telescópio Espacial Roman da NASA",
-    "description": "Relaxe e contemple imagens visuais impressionantes em ultra-alta definição e música relaxante das primeiras imagens do Telescópio Espacial Roman da NASA. Este vídeo apresenta todas as seis primeiras imagens do Roman capturadas por seu Instrumento de Campo Amplo.",
-    "category": "YouTube Ciência",
-    "image": "https://i3.ytimg.com/vi/VsuJ_HCfFUQ/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ",
-    "publishedAt": "2026-12-22",
-    "publishedIso": "2026-12-22T15:02:17.000Z",
     "langPt": true
   }
 ]
