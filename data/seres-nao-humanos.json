@@ -1,5 +1,28 @@
 [
   {
+    "slug": "how-life-could-survive-mars-harsh-conditions",
+    "title": "How life could survive Mars' harsh conditions",
+    "description": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus explores five adaptation strategies by w",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hypolith.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T12:00:08.000Z"
+  },
+  {
+    "slug": "astronauts-successfully-replace-cooling-pump-on-iss-nasa",
+    "title": "Astronautas substituem com sucesso bomba de refrigeração na EEI: NASA",
+    "description": "Dois astronautas em caminhada espacial concluíram com sucesso na terça-feira a instalação de uma nova bomba de refrigeração para a Estação Espacial Internacional, informou a NASA.",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/joshua-kutryk-of-the-c.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T11:40:04.000Z",
+    "langPt": true
+  },
+  {
     "slug": "astronomo-brasileiro-lidera-descoberta-de-estrela-sugando-atmosfera-de-p",
     "title": "Astrônomo brasileiro lidera descoberta de estrela sugando atmosfera de planeta",
     "description": "Um estudo liderado pelo astrônomo brasileiro Leonardo A. dos Santos detectou um exoplaneta cuja atmosfera está sendo destruída por sua estrela hospedeira. A cena, digna de filme de ficção científica, é um exemplo inédito de sifonagem magnética, no qual o campo",
@@ -549,30 +572,6 @@
     "sourceUrl": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
     "publishedAt": "2026-12-16",
     "publishedIso": "2026-12-16T17:00:06.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "spacecraft-aids-in-search-for-seas-beyond-our-solar-system-by-spotting-e",
-    "title": "Nave espacial auxilia na busca por mares além do sistema solar ao detectar reflexo de oceanos da Terra",
-    "description": "A luz refletida pelos mares cintilantes de exoplanetas pode sinalizar habitabilidade. Cientistas testaram a técnica voltando o olhar robótico da espaçonave OSIRIS-APEX, da NASA, para a Terra. Os resultados foram publicados na revista Nature.",
-    "category": "Pesquisa Espacial",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-osiris-apex-aids.jpg",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T16:00:28.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "piloto-relata-ovni-quadrado-e-vermelho-em-queda-diante-de-jato-na-califo",
-    "title": "Piloto relata OVNI quadrado e vermelho em queda diante de jato na Califórnia",
-    "description": "Piloto da NetJets descreveu um objeto quadrado e vermelho em queda diante de seu jato e descartou a hipótese de um pássaro. Ouça a comunicação aeronáutica.",
-    "category": "Casos & Relatos BR",
-    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/netjets-van-nuys.jpg",
-    "source": "Portal Vigília Brasil",
-    "sourceUrl": "https://vigilia.com.br/piloto-netjets-ovni-quadrado-vermelho-california/",
-    "publishedAt": "2026-12-15",
-    "publishedIso": "2026-12-15T21:55:29.000Z",
     "langPt": true
   }
 ]
