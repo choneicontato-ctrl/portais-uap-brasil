@@ -1,5 +1,29 @@
 [
   {
+    "slug": "astronomo-brasileiro-lidera-descoberta-de-estrela-sugando-atmosfera-de-p",
+    "title": "Astrônomo brasileiro lidera descoberta de estrela sugando atmosfera de planeta",
+    "description": "Um estudo liderado pelo astrônomo brasileiro Leonardo A. dos Santos detectou um exoplaneta cuja atmosfera está sendo destruída por sua estrela hospedeira. A cena, digna de filme de ficção científica, é um exemplo inédito de sifonagem magnética, no qual o campo",
+    "category": "Ciência & Mistérios",
+    "image": "https://s2-galileu.glbimg.com/7Qwnq_6tAzDMyLuzWGPLw76bptk=/i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/A/2/2UIdtVQaichQcQWl1kQg/stsci-01m84xt7p39cem95kfqcgvy1ct.jpg",
+    "source": "Revista Galileu",
+    "sourceUrl": "https://revistagalileu.globo.com/ciencia/espaco/noticia/2026/12/astronomo-brasileiro-lidera-descoberta-de-estrela-sugando-atmosfera-de-planeta.ghtml",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T03:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "how-white-dwarf-magnetism-could-power-alien-habitability",
+    "title": "Como o magnetismo de anãs brancas pode impulsionar a habitabilidade alienígena",
+    "description": "Os critérios para a habitabilidade planetária mudaram consideravelmente nas últimas décadas. Por muito tempo, os cientistas teorizaram que a órbita de um planeta dentro da zona habitável de uma estrela — a região onde as temperaturas são ideais para a existência de água líquida — era",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artistic-rendition-of.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T01:20:02.000Z",
+    "langPt": true
+  },
+  {
     "slug": "hawass-promete-revelar-segredo-da-grande-piramide-em-2027",
     "title": "Hawass promete revelar segredo da Grande Pirâmide em 2027",
     "description": "Zahi Hawass promete revelar em fevereiro de 2027 um segredo da Grande Pirâmide; veja o que o ScanPyramids já mediu e o que segue sem confirmação independente.",
@@ -549,30 +573,6 @@
     "sourceUrl": "https://vigilia.com.br/piloto-netjets-ovni-quadrado-vermelho-california/",
     "publishedAt": "2026-12-15",
     "publishedIso": "2026-12-15T21:55:29.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "the-debrief-remove-fonte-de-reportagem-de-2023-e-fragiliza-denuncias-de-",
-    "title": "The Debrief remove fonte de reportagem de 2023 e fragiliza denúncias de David Grusch",
-    "description": "The Debrief retira declarações de Jonathan Grey da reportagem que revelou David Grusch em 2023, após admitir dificuldades para comprovar as credenciais da fonte. O episódio fragiliza as denúncias e reacende o debate sobre a ufologia circular.",
-    "category": "Casos & Relatos BR",
-    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/grusch-the-debrief.jpg",
-    "source": "Portal Vigília Brasil",
-    "sourceUrl": "https://vigilia.com.br/the-debrief-remove-jonathan-grey-david-grusch/",
-    "publishedAt": "2026-12-14",
-    "publishedIso": "2026-12-14T21:10:10.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "proposta-para-abrir-arquivos-de-ovnis-fica-fora-do-projeto-de-defesa-dos",
-    "title": "Proposta para abrir arquivos de OVNIs fica fora do projeto de defesa dos EUA para 2027",
-    "description": "A emenda de Eric Burlison ficou fora do H.R. 11244. Em 10 de dezembro, a Câmara travou o avanço do pacote. Registros de lobby da Lockheed Martin não indicam oposição específica à proposta.",
-    "category": "Casos & Relatos BR",
-    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/ilustracao-ndaa-uapda-2027.jpg",
-    "source": "Portal Vigília Brasil",
-    "sourceUrl": "https://vigilia.com.br/uapda-emenda-burlison-fora-ndaa-2027/",
-    "publishedAt": "2026-12-13",
-    "publishedIso": "2026-12-13T19:47:27.000Z",
     "langPt": true
   }
 ]

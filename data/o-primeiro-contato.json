@@ -1,5 +1,17 @@
 [
   {
+    "slug": "forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+    "title": "Formação do planeta WISPIT 2b mostra órbita moderadamente excêntrica",
+    "description": "O estudo de protoplanetas, também chamados de embriões planetários ou planetas \"bebês\", é essencial para entender como a Terra se formou e evoluiu, e como podemos buscar vida além da Terra. Para conseguir isso, os astrônomos observam e analisam protoplanetas em exoplanetas.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T03:13:58.000Z",
+    "langPt": true
+  },
+  {
     "slug": "gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
     "title": "A gravidade molda vulcões submarinos em mundos oceânicos",
     "description": "Quando pensamos em mundos oceânicos, frequentemente lembramos da Terra, já que é o único planeta que conhecemos com oceanos. No entanto, embora a Terra possua oceanos superficiais, existem vários corpos planetários em nosso próprio sistema solar que possuem oceanos subterrâneos que podem p",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
     "publishedAt": "2026-12-22",
     "publishedIso": "2026-12-22T19:00:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "nasa-best-of-2026",
-    "title": "NASA: Melhores momentos de 2026",
-    "description": "À medida que 2026 se encerra, a NASA reflete sobre um ano definido por ignição, inovação e exploração. Na Terra, na Lua e no espaço profundo, continuamos a avançar na liderança dos Estados Unidos no espaço, inspirando a próxima geração de exploradores. Saiba mais sobre",
-    "category": "YouTube Ciência",
-    "image": "https://i3.ytimg.com/vi/blvm-NcYuoA/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=blvm-NcYuoA",
-    "publishedAt": "2026-12-22",
-    "publishedIso": "2026-12-22T18:50:34.000Z",
     "langPt": true
   }
 ]
