@@ -1,14 +1,27 @@
 [
   {
+    "slug": "uv-light-turns-titan-s-icy-clouds-into-organic-factories",
+    "title": "Luz ultravioleta transforma nuvens geladas de Titã em fábricas orgânicas",
+    "description": "A lua de Saturno, Titã, é quase um enigma, pois é uma lua, mas possui uma atmosfera densa. Além disso, sua atmosfera é ainda mais densa do que a da Terra.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/manoa-chemistry-titan-dragonfly-benzene_20261231_023013.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
+    "publishedAt": "2026-12-31",
+    "publishedIso": "2026-12-31T02:36:23.000Z",
+    "langPt": true
+  },
+  {
     "slug": "hubble-manages-to-take-an-indirect-peek-inside-haumea",
-    "title": "Hubble Manages to take an Indirect Peek inside Haumea",
-    "description": "The dwarf planet population in our outer solar system contains some really oddball-looking worlds. Take Haumea, for instance. It's egg-shaped and rotates on its axis in less than four hours. Something sculpted it into that strange shape, and some event in its ",
+    "title": "Hubble consegue dar uma espiada indireta no interior de Haumea",
+    "description": "A população de planetas anões no sistema solar exterior abriga alguns mundos com aparências realmente excêntricas. Veja Haumea, por exemplo. Ele tem formato de ovo e rota sobre seu eixo em menos de quatro horas. Algo o esculpiu nessa forma estranha, e algum evento em sua",
     "category": "Astronomia & Espaço",
     "image": "https://www.universetoday.com/article_images/STScI-01M9ZSWX9062M7YRWA8PD9P8JS_20261230_193920.jpeg",
     "source": "Universe Today",
     "sourceUrl": "https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea",
     "publishedAt": "2026-12-30",
-    "publishedIso": "2026-12-30T19:00:00.000Z"
+    "publishedIso": "2026-12-30T19:00:00.000Z",
+    "langPt": true
   },
   {
     "slug": "best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii",
@@ -560,18 +573,6 @@
     "sourceUrl": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
     "publishedAt": "2026-12-23",
     "publishedIso": "2026-12-23T16:25:26.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "5-253-days-nasa-s-curiosity-rover-is-now-the-longest-serving-rover-on-ma",
-    "title": "5.253 dias! O rover Curiosity, da NASA, agora é o veículo com mais tempo em operação em Marte — e ele ainda não terminou",
-    "description": "O rover Curiosity, da NASA, continua firme e forte após operar por mais de 5.200 dias no Planeta Vermelho, com planos de subir ainda mais em uma grande montanha.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-    "publishedAt": "2026-12-23",
-    "publishedIso": "2026-12-23T16:00:00.000Z",
     "langPt": true
   }
 ]
