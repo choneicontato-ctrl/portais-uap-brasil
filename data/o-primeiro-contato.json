@@ -1,5 +1,17 @@
 [
   {
+    "slug": "nasa-s-maggie-mission-enters-phase-ii-development",
+    "title": "Missão MAGGIE da NASA entra no desenvolvimento da Fase II",
+    "description": "O conceito do Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), uma aeronave compacta, de asas fixas, movida a energia solar, elétrica e de pouso/decolagem vertical, entrou no desenvolvimento da Fase II do NAIC em 2026.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-1_20261231_003735.png",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+    "publishedAt": "2026-12-31",
+    "publishedIso": "2026-12-31T22:00:34.000Z",
+    "langPt": true
+  },
+  {
     "slug": "what-s-up-january-2027-skywatching-tips-from-nasa",
     "title": "O que há no céu: Dicas de observação de janeiro de 2027 da NASA",
     "description": "Uma Superlua, uma chuva de meteoros e um cometa: encontre Vênus perto da Lua crescente, acompanhe a chuva de meteoros Quadrântidas e explore duas crateras na Lua cheia mais próxima do ano. Depois, procure pelo cometa Encke! Transmissão dos destaques de observação do céu: Vênus brilha perto da cresce",
@@ -73,25 +85,27 @@
   },
   {
     "slug": "nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venus-s-sk",
-    "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
-    "description": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its a",
+    "title": "NASA financia balão autorreparável que pode flutuar indefinidamente nos céus de Vênus",
+    "description": "A superfície de Vênus é notoriamente hostil, até mesmo para robôs, combinando uma pressão esmagadora equivalente a um quilômetro abaixo da água na Terra com temperaturas quentes o suficiente para derreter chumbo. No entanto, camadas atmosféricas médias do planeta apresentam condições mais promissoras para exploração.",
     "category": "Astronomia & Espaço",
     "image": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg",
     "source": "Universe Today",
     "sourceUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
     "publishedAt": "2026-12-31",
-    "publishedIso": "2026-12-31T12:35:38.000Z"
+    "publishedIso": "2026-12-31T12:35:38.000Z",
+    "langPt": true
   },
   {
     "slug": "a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
-    "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
-    "description": "V838 Mon is the product of two stars coalescing into one unstable star, known as a luminous red nova. Such events are rare in our galaxy. But this red nova star's recent, continual dimming presents astronomers with an even greater stellar puzzle.",
+    "title": "Um enigmático remanescente de nova vermelha brilhante está escurecendo novamente",
+    "description": "V838 Mon é o resultado da fusão de duas estrelas em uma estrela instável, conhecida como uma nova vermelha brilhante. Tais eventos são raros em nossa galáxia. No entanto, o escurecimento recente e contínuo desta estrela de nova vermelha apresenta aos astrônomos um enigma estelar ainda maior.",
     "category": "Astronomia & Espaço",
     "image": "https://www.universetoday.com/article_images/hubble-v838-monocerotis-light-echo-oct2004-stsci-prc05-02.jpg",
     "source": "Universe Today",
     "sourceUrl": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
     "publishedAt": "2026-12-31",
-    "publishedIso": "2026-12-31T08:44:00.000Z"
+    "publishedIso": "2026-12-31T08:44:00.000Z",
+    "langPt": true
   },
   {
     "slug": "uv-light-turns-titan-s-icy-clouds-into-organic-factories",
@@ -430,6 +444,18 @@
     "langPt": true
   },
   {
+    "slug": "u-s-spacewalk-103",
+    "title": "Caminhada Espacial 103 dos EUA",
+    "description": "Após a recente caminhada espacial realizada na quinta-feira, 24 de dezembro, dois astronautas continuarão os esforços para remover um módulo de bomba defeituoso da Estação Espacial Internacional. Isso incluirá esforços para concluir a desinstalação de duas das quatro linhas de fluido de engate rápido conectadas a",
+    "category": "YouTube Ciência",
+    "image": "https://i1.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=HTJjdMPllkQ",
+    "publishedAt": "2026-12-27",
+    "publishedIso": "2026-12-27T19:12:09.000Z",
+    "langPt": true
+  },
+  {
     "slug": "on-this-day-in-space-dec-27-1984-scientists-discovery-infamous-mars-mete",
     "title": "Neste dia no espaço! 27 de dezembro de 1984: Cientistas descobrem o famoso meteorito marciano Allan Hills 84001 na Antártica",
     "description": "Em 27 de dezembro de 1984, um dos meteoritos de Marte mais famosos foi encontrado na Antártica. Veja por que ele importa até hoje.",
@@ -548,28 +574,5 @@
     "publishedAt": "2026-12-25",
     "publishedIso": "2026-12-25T13:00:00.000Z",
     "langPt": true
-  },
-  {
-    "slug": "apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
-    "title": "APOD: 25 de dezembro de 2026 – Região de Formação Estelar S106: O Anjo de Neve Celestial",
-    "description": "A publicação APOD: 25 de dezembro de 2026 – Região de Formação Estelar S106: O Anjo de Neve Celestial foi publicada primeiro em NASA Science.",
-    "category": "NASA Science",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
-    "source": "NASA Science",
-    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-    "publishedAt": "2026-12-25",
-    "publishedIso": "2026-12-25T05:05:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "u-s-spacewalk-102",
-    "title": "U.S. Spacewalk 102",
-    "description": "On Thursday, Dec. 24, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will begin work to restore functionality to one of the International Space Station’s external cooling loops after its unexpected shutdown on Dec. 21. The pa",
-    "category": "YouTube Ciência",
-    "image": "https://i1.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg",
-    "source": "YouTube Oficial NASA",
-    "sourceUrl": "https://www.youtube.com/watch?v=0ZozwjqRTt4",
-    "publishedAt": "2026-12-24",
-    "publishedIso": "2026-12-24T19:30:43.000Z"
   }
 ]
