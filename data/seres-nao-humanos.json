@@ -1,5 +1,29 @@
 [
   {
+    "slug": "estudo-com-dados-do-tess-relata-dois-novos-sistemas-de-exocometas-em-tra",
+    "title": "Estudo com dados do TESS relata dois novos sistemas de exocometas em trânsito",
+    "description": "Pesquisa preliminar com dados do TESS relata dois novos sistemas com exocometas detectados por fotometria de trânsitos, elevando a amostra de dois para quatro.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/destacada-exocometas-tess.jpg",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/preprint-dois-novos-sistemas-exocometas-transito-tess/",
+    "publishedAt": "2026-12-31",
+    "publishedIso": "2026-12-31T13:30:11.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "giant-galaxy-at-cosmic-dawn-is-building-stars-in-an-unexpected-ring",
+    "title": "Galáxia gigante no alvorecer cósmico está formando estrelas em um anel inesperado",
+    "description": "Astrônomos descobriram uma estrutura incomum em formato de anel em RUBIES-166691, uma galáxia massiva e obscurecida por poeira observada quando o universo tinha cerca de 1,5 bilhão de anos. Observações do Telescópio Espacial James Webb revelam que, embora a maior parte da massa da galáxia esteja concentrada...",
+    "category": "Pesquisa Espacial",
+    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+    "publishedAt": "2026-12-31",
+    "publishedIso": "2026-12-31T12:20:01.000Z",
+    "langPt": true
+  },
+  {
     "slug": "cientistas-miram-proxima-b-em-busca-de-atmosfera-e-vida",
     "title": "Cientistas miram Proxima b em busca de atmosfera e vida",
     "description": "Proxima b, o exoplaneta mais próximo da Terra, pode ter campo magnético capaz de proteger uma atmosfera. Entenda o que a ciência sabe e o que falta provar.",
@@ -549,30 +573,6 @@
     "sourceUrl": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
     "publishedAt": "2026-12-18",
     "publishedIso": "2026-12-18T00:40:06.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "pilotos-da-delta-relatam-luzes-em-circulos-sobre-oklahoma-analise-aponta",
-    "title": "Pilotos da Delta relatam luzes em círculos sobre Oklahoma; análise aponta para satélites Starlink",
-    "description": "Pilotos de um Airbus A350 teriam observado luzes rápidas em padrões circulares. Reconstruções independentes apontam para possíveis reflexos de satélites Starlink.",
-    "category": "Casos & Relatos BR",
-    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/delta-oklahoma.jpg",
-    "source": "Portal Vigília Brasil",
-    "sourceUrl": "https://vigilia.com.br/pilotos-delta-ovnis-oklahoma-starlink/",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T21:04:46.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "new-stellar-model-makes-sense-of-an-impossible-galaxy",
-    "title": "Novo modelo estelar dá sentido a uma galáxia 'impossível'",
-    "description": "Astrônomos descobriram uma solução promissora para um mistério desconcertante em torno de observações feitas pelo Telescópio Espacial James Webb (JWST), que pareciam mostrar as características de uma galáxia altamente evoluída notavelmente cedo na história do universo.",
-    "category": "Pesquisa Espacial",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-stellar-model-make.jpg",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
-    "publishedAt": "2026-12-17",
-    "publishedIso": "2026-12-17T13:40:04.000Z",
     "langPt": true
   }
 ]
