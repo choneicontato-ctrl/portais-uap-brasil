@@ -1,14 +1,39 @@
 [
   {
+    "slug": "cientistas-miram-proxima-b-em-busca-de-atmosfera-e-vida",
+    "title": "Cientistas miram Proxima b em busca de atmosfera e vida",
+    "description": "Proxima b, o exoplaneta mais próximo da Terra, pode ter campo magnético capaz de proteger uma atmosfera. Entenda o que a ciência sabe e o que falta provar.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/12/proxima-b-impressao-artistica-eso.jpg",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/cientistas-miram-proxima-b-atmosfera-vida/",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T22:00:43.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "amy-eskridge-esta-viva-a-ciencia-e-as-contradicoes-dos-documentos-que-al",
+    "title": "Amy Eskridge está viva? A ciência e as contradições dos documentos que alimentam uma nova teoria da conspiração",
+    "description": "Manuscritos atribuídos à pesquisadora norte-americana, morta em 2022, descrevem tecnologias de antigravidade e transferência de consciência. Equações legítimas da física, porém, não sustentam suas conclusões extraordinárias.",
+    "category": "Casos & Relatos BR",
+    "image": "https://vigilia.com.br/wp-content/uploads/2026/04/Morte-de-Amy-Eskridge-revela-a-historia-pouco-conhecida-da-busca-pela-antigravidade.webp",
+    "source": "Portal Vigília Brasil",
+    "sourceUrl": "https://vigilia.com.br/amy-eskridge-esta-viva-ciencia-contradicoes-documentos/",
+    "publishedAt": "2026-12-30",
+    "publishedIso": "2026-12-30T19:45:19.000Z",
+    "langPt": true
+  },
+  {
     "slug": "how-life-could-survive-mars-harsh-conditions",
-    "title": "How life could survive Mars' harsh conditions",
-    "description": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus explores five adaptation strategies by w",
+    "title": "Como a vida poderia sobreviver às condições adversas de Marte",
+    "description": "Missões recentes a Marte detectaram compostos orgânicos que aumentam a possibilidade de vida passada ou mesmo presente no planeta vermelho, embora sua origem biológica permaneça não confirmada. Uma perspectiva publicada na PNAS Nexus explora cinco estratégias de adaptação.",
     "category": "Pesquisa Espacial",
     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hypolith.jpg",
     "source": "Phys.org Space",
     "sourceUrl": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
     "publishedAt": "2026-12-30",
-    "publishedIso": "2026-12-30T12:00:08.000Z"
+    "publishedIso": "2026-12-30T12:00:08.000Z",
+    "langPt": true
   },
   {
     "slug": "astronauts-successfully-replace-cooling-pump-on-iss-nasa",
@@ -548,30 +573,6 @@
     "sourceUrl": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
     "publishedAt": "2026-12-17",
     "publishedIso": "2026-12-17T13:40:04.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "nasa-s-hubble-catches-an-exploding-star",
-    "title": "Telescópio Hubble da NASA registra uma estrela em explosão",
-    "description": "Esta nova imagem do Telescópio Espacial Hubble da NASA baseia-se em um dos legados científicos mais marcantes da missão: a medição da taxa de expansão do universo, ou constante de Hubble.",
-    "category": "Pesquisa Espacial",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-spiral-galaxy-is-vie-1.jpg",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-nasa-hubble-star.html",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T21:00:07.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "clearest-evidence-yet-of-milky-way-s-last-galactic-firework",
-    "title": "A evidência mais clara até o momento do último 'fogos de artifício galáctico' da Via Láctea",
-    "description": "Há cerca de 11 bilhões de anos, a Via Láctea passou por um dos eventos mais dramáticos de sua história: uma colisão com outra galáxia conhecida como Gaia-Sausage-Enceladus. Agora, um novo estudo publicado na revista Monthly Notices of the Royal Astronomical Society revelou novos dados sobre o fenômeno.",
-    "category": "Pesquisa Espacial",
-    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/clearest-evidence-yet-2.jpg",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
-    "publishedAt": "2026-12-16",
-    "publishedIso": "2026-12-16T17:00:06.000Z",
     "langPt": true
   }
 ]
