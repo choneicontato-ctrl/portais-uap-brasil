@@ -1,5 +1,29 @@
 [
   {
+    "slug": "voyager-1-sends-science-data-again-after-33-day-blackout",
+    "title": "Voyager 1 volta a enviar dados científicos após blecaute de 33 dias",
+    "description": "A sonda Voyager 1, da NASA, ajudou cientistas e o público a obterem novas e empolgantes perspectivas sobre Júpiter, Saturno e suas muitas luas antes de sua trajetória a colocar em uma rota de saída do sistema solar, enquanto sua sonda irmã, a Voyager 2, continua",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/1_Voyager_artist_concept_3qXUetU.jpg_750_20270101_020556.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T02:09:22.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "curiosity-hits-5-112-sols-breaks-mars-surface-record",
+    "title": "Curiosity completa 5.112 sóis e quebra recorde na superfície de Marte",
+    "description": "Chegando a Marte em agosto de 2012, o rover Curiosity, da NASA, passou mais de 14 anos explorando a bacia de impacto e o leito de lago seco da Cratera Gale, fornecendo aos cientistas novas e empolgantes perspectivas sobre o passado antigo e aquoso de Marte. Isso inclui a descoberta de ev",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/1_-_PIA26844_-_Curiosity_Selfie_.jpeg_750_20261231_235733.jpeg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T00:14:58.000Z",
+    "langPt": true
+  },
+  {
     "slug": "nasa-s-maggie-mission-enters-phase-ii-development",
     "title": "Missão MAGGIE da NASA entra no desenvolvimento da Fase II",
     "description": "O conceito do Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), uma aeronave compacta, de asas fixas, movida a energia solar, elétrica e de pouso/decolagem vertical, entrou no desenvolvimento da Fase II do NAIC em 2026.",
@@ -549,30 +573,6 @@
     "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/orion-and-los-tres-reyes-magos/",
     "publishedAt": "2026-12-26",
     "publishedIso": "2026-12-26T08:00:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "on-this-day-in-space-dec-25-2004-cassini-spacecraft-at-saturn-deploys-hu",
-    "title": "Nesta data na história espacial! 25 de dez. de 2004: Sonda Cassini em Saturno libera o módulo Huygens para pousar em Titã",
-    "description": "Em 25 de dezembro de 2004, a espaçonave Cassini da NASA lançou um módulo de pouso chamado Huygens em direção a Titã, a maior lua de Saturno. Veja por que isso foi importante.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-    "publishedAt": "2026-12-25",
-    "publishedIso": "2026-12-25T16:02:17.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasa-s-flag",
-    "title": "5 anos do Telescópio Espacial James Webb! Veja 5 presentes cósmicos que o principal telescópio espacial da NASA deu aos astrônomos",
-    "description": "O Telescópio Espacial James Webb foi lançado há cinco anos, no dia de Natal de 2021; desde então, ele tem dado aos cientistas alguns presentes incríveis, alguns dos quais foram surpresas completas.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/vePWzYKPTYjJVBHfSKAFV6-1920-80.png",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-    "publishedAt": "2026-12-25",
-    "publishedIso": "2026-12-25T13:00:00.000Z",
     "langPt": true
   }
 ]
