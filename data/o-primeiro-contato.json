@@ -1,5 +1,65 @@
 [
   {
+    "slug": "on-this-day-in-space-jan-1-1801-sicilian-astronomer-giuseppe-piazzi-disc",
+    "title": "Neste dia na história espacial! 1º de janeiro de 1801: Astrônomo siciliano Giuseppe Piazzi descobre o planeta anão Ceres, o maior asteroide do cinturão de asteroides",
+    "description": "Em 1º de janeiro de 1801, um astrônomo siciliano chamado Giuseppe Piazzi descobriu o planeta anão Ceres orbitando o Sol entre Marte e Júpiter. Veja por que isso importava.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T16:33:36.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "venus-mars-and-jupiter-put-on-a-show-this-january-here-s-when-to-see-the",
+    "title": "Vênus, Marte e Júpiter dão espetáculo em janeiro — veja quando observá-los",
+    "description": "De uma Vênus deslumbrante no céu matutino a Marte e Júpiter brilhando antes da oposição, janeiro é um mês gratificante para observadores de planetas.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T16:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-20",
+    "title": "Artemis III, Starship, Blue Moon e mais: 12 missões espaciais para acompanhar em 2027",
+    "description": "Da próxima missão Artemis da NASA e uma nova geração de módulos lunares até a exploração de Marte e a busca por asteroides, 2027 promete ser outro grande ano para os voos espaciais.",
+    "category": "Espaço & Sinais",
+    "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T16:00:00.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "why-we-still-can-t-agree-if-we-ve-found-alien-life-and-how-to-fix-it",
+    "title": "Por que ainda não concordamos se encontramos vida alienígena — e como resolver isso",
+    "description": "Tornou-se um tema recorrente nos últimos anos: cientistas encontram algo que pode indicar a existência de vida em outro planeta. A mídia enlouquece, outros cientistas começam a debater as alegações publicamente, o ciclo de imprensa avança e a empolgação diminui.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T15:49:15.000Z",
+    "langPt": true
+  },
+  {
+    "slug": "nasa-s-artemis-iii-short-stack-live-views-from-kennedy-space-center",
+    "title": "Visualizações ao vivo da pilha reduzida da Artemis III da NASA no Kennedy Space Center",
+    "description": "Esta transmissão ao vivo do Kennedy Space Center, na Flórida, fornecerá imagens contínuas da pilha reduzida da Artemis III a partir de segunda-feira, 28 de dezembro, com a transferência do Edifício de Montagem de Veículos para a Base de Lançamento 39B. A pilha reduzida, que consiste no núcleo...",
+    "category": "YouTube Ciência",
+    "image": "https://i3.ytimg.com/vi/rDQq1ERybPI/hqdefault.jpg",
+    "source": "YouTube Oficial NASA",
+    "sourceUrl": "https://www.youtube.com/watch?v=rDQq1ERybPI",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T02:11:37.000Z",
+    "langPt": true
+  },
+  {
     "slug": "voyager-1-sends-science-data-again-after-33-day-blackout",
     "title": "Voyager 1 volta a enviar dados científicos após blecaute de 33 dias",
     "description": "A sonda Voyager 1, da NASA, ajudou cientistas e o público a obterem novas e empolgantes perspectivas sobre Júpiter, Saturno e suas muitas luas antes de sua trajetória a colocar em uma rota de saída do sistema solar, enquanto sua sonda irmã, a Voyager 2, continua",
@@ -513,66 +573,6 @@
     "sourceUrl": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
     "publishedAt": "2026-12-27",
     "publishedIso": "2026-12-27T04:52:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "a-crucial-building-block-for-life-just-turned-up-in-titan-s-clouds",
-    "title": "Um Bloco de Construção Crucial para a Vida Acaba de Ser Encontrado nas Nuvens de Titã",
-    "description": "Há momentos ocasionais na cobertura de astrobiologia em que escrevemos sobre nomes químicos excepcionalmente difíceis de pronunciar. Hoje é um desses dias, conforme uma equipe de pesquisadores liderada por Alexander Thelen, do Caltech e do Goddard Space Flight Center da NASA",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/an-illustration-of-the-3_20261226_225821.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
-    "publishedAt": "2026-12-26",
-    "publishedIso": "2026-12-26T22:58:36.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
-    "title": "A Ascensão da Sociologia: Lições para a Vida Lunar e Pesquisa de Hibernação",
-    "description": "A astrossociologia é um campo emergente que examina o lado humano da exploração espacial, indo além das considerações técnicas e biomédicas para abranger o bem-estar psicológico, social e geral dos astronautas.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/default_20261226_174651.jpg",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
-    "publishedAt": "2026-12-26",
-    "publishedIso": "2026-12-26T18:09:37.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "the-calendar-year-2027-coincides-perfectly-with-2021-why",
-    "title": "O ano civil de 2027 coincide perfeitamente com 2021, por quê?",
-    "description": "Se você ainda tem o seu calendário de parede de 2021, poderá reutilizá-lo a partir de 1º de janeiro para 2027 sem nenhuma discrepância.",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-report-cover.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vietnam.vn/en/lich-nam-2027-trung-hoan-toan-voi-nam-2021-vi-sao",
-    "publishedAt": "2026-12-26",
-    "publishedIso": "2026-12-26T12:43:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "don-t-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineu",
-    "title": "Não perca a Lua, Júpiter e Marte em um alinhamento celestial deslumbrante esta noite",
-    "description": "O gigante gasoso Júpiter e a Lua minguante se encontrarão para um belo evento durante a madrugada de 26 a 27 de dezembro. Veja como observá-lo.",
-    "category": "Espaço & Sinais",
-    "image": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-    "publishedAt": "2026-12-26",
-    "publishedIso": "2026-12-26T11:00:00.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "orion-and-los-tres-reyes-magos",
-    "title": "Órion e os Três Reis Magos",
-    "description": "Se o céu estiver limpo esta noite, saia assim que escurecer e procure pelos Magos vindo do leste.",
-    "category": "Vaticano & Ciência",
-    "image": "https://www.vaticanobservatory.org/wp-content/uploads/2026/12/Orion-X-Mas-FIa-155x87.jpg",
-    "source": "Vatican Observatory",
-    "sourceUrl": "https://www.vaticanobservatory.org/sacred-space-astronomy/orion-and-los-tres-reyes-magos/",
-    "publishedAt": "2026-12-26",
-    "publishedIso": "2026-12-26T08:00:00.000Z",
     "langPt": true
   }
 ]
