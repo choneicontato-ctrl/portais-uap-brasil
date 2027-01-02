@@ -1,5 +1,17 @@
 [
   {
+    "slug": "5-survival-strategies-for-life-on-mars",
+    "title": "5 estratégias de sobrevivência para a vida em Marte",
+    "description": "Astrobiólogos delinearam cinco estratégias de adaptação que formas de vida poderiam usar para sobreviver sob as condições severas de Marte — e até descreveram um micróbio hipotético capaz de combinar várias dessas estratégias.",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/261230-hypolith_20261230_014526.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T21:37:00.000Z",
+    "langPt": true
+  },
+  {
     "slug": "a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
     "title": "Uma estrela quente e ativa está sugando o gás de seu planeta",
     "description": "A vida pode ser difícil para um planeta recém-nascido que orbita perto de uma estrela jovem e ativa. Ventos estelares podem soprar a atmosfera do planeta para o espaço, deixando para trás uma superfície desolada. A radiação também pode queimar a paisagem. Agora, os astrônomos avistaram um jovem",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
     "publishedAt": "2026-12-27",
     "publishedIso": "2026-12-27T16:30:24.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "nasa-just-funded-a-bold-plan-to-scoop-up-venus-s-acid-clouds-and-bring-t",
-    "title": "A NASA acabou de financiar um plano ousado para coletar nuvens ácidas de Vênus e trazê-las de volta à Terra",
-    "description": "Temos relatado os vários esforços para planejar e executar uma missão de retorno de amostras de Vênus há alguns anos. Os apoiadores desse conceito receberam ótimas notícias recentemente, com o projeto \"Venus Atmosphere and Cloud Particle Sample Return for Astrobiolo",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-carr_20261227_131102.webp",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
-    "publishedAt": "2026-12-27",
-    "publishedIso": "2026-12-27T13:11:16.000Z",
     "langPt": true
   }
 ]
