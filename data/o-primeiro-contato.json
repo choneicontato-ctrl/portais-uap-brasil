@@ -1,5 +1,17 @@
 [
   {
+    "slug": "a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+    "title": "Uma estrela quente e ativa está sugando o gás de seu planeta",
+    "description": "A vida pode ser difícil para um planeta recém-nascido que orbita perto de uma estrela jovem e ativa. Ventos estelares podem soprar a atmosfera do planeta para o espaço, deixando para trás uma superfície desolada. A radiação também pode queimar a paisagem. Agora, os astrônomos avistaram um jovem",
+    "category": "Astronomia & Espaço",
+    "image": "https://www.universetoday.com/article_images/heic2615a_20270101_211346.jpg",
+    "source": "Universe Today",
+    "sourceUrl": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+    "publishedAt": "2027-01-01",
+    "publishedIso": "2027-01-01T21:17:52.000Z",
+    "langPt": true
+  },
+  {
     "slug": "on-this-day-in-space-jan-1-1801-sicilian-astronomer-giuseppe-piazzi-disc",
     "title": "Neste dia na história espacial! 1º de janeiro de 1801: Astrônomo siciliano Giuseppe Piazzi descobre o planeta anão Ceres, o maior asteroide do cinturão de asteroides",
     "description": "Em 1º de janeiro de 1801, um astrônomo siciliano chamado Giuseppe Piazzi descobriu o planeta anão Ceres orbitando o Sol entre Marte e Júpiter. Veja por que isso importava.",
@@ -561,18 +573,6 @@
     "sourceUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
     "publishedAt": "2026-12-27",
     "publishedIso": "2026-12-27T13:11:16.000Z",
-    "langPt": true
-  },
-  {
-    "slug": "anatomy-of-a-mission-concept-i-venus-phantom",
-    "title": "Anatomia de um Conceito de Missão I: Vênus Phantom",
-    "description": "O Universe Today destaca pesquisas recentes e propostas de missões inovadoras que podem desafiar nossa compreensão do cosmos, focando em conceitos que podem levar vários anos para se concretizarem.",
-    "category": "Astronomia & Espaço",
-    "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
-    "source": "Universe Today",
-    "sourceUrl": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
-    "publishedAt": "2026-12-27",
-    "publishedIso": "2026-12-27T04:52:00.000Z",
     "langPt": true
   }
 ]
